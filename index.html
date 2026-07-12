@@ -190,8 +190,13 @@
   .camera-box video{ width:100%; height:100%; object-fit:cover; display:block; }
   .camera-box canvas{ display:none; }
   .scan-frame{
-    position:absolute; inset: 14% 8%; border:2px dashed rgba(255,255,255,0.55); border-radius:16px;
+    position:absolute; left:6%; right:6%; top:40%; bottom:40%;
+    border:2px dashed rgba(255,255,255,0.7); border-radius:14px;
     pointer-events:none;
+  }
+  .scan-frame::before, .scan-frame::after{
+    content:''; position:absolute; left:0; right:0; top:50%; height:1px;
+    background: rgba(255,255,255,0.35);
   }
   .scan-hint{
     position:absolute; bottom:14px; left:0; right:0; text-align:center; color:#fff; font-size:12.5px;
@@ -322,7 +327,7 @@
       <video id="camVideo" playsinline muted></video>
       <canvas id="camCanvas"></canvas>
       <div class="scan-frame"></div>
-      <div class="scan-hint">Fit the medicine name on the strip inside the frame</div>
+      <div class="scan-hint">Line up just the brand or salt name inside the box</div>
     </div>
     <div class="scan-controls">
       <button class="scan-btn capture" id="captureBtn">Capture &amp; Identify</button>
@@ -938,7 +943,7 @@ async function renderScan(){
     ctx.drawImage(video, 0, 0, w, h);
 
     // --- basic image enhancement pipeline: crop to scan frame, grayscale + contrast boost ---
-    const cropX = w * 0.08, cropY = h * 0.14, cropW = w * 0.84, cropH = h * 0.72;
+    const cropX = w * 0.06, cropY = h * 0.40, cropW = w * 0.88, cropH = h * 0.20;
     const imgData = ctx.getImageData(cropX, cropY, cropW, cropH);
     const d = imgData.data;
     const contrast = 1.35;
@@ -1036,7 +1041,7 @@ function handleOcrText(rawText, status, resultsEl, captureBtn){
   }
 
   const topConfidence = Math.round(top5[0].score);
-  status.innerHTML = `Best match confidence: <b>${topConfidence}%</b>`;
+  status.innerHTML = `Best match confidence: <b>${topConfidence}%</b><br><span style="font-size:11px; opacity:0.75;">Text read from image: "${escapeHtml(cleaned.slice(0,90))}"</span>`;
 
   let html = '';
   if(topConfidence < 70){
