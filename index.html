@@ -515,6 +515,31 @@ function levenshtein(a, b){
   return prev[bl];
 }
 
+// OCR-specific scoring: rewards how much of the CANDIDATE's own name is covered by the
+// scanned words (weighted by token length), instead of just the single best-matching phrase.
+// This stops a coincidental one-word overlap (e.g. both names contain "Tablet" or "150")
+// from scoring as high as a genuine full-name match.
+function ocrCoverageScore(nameTokens, ocrWords){
+  let weightSum = 0, matchedSum = 0;
+  nameTokens.forEach(tok => {
+    const w = tok.length;
+    weightSum += w;
+    let best = 0;
+    for(const ow of ocrWords){
+      if(ow === tok){ best = 1; break; }
+      if(ow.length >= 3 && (tok.startsWith(ow) || ow.startsWith(tok))){ best = Math.max(best, 0.9); continue; }
+      const dist = levenshtein(tok, ow);
+      const maxLen = Math.max(tok.length, ow.length);
+      if(maxLen === 0) continue;
+      const sim = 1 - dist / maxLen;
+      if(sim > 0.55) best = Math.max(best, sim);
+    }
+    matchedSum += w * best;
+  });
+  if(weightSum === 0) return 0;
+  return (matchedSum / weightSum) * 100;
+}
+
 // Search order implemented: (1) exact match, (2) case-insensitive exact,
 // (3) partial/substring match, (4) fuzzy match via Levenshtein distance on word tokens.
 // Returns a relevance score; 0 means no match at all.
@@ -816,6 +841,17 @@ function infoCard(icon, title, bodyHtml, warning){
 let tesseractLoaded = false;
 let mediaStream = null;
 
+// Precomputed once at startup — avoids re-lowercasing all 27k+ names on every single scan,
+// and buckets names by their first 2 characters so OCR matching only scores a relevant slice
+// instead of all 27k+ entries, while still tolerating OCR typos elsewhere in the word.
+const MEDS_LC = MEDS.map(m => m.n.toLowerCase());
+const PREFIX_BUCKETS = new Map();
+MEDS_LC.forEach((name, i) => {
+  const key = name.slice(0, 2);
+  if(!PREFIX_BUCKETS.has(key)) PREFIX_BUCKETS.set(key, []);
+  PREFIX_BUCKETS.get(key).push(i);
+});
+
 function loadTesseract(){
   return new Promise((resolve, reject) => {
     if(window.Tesseract){ resolve(); return; }
@@ -862,11 +898,23 @@ async function renderScan(){
     try { await track.applyConstraints({ advanced: [{ torch: !settings.torch }] }); } catch(e){}
   };
 
+  // Human-readable labels for each Tesseract.js pipeline phase, so the status line
+  // never looks "frozen" even during the slow first-time language-data download.
+  const PHASE_LABELS = {
+    'loading tesseract core': 'Loading OCR engine…',
+    'initializing tesseract': 'Starting OCR engine…',
+    'loading language traineddata': 'Downloading language data (first scan only, needs internet)…',
+    'initializing api': 'Preparing text recognition…',
+    'recognizing text': 'Reading text from the image…'
+  };
+
+  let captureToken = 0; // guards against a late-arriving response from a previous, timed-out attempt
+
   captureBtn.onclick = async () => {
+    const myToken = ++captureToken;
     captureBtn.disabled = true;
-    status.classList.add('active');
+    status.classList.remove('active');
     resultsEl.innerHTML = '';
-    progressFill.style.width = '5%';
     status.innerHTML = `Loading OCR engine…<div class="progress-track"><div class="progress-fill" id="progressFill2" style="width:5%"></div></div>`;
 
     try {
@@ -876,9 +924,15 @@ async function renderScan(){
       captureBtn.disabled = false;
       return;
     }
+    if(myToken !== captureToken) return; // a newer capture started while we were loading the engine
 
     // --- capture frame ---
     const w = video.videoWidth, h = video.videoHeight;
+    if(!w || !h){
+      status.textContent = 'Camera feed not ready yet — wait a second and try again.';
+      captureBtn.disabled = false;
+      return;
+    }
     canvas.width = w; canvas.height = h;
     const ctx = canvas.getContext('2d');
     ctx.drawImage(video, 0, 0, w, h);
@@ -898,22 +952,44 @@ async function renderScan(){
     outCanvas.width = cropW; outCanvas.height = cropH;
     outCanvas.getContext('2d').putImageData(imgData, 0, 0);
 
-    status.innerHTML = `Reading text from the image…<div class="progress-track"><div class="progress-fill" id="progressFill2" style="width:20%"></div></div>`;
+    status.classList.add('active');
+    status.innerHTML = `Reading text from the image…<div class="progress-track"><div class="progress-fill" id="progressFill2" style="width:10%"></div></div>`;
+
+    // Hard timeout: if Tesseract never resolves (dropped connection, slow device, CDN hiccup),
+    // surface a clear, actionable message instead of leaving the spinner running forever.
+    const TIMEOUT_MS = 45000;
+    let timedOut = false;
+    const timeoutPromise = new Promise((resolve) => {
+      setTimeout(() => { timedOut = true; resolve(null); }, TIMEOUT_MS);
+    });
 
     try {
-      const result = await window.Tesseract.recognize(outCanvas, 'eng', {
+      const recognizePromise = window.Tesseract.recognize(outCanvas, 'eng', {
         logger: (m) => {
-          if(m.status === 'recognizing text'){
-            const pct = Math.round(10 + m.progress * 80);
-            const bar = document.getElementById('progressFill2');
-            if(bar) bar.style.width = pct + '%';
-          }
+          if(myToken !== captureToken) return;
+          const label = PHASE_LABELS[m.status] || 'Processing…';
+          const pct = m.status === 'recognizing text'
+            ? Math.round(15 + (m.progress || 0) * 80)
+            : Math.round((m.progress || 0) * 15);
+          const bar = document.getElementById('progressFill2');
+          if(bar) bar.style.width = Math.max(4, pct) + '%';
+          status.firstChild.textContent = label;
         }
       });
+
+      const result = await Promise.race([recognizePromise, timeoutPromise]);
+      if(myToken !== captureToken) return; // superseded by a newer capture
+
+      if(timedOut || !result){
+        status.innerHTML = `This is taking much longer than expected — usually a slow or dropped internet connection (OCR needs to download ~11MB of language data the first time). Try connecting to Wi-Fi, then tap Capture again.`;
+        captureBtn.disabled = false;
+        return;
+      }
       const text = result.data.text || '';
       handleOcrText(text, status, resultsEl, captureBtn);
     } catch(err){
-      status.textContent = 'OCR failed to read this image. Try better lighting or hold the camera steadier.';
+      if(myToken !== captureToken) return;
+      status.textContent = 'OCR failed to read this image (' + (err && err.message ? err.message : 'unknown error') + '). Try better lighting, hold the camera steadier, or check your internet connection.';
       captureBtn.disabled = false;
     }
   };
@@ -927,19 +1003,29 @@ function handleOcrText(rawText, status, resultsEl, captureBtn){
     return;
   }
 
-  // Score every directory entry against every word-window of the OCR text (name detection).
+  // Score directory entries against every word-window of the OCR text (name detection).
+  // Perf note: running the full windowed + Levenshtein scoring against all 27k+ entries on
+  // every single scan is expensive on lower-end phones. Instead of scanning everything, gather
+  // candidates via a first-2-letter prefix index (built once at startup) — this keeps typo
+  // tolerance for OCR misreads later in the word, while avoiding tens of millions of comparisons.
   const words = cleaned.split(' ').filter(w => w.length > 2);
+  const candidateIdx = new Set();
+  words.forEach(w => {
+    const prefix = w.toLowerCase().slice(0, 2);
+    const bucket = PREFIX_BUCKETS.get(prefix);
+    if(bucket) bucket.forEach(i => candidateIdx.add(i));
+  });
+  // Safety net: if OCR text was too garbled to match any prefix bucket, fall back to a full scan
+  // so we never silently return zero results just because of a prefix miss.
+  const scanSet = candidateIdx.size > 0 ? candidateIdx : new Set(MEDS.map((_, i) => i));
+
+  const ocrWordsLc = words.map(w => w.toLowerCase());
   const candidates = [];
-  MEDS.forEach((m, i) => {
-    let best = 0;
-    for(let winSize = 1; winSize <= 4; winSize++){
-      for(let s = 0; s + winSize <= words.length; s++){
-        const phrase = words.slice(s, s+winSize).join(' ');
-        const score = matchScore(phrase, m.n);
-        if(score > best) best = score;
-      }
-    }
-    if(best > 40) candidates.push({ idx:i, item:m, score:best });
+  scanSet.forEach(i => {
+    const m = MEDS[i];
+    const nameTokens = MEDS_LC[i].split(/[^a-z0-9]+/).filter(t => t.length >= 2);
+    const score = ocrCoverageScore(nameTokens, ocrWordsLc);
+    if(score > 40) candidates.push({ idx:i, item:m, score });
   });
   candidates.sort((a,b) => b.score - a.score);
   const top5 = candidates.slice(0, 5);
