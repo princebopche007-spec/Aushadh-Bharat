@@ -1,0 +1,1302 @@
+{
+  "ACECLOFENAC": {
+    "uses": "A pain and anti-inflammatory medicine used for joint pain, back pain, and swelling after injury.",
+    "how": [
+      "Usually taken twice a day after food",
+      "Swallow whole with water, don't crush unless told to"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Nausea",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Swelling of face or throat",
+      "Difficulty breathing"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Taking on an empty stomach",
+      "Long-term use without a doctor's advice"
+    ]
+  },
+  "ACETAZOLAMIDE": {
+    "uses": "Reduces fluid pressure inside the eye (glaucoma) and is also used to prevent altitude sickness.",
+    "how": [
+      "Taken as directed, often 1–4 times a day",
+      "Take with food to reduce stomach upset"
+    ],
+    "sideEffects": [
+      "Tingling in hands, feet, or lips",
+      "Increased urination",
+      "Taste changes",
+      "Fatigue"
+    ],
+    "seeDoctor": [
+      "Severe skin rash",
+      "Yellowing of skin or eyes",
+      "Confusion",
+      "Unusual bruising or bleeding"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving if you feel drowsy or tingly"
+    ]
+  },
+  "ACETYLSALICYLIC ACID": {
+    "uses": "Also called Aspirin. Used in low doses to prevent heart attacks and strokes, and in higher doses for pain and fever.",
+    "how": [
+      "Low-dose tablets are usually taken once daily",
+      "Take with or after food to protect the stomach"
+    ],
+    "sideEffects": [
+      "Stomach irritation",
+      "Heartburn",
+      "Easy bruising"
+    ],
+    "seeDoctor": [
+      "Black stools or vomiting blood",
+      "Ringing in the ears",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Giving to children under 16 (risk of Reye's syndrome)",
+      "Alcohol",
+      "Combining with other painkillers without advice"
+    ]
+  },
+  "ALBENDAZOLE": {
+    "uses": "An antiparasitic medicine used to treat worm infections in the intestine.",
+    "how": [
+      "Usually taken as a single dose or short course",
+      "Chew or crush the tablet and take with a meal"
+    ],
+    "sideEffects": [
+      "Mild stomach pain",
+      "Headache",
+      "Nausea"
+    ],
+    "seeDoctor": [
+      "Severe abdominal pain",
+      "Yellowing of skin or eyes",
+      "Unusual tiredness"
+    ],
+    "avoid": [
+      "Use during pregnancy without medical advice"
+    ]
+  },
+  "ALLOPURINOL": {
+    "uses": "Lowers uric acid levels in the blood to prevent gout attacks and kidney stones.",
+    "how": [
+      "Taken once daily after food",
+      "Drink plenty of water while on this medicine"
+    ],
+    "sideEffects": [
+      "Mild rash",
+      "Nausea",
+      "Drowsiness"
+    ],
+    "seeDoctor": [
+      "Severe skin rash or blistering",
+      "Fever with rash",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Stopping suddenly during a gout flare without advice"
+    ]
+  },
+  "AMITRIPTYLINE": {
+    "uses": "Used in low doses for nerve pain and to help prevent migraines; in higher doses it treats depression.",
+    "how": [
+      "Usually taken once at night since it can cause drowsiness",
+      "Effects for pain may take 1–2 weeks to show"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dry mouth",
+      "Constipation",
+      "Weight gain"
+    ],
+    "seeDoctor": [
+      "Fast or irregular heartbeat",
+      "Severe confusion",
+      "Thoughts of self-harm",
+      "Difficulty urinating"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving until you know how it affects you",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "AMLODIPINE": {
+    "uses": "A blood pressure medicine that relaxes blood vessels, also used for chest pain (angina).",
+    "how": [
+      "Taken once daily, with or without food",
+      "Take at the same time each day"
+    ],
+    "sideEffects": [
+      "Ankle swelling",
+      "Flushing",
+      "Headache",
+      "Fatigue"
+    ],
+    "seeDoctor": [
+      "Severe dizziness or fainting",
+      "Chest pain that worsens",
+      "Very slow or fast heartbeat"
+    ],
+    "avoid": [
+      "Stopping suddenly without advice",
+      "Grapefruit juice in large amounts"
+    ]
+  },
+  "AMOXICILLIN": {
+    "uses": "An antibiotic used to treat bacterial infections of the ear, throat, chest, urine and skin.",
+    "how": [
+      "Usually taken 2–3 times a day, spaced evenly",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Mild rash"
+    ],
+    "seeDoctor": [
+      "Severe rash or hives",
+      "Difficulty breathing or swallowing",
+      "Severe watery diarrhoea"
+    ],
+    "avoid": [
+      "Stopping early even if you feel better",
+      "Alcohol excess"
+    ]
+  },
+  "AMOXICILLIN + CLAVULANIC ACID": {
+    "uses": "A stronger antibiotic combination used for infections that plain amoxicillin can't fully treat.",
+    "how": [
+      "Usually taken 2–3 times a day with food to reduce stomach upset",
+      "Complete the full course"
+    ],
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Mild rash"
+    ],
+    "seeDoctor": [
+      "Yellowing of skin or eyes",
+      "Severe or bloody diarrhoea",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Stopping the course early",
+      "Alcohol"
+    ]
+  },
+  "ATORVASTATIN": {
+    "uses": "A cholesterol-lowering medicine that reduces the risk of heart attack and stroke.",
+    "how": [
+      "Usually taken once daily, often at night",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Mild muscle aches",
+      "Headache",
+      "Digestive upset"
+    ],
+    "seeDoctor": [
+      "Unexplained muscle pain, tenderness or weakness",
+      "Dark urine",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Grapefruit juice in large amounts",
+      "Alcohol excess",
+      "Stopping suddenly without advice"
+    ]
+  },
+  "AZITHROMYCIN": {
+    "uses": "An antibiotic used for respiratory, skin, and some sexually transmitted infections.",
+    "how": [
+      "Usually taken once daily for 3–5 days",
+      "Take on an empty stomach unless told otherwise"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Stomach pain"
+    ],
+    "seeDoctor": [
+      "Irregular heartbeat",
+      "Severe skin rash",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Stopping the course early",
+      "Antacids within 2 hours of dosing"
+    ]
+  },
+  "BACLOFEN": {
+    "uses": "A muscle relaxant used for muscle spasms and stiffness, often from spinal or nerve conditions.",
+    "how": [
+      "Usually started at a low dose and increased gradually",
+      "Take with food if it upsets your stomach"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Weakness",
+      "Dizziness",
+      "Nausea"
+    ],
+    "seeDoctor": [
+      "Severe confusion",
+      "Difficulty breathing",
+      "Hallucinations"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving until you know how it affects you",
+      "Stopping suddenly (can cause withdrawal)"
+    ]
+  },
+  "CARBAMAZEPINE": {
+    "uses": "Used to control seizures (epilepsy) and certain types of nerve pain, including trigeminal neuralgia.",
+    "how": [
+      "Usually taken 2–3 times a day with food",
+      "Dose is often increased slowly by your doctor"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dizziness",
+      "Nausea",
+      "Blurred vision"
+    ],
+    "seeDoctor": [
+      "Severe skin rash or blistering",
+      "Yellowing of skin or eyes",
+      "Unusual bruising or bleeding",
+      "Fever with sore throat"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Stopping suddenly without medical advice",
+      "Grapefruit juice"
+    ]
+  },
+  "CEFIXIME": {
+    "uses": "An antibiotic used for infections of the throat, ear, urinary tract, and chest.",
+    "how": [
+      "Usually taken once or twice daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Stomach discomfort"
+    ],
+    "seeDoctor": [
+      "Severe or bloody diarrhoea",
+      "Rash or hives",
+      "Difficulty breathing"
+    ],
+    "avoid": [
+      "Stopping the course early"
+    ]
+  },
+  "CETIRIZINE": {
+    "uses": "An antihistamine used to relieve allergy symptoms like sneezing, runny nose, and itchy eyes.",
+    "how": [
+      "Usually taken once daily, with or without food",
+      "Can be taken at night if it makes you drowsy"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dry mouth",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Severe allergic reaction (swelling, difficulty breathing)",
+      "Irregular heartbeat"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving if it makes you sleepy"
+    ]
+  },
+  "CHLOROQUINE": {
+    "uses": "Used to prevent and treat malaria, and sometimes for certain autoimmune conditions.",
+    "how": [
+      "Take exactly as prescribed for prevention or treatment",
+      "Take with food to reduce stomach upset"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Headache",
+      "Itching",
+      "Blurred vision"
+    ],
+    "seeDoctor": [
+      "Vision changes",
+      "Irregular heartbeat",
+      "Severe dizziness",
+      "Ringing in ears"
+    ],
+    "avoid": [
+      "Skipping doses during a malaria prevention course",
+      "Long-term use without eye check-ups"
+    ]
+  },
+  "CHOLECALCIFEROL": {
+    "uses": "Vitamin D3, used to treat or prevent vitamin D deficiency and support bone health.",
+    "how": [
+      "Taken as directed — daily, weekly, or monthly depending on the dose",
+      "Take with a meal containing some fat for better absorption"
+    ],
+    "sideEffects": [
+      "Usually well tolerated",
+      "Mild nausea in some people"
+    ],
+    "seeDoctor": [
+      "Symptoms of too much vitamin D: nausea, vomiting, weakness, confusion (rare with correct dosing)"
+    ],
+    "avoid": [
+      "Taking much higher doses than prescribed"
+    ]
+  },
+  "CIPROFLOXACIN": {
+    "uses": "An antibiotic used for urinary, respiratory, and some gut infections.",
+    "how": [
+      "Usually taken twice daily",
+      "Drink plenty of water; avoid dairy near dosing time"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Tendon pain or swelling",
+      "Severe diarrhoea",
+      "Numbness or tingling",
+      "Rash"
+    ],
+    "avoid": [
+      "Dairy products and antacids near dosing time",
+      "Excess sun exposure",
+      "Strenuous exercise if you notice tendon pain"
+    ]
+  },
+  "CLARITHROMYCIN": {
+    "uses": "An antibiotic used for chest, throat, and skin infections, and as part of ulcer treatment.",
+    "how": [
+      "Usually taken twice daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Taste disturbance",
+      "Nausea",
+      "Stomach upset"
+    ],
+    "seeDoctor": [
+      "Irregular heartbeat",
+      "Severe diarrhoea",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Stopping the course early",
+      "Alcohol"
+    ]
+  },
+  "CLINDAMYCIN": {
+    "uses": "An antibiotic used for skin, dental, and certain deep tissue infections.",
+    "how": [
+      "Usually taken 3–4 times a day with a full glass of water",
+      "Can be taken with food"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Metallic taste"
+    ],
+    "seeDoctor": [
+      "Severe or bloody diarrhoea (can happen even weeks after stopping)",
+      "Rash"
+    ],
+    "avoid": [
+      "Lying down immediately after taking it",
+      "Stopping the course early"
+    ]
+  },
+  "CLONAZEPAM": {
+    "uses": "Used to control seizures and certain anxiety or panic disorders.",
+    "how": [
+      "Take exactly as prescribed, usually once or twice daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dizziness",
+      "Poor coordination"
+    ],
+    "seeDoctor": [
+      "Severe confusion",
+      "Difficulty breathing",
+      "Thoughts of self-harm"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving until you know how it affects you",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "CLOPIDOGREL": {
+    "uses": "A blood-thinning medicine used to prevent heart attacks and strokes, especially after a stent.",
+    "how": [
+      "Usually taken once daily",
+      "Take at the same time each day"
+    ],
+    "sideEffects": [
+      "Easy bruising",
+      "Mild stomach upset"
+    ],
+    "seeDoctor": [
+      "Unusual bleeding or bruising",
+      "Black or bloody stools",
+      "Signs of a stroke"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice (risk of clot)",
+      "Taking with other blood thinners unless told to"
+    ]
+  },
+  "CLOTRIMAZOLE": {
+    "uses": "An antifungal cream or pessary used for fungal skin infections and vaginal thrush.",
+    "how": [
+      "Apply to the affected area as directed, usually 2–3 times daily",
+      "Wash and dry the area before applying"
+    ],
+    "sideEffects": [
+      "Mild burning or irritation at the site"
+    ],
+    "seeDoctor": [
+      "Severe irritation",
+      "No improvement after a week",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Using in the eyes",
+      "Stopping treatment early even if symptoms improve"
+    ]
+  },
+  "DIAZEPAM": {
+    "uses": "Used short-term for anxiety, muscle spasms, and to control seizures.",
+    "how": [
+      "Take exactly as prescribed",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Muscle weakness",
+      "Confusion"
+    ],
+    "seeDoctor": [
+      "Difficulty breathing",
+      "Severe drowsiness or unresponsiveness",
+      "Thoughts of self-harm"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving until you know how it affects you",
+      "Long-term use without medical review"
+    ]
+  },
+  "DICLOFENAC": {
+    "uses": "A pain and anti-inflammatory medicine for joint pain, muscle pain, and swelling.",
+    "how": [
+      "Usually taken 2–3 times a day after food",
+      "Gel forms are applied directly to the painful area"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Swelling of face or difficulty breathing"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Empty-stomach dosing",
+      "Long-term use without medical advice"
+    ]
+  },
+  "DICYCLOMINE": {
+    "uses": "Used to relieve stomach cramps and spasms, including in irritable bowel syndrome.",
+    "how": [
+      "Usually taken before meals, 3–4 times daily",
+      "Follow your doctor's dosing instructions"
+    ],
+    "sideEffects": [
+      "Dry mouth",
+      "Blurred vision",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Difficulty urinating",
+      "Fast heartbeat",
+      "Severe confusion"
+    ],
+    "avoid": [
+      "Driving if it blurs your vision or makes you drowsy",
+      "Alcohol"
+    ]
+  },
+  "DIGOXIN": {
+    "uses": "A heart medicine used to treat certain irregular heart rhythms and heart failure.",
+    "how": [
+      "Taken once daily at the same time",
+      "Do not double a missed dose"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Loss of appetite",
+      "Visual disturbances (seeing yellow/green halos)"
+    ],
+    "seeDoctor": [
+      "Irregular or very slow heartbeat",
+      "Severe nausea or vomiting",
+      "Confusion"
+    ],
+    "avoid": [
+      "Taking extra doses even if you feel unwell",
+      "Skipping regular blood level checks"
+    ]
+  },
+  "DILTIAZEM": {
+    "uses": "A blood pressure and heart rhythm medicine, also used for chest pain (angina).",
+    "how": [
+      "Usually taken once or twice daily",
+      "Swallow extended-release tablets whole, don't crush"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Ankle swelling",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Very slow heartbeat",
+      "Severe dizziness or fainting",
+      "Swelling with breathlessness"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Grapefruit juice"
+    ]
+  },
+  "DOMPERIDONE": {
+    "uses": "Used to relieve nausea, vomiting, and bloating by helping the stomach empty faster.",
+    "how": [
+      "Usually taken 15–30 minutes before meals, up to 3 times a day",
+      "Use for the shortest time needed"
+    ],
+    "sideEffects": [
+      "Dry mouth",
+      "Headache",
+      "Mild stomach cramps"
+    ],
+    "seeDoctor": [
+      "Irregular heartbeat or palpitations",
+      "Fainting",
+      "Unusual breast changes"
+    ],
+    "avoid": [
+      "Use for longer than advised by your doctor",
+      "Combining with certain heart medicines without advice"
+    ]
+  },
+  "DONEPEZIL": {
+    "uses": "Used to help with memory and thinking symptoms in Alzheimer's disease.",
+    "how": [
+      "Usually taken once daily at bedtime",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Vivid dreams",
+      "Loss of appetite"
+    ],
+    "seeDoctor": [
+      "Very slow heartbeat or fainting",
+      "New or worsening confusion"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "DOXYCYCLINE": {
+    "uses": "An antibiotic used for chest, skin, and some sexually transmitted infections, and for malaria prevention.",
+    "how": [
+      "Usually taken once or twice daily with a full glass of water",
+      "Take with food to reduce stomach upset"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Sun sensitivity",
+      "Stomach upset"
+    ],
+    "seeDoctor": [
+      "Severe skin burning after sun exposure",
+      "Difficulty swallowing",
+      "Severe diarrhoea"
+    ],
+    "avoid": [
+      "Lying down right after taking it",
+      "Direct sun exposure without protection",
+      "Dairy or antacids near dosing time"
+    ]
+  },
+  "ENALAPRIL": {
+    "uses": "A blood pressure medicine (ACE inhibitor) also used in heart failure.",
+    "how": [
+      "Usually taken once or twice daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Dry cough",
+      "Dizziness",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Swelling of face, lips or throat",
+      "Severe dizziness or fainting",
+      "Difficulty breathing"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Salt substitutes high in potassium without checking with your doctor"
+    ]
+  },
+  "ETODOLAC": {
+    "uses": "A pain and anti-inflammatory medicine used for arthritis, joint pain, and general pain relief.",
+    "how": [
+      "Usually taken once or twice daily with food",
+      "Swallow whole, don't crush extended-release tablets"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Headache",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Swelling of face or difficulty breathing"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Empty-stomach dosing",
+      "Long-term use without medical advice"
+    ]
+  },
+  "KETOROLAC": {
+    "uses": "A strong short-term pain reliever, often used after surgery or for severe acute pain.",
+    "how": [
+      "Used only for short periods (usually up to 5 days)",
+      "Take with food to protect your stomach"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Drowsiness",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Reduced urination",
+      "Swelling of face or difficulty breathing"
+    ],
+    "avoid": [
+      "Using for longer than your doctor advises",
+      "Alcohol",
+      "Combining with other NSAIDs like ibuprofen or diclofenac"
+    ]
+  },
+  "METFORMIN": {
+    "uses": "A first-line medicine for type 2 diabetes that helps control blood sugar levels.",
+    "how": [
+      "Usually taken with meals to reduce stomach upset",
+      "It can take a few weeks to see the full effect on blood sugar"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Loose motions, especially when starting",
+      "Stomach discomfort",
+      "A metallic taste"
+    ],
+    "seeDoctor": [
+      "Unusual muscle pain along with weakness",
+      "Fast or difficult breathing",
+      "Persistent vomiting",
+      "Unusual tiredness or drowsiness"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Skipping meals right after a dose",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "OMEPRAZOLE": {
+    "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
+    "how": [
+      "Usually taken once daily before breakfast",
+      "Swallow the capsule whole, don't chew"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Stomach pain",
+      "Nausea"
+    ],
+    "seeDoctor": [
+      "Severe or persistent diarrhoea",
+      "Unexplained weight loss",
+      "Difficulty swallowing"
+    ],
+    "avoid": [
+      "Long-term use without medical review"
+    ]
+  },
+  "PANTOPRAZOLE": {
+    "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
+    "how": [
+      "Usually taken once daily before a meal",
+      "Swallow the tablet whole, don't crush"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Diarrhoea",
+      "Stomach pain"
+    ],
+    "seeDoctor": [
+      "Severe or persistent diarrhoea",
+      "Unexplained weight loss",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Long-term use without medical review"
+    ]
+  },
+  "LOSARTAN": {
+    "uses": "A blood pressure medicine (ARB) also used to protect the kidneys in diabetes.",
+    "how": [
+      "Usually taken once daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Dizziness",
+      "Fatigue",
+      "Mild cough"
+    ],
+    "seeDoctor": [
+      "Severe dizziness or fainting",
+      "Swelling of face or throat",
+      "Reduced urination"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Salt substitutes high in potassium without checking with your doctor"
+    ]
+  },
+  "IBUPROFEN": {
+    "uses": "A common pain, fever, and anti-inflammatory medicine used for headaches, muscle pain, and fever.",
+    "how": [
+      "Usually taken every 6–8 hours with food",
+      "Do not exceed the maximum daily dose on the label"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Nausea"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Swelling of face or difficulty breathing"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Empty-stomach dosing",
+      "Long-term daily use without medical advice"
+    ]
+  },
+  "AMBROXOL": {
+    "uses": "A cough medicine that helps loosen and clear mucus from the airways.",
+    "how": [
+      "Usually taken 2-3 times a day",
+      "Can be taken with or without food",
+      "Drink plenty of water alongside it"
+    ],
+    "sideEffects": [
+      "Mild nausea",
+      "Stomach upset",
+      "Dry mouth"
+    ],
+    "seeDoctor": [
+      "Severe skin rash or blistering",
+      "Difficulty breathing",
+      "Persistent cough beyond a week"
+    ],
+    "avoid": [
+      "Combining with other cough suppressants unless advised"
+    ]
+  },
+  "AMIODARONE": {
+    "uses": "Used to control serious irregular heart rhythms.",
+    "how": [
+      "Taken exactly as prescribed, often once daily",
+      "Take with food to reduce stomach upset"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Tremor",
+      "Sensitivity to sunlight"
+    ],
+    "seeDoctor": [
+      "New or worsening breathlessness",
+      "Yellowing of skin or eyes",
+      "Vision changes",
+      "Unexplained cough"
+    ],
+    "avoid": [
+      "Direct sun exposure without protection",
+      "Stopping suddenly without medical advice",
+      "Grapefruit juice"
+    ]
+  },
+  "BISOPROLOL": {
+    "uses": "A beta-blocker used for high blood pressure, chest pain, and certain heart rhythm problems.",
+    "how": [
+      "Taken once daily, usually in the morning",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Fatigue",
+      "Cold hands or feet",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Very slow heartbeat",
+      "Severe breathlessness",
+      "Fainting"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Alcohol in excess"
+    ]
+  },
+  "BUDESONIDE": {
+    "uses": "An inhaled steroid used to control asthma and prevent asthma attacks; also used as a nasal spray for allergies.",
+    "how": [
+      "Used regularly as directed, even when you feel well",
+      "Rinse your mouth with water after using the inhaler"
+    ],
+    "sideEffects": [
+      "Hoarse voice",
+      "Throat irritation",
+      "Oral thrush (with inhaler)"
+    ],
+    "seeDoctor": [
+      "Worsening breathlessness despite using it",
+      "White patches in the mouth",
+      "No improvement in symptoms"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Skipping the mouth rinse after inhaler use"
+    ]
+  },
+  "CANDESARTAN": {
+    "uses": "A blood pressure medicine (ARB) also used in some cases of heart failure.",
+    "how": [
+      "Usually taken once daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Dizziness",
+      "Headache",
+      "Back pain"
+    ],
+    "seeDoctor": [
+      "Swelling of face or throat",
+      "Severe dizziness or fainting",
+      "Reduced urination"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Salt substitutes high in potassium without checking with your doctor"
+    ]
+  },
+  "CEFUROXIME": {
+    "uses": "An antibiotic used for respiratory, urinary, skin, and ENT infections.",
+    "how": [
+      "Usually taken twice daily with food",
+      "Complete the full course"
+    ],
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Stomach discomfort"
+    ],
+    "seeDoctor": [
+      "Severe or bloody diarrhoea",
+      "Rash or hives",
+      "Difficulty breathing"
+    ],
+    "avoid": [
+      "Stopping the course early",
+      "Crushing tablets unless told to"
+    ]
+  },
+  "CHLORPHENIRAMINE": {
+    "uses": "An antihistamine used for allergy symptoms, hay fever, and itching.",
+    "how": [
+      "Usually taken every 4-6 hours as needed",
+      "Can cause drowsiness, so caution when driving"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dry mouth",
+      "Blurred vision"
+    ],
+    "seeDoctor": [
+      "Severe allergic reaction",
+      "Difficulty urinating",
+      "Rapid heartbeat"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving or operating machinery if drowsy"
+    ]
+  },
+  "CILNIDIPINE": {
+    "uses": "A blood pressure medicine that relaxes blood vessels, commonly used for hypertension.",
+    "how": [
+      "Usually taken once daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Dizziness",
+      "Ankle swelling"
+    ],
+    "seeDoctor": [
+      "Severe dizziness or fainting",
+      "Chest pain",
+      "Very slow or fast heartbeat"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Grapefruit juice"
+    ]
+  },
+  "CLOBETASOL": {
+    "uses": "A strong steroid cream/ointment used for severe skin conditions like eczema and psoriasis.",
+    "how": [
+      "Apply a thin layer to the affected area as directed, usually once or twice daily",
+      "Use only on the area advised, for the shortest time needed"
+    ],
+    "sideEffects": [
+      "Thinning of skin with prolonged use",
+      "Mild burning or stinging"
+    ],
+    "seeDoctor": [
+      "Skin infection at the application site",
+      "No improvement after 2 weeks",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Using on the face unless specifically told to",
+      "Using for longer than prescribed",
+      "Covering treated skin tightly unless advised"
+    ]
+  },
+  "CLOZAPINE": {
+    "uses": "Used for schizophrenia that hasn't responded to other treatments.",
+    "how": [
+      "Taken exactly as prescribed, dose adjusted gradually by your doctor",
+      "Regular blood tests are required throughout treatment"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Weight gain",
+      "Increased saliva production"
+    ],
+    "seeDoctor": [
+      "Fever, sore throat, or signs of infection (report immediately)",
+      "Fast heartbeat",
+      "Severe constipation"
+    ],
+    "avoid": [
+      "Skipping required blood tests",
+      "Alcohol",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "DAPAGLIFLOZIN": {
+    "uses": "A diabetes medicine that helps the kidneys remove excess sugar through urine.",
+    "how": [
+      "Usually taken once daily in the morning",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Increased urination",
+      "Genital itching or infection",
+      "Thirst"
+    ],
+    "seeDoctor": [
+      "Signs of a urinary or genital infection",
+      "Unusual tiredness with nausea (rare but serious)",
+      "Dehydration symptoms"
+    ],
+    "avoid": [
+      "Skipping fluids on hot days",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "DESLORATADINE": {
+    "uses": "A non-drowsy antihistamine used for allergy symptoms like sneezing, itching, and runny nose.",
+    "how": [
+      "Taken once daily, with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Dry mouth",
+      "Fatigue (uncommon)"
+    ],
+    "seeDoctor": [
+      "Severe allergic reaction",
+      "Irregular heartbeat"
+    ],
+    "avoid": [
+      "Exceeding the recommended dose"
+    ]
+  },
+  "DEXAMETHASONE": {
+    "uses": "A steroid used to reduce inflammation and swelling in many conditions.",
+    "how": [
+      "Take exactly as prescribed, usually with food",
+      "Do not stop suddenly if used for more than a few days"
+    ],
+    "sideEffects": [
+      "Increased appetite",
+      "Mood changes",
+      "Trouble sleeping"
+    ],
+    "seeDoctor": [
+      "Severe stomach pain",
+      "Signs of infection",
+      "Vision changes",
+      "Severe mood or behaviour changes"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Live vaccines without checking with your doctor"
+    ]
+  },
+  "DULOXETINE": {
+    "uses": "Used for depression, anxiety, and certain types of nerve pain.",
+    "how": [
+      "Usually taken once daily",
+      "Swallow the capsule whole, don't crush or open it"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Dry mouth",
+      "Fatigue",
+      "Sweating"
+    ],
+    "seeDoctor": [
+      "Thoughts of self-harm",
+      "Yellowing of skin or eyes",
+      "Severe mood changes"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "ESCITALOPRAM": {
+    "uses": "Used to treat depression and anxiety disorders.",
+    "how": [
+      "Usually taken once daily, with or without food",
+      "Effects may take 2-4 weeks to become noticeable"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Dry mouth",
+      "Sleep changes",
+      "Reduced sex drive"
+    ],
+    "seeDoctor": [
+      "Thoughts of self-harm",
+      "Severe agitation or confusion",
+      "Unusual bleeding"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "FEBUXOSTAT": {
+    "uses": "Lowers uric acid levels to prevent gout attacks, used when allopurinol isn't suitable.",
+    "how": [
+      "Taken once daily, with or without food",
+      "Drink plenty of water"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Joint pain",
+      "Mild rash"
+    ],
+    "seeDoctor": [
+      "Severe skin rash",
+      "Chest pain",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Stopping during a gout flare without medical advice"
+    ]
+  },
+  "FLUCONAZOLE": {
+    "uses": "An antifungal medicine used for yeast infections and fungal skin/nail infections.",
+    "how": [
+      "Often taken as a single dose or short course, with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Nausea",
+      "Stomach discomfort"
+    ],
+    "seeDoctor": [
+      "Yellowing of skin or eyes",
+      "Severe skin rash",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Alcohol excess",
+      "Taking with certain other medicines without checking"
+    ]
+  },
+  "GLIMEPIRIDE": {
+    "uses": "Used to control blood sugar in type 2 diabetes by helping the pancreas release more insulin.",
+    "how": [
+      "Usually taken once daily with breakfast or the first main meal",
+      "Don't skip meals after taking it"
+    ],
+    "sideEffects": [
+      "Low blood sugar (shakiness, sweating, hunger)",
+      "Headache",
+      "Nausea"
+    ],
+    "seeDoctor": [
+      "Severe low blood sugar symptoms (confusion, fainting)",
+      "Skin rash",
+      "Yellowing of skin or eyes"
+    ],
+    "avoid": [
+      "Skipping meals after a dose",
+      "Alcohol",
+      "Missing regular blood sugar checks"
+    ]
+  },
+  "HYDROXYCHLOROQUINE": {
+    "uses": "Used for certain autoimmune conditions like rheumatoid arthritis and lupus, and for malaria.",
+    "how": [
+      "Taken with food or milk to reduce stomach upset",
+      "Effects for autoimmune conditions can take weeks to months"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Stomach upset",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Vision changes (regular eye check-ups are needed)",
+      "Muscle weakness",
+      "Irregular heartbeat"
+    ],
+    "avoid": [
+      "Skipping recommended eye examinations",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "LEVOCETIRIZINE": {
+    "uses": "An antihistamine used for allergy symptoms such as sneezing, itching, and hives.",
+    "how": [
+      "Usually taken once daily, often at night",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Drowsiness",
+      "Dry mouth",
+      "Fatigue"
+    ],
+    "seeDoctor": [
+      "Severe allergic reaction",
+      "Irregular heartbeat"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving if it makes you drowsy"
+    ]
+  },
+  "MONTELUKAST": {
+    "uses": "Used to prevent asthma symptoms and to relieve allergic rhinitis (hay fever).",
+    "how": [
+      "Usually taken once daily in the evening",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Stomach pain",
+      "Mild fatigue"
+    ],
+    "seeDoctor": [
+      "Mood or behaviour changes",
+      "Difficulty breathing that worsens",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Using as a rescue inhaler substitute",
+      "Stopping suddenly without medical advice"
+    ]
+  },
+  "TELMISARTAN": {
+    "uses": "A blood pressure medicine (ARB) that relaxes blood vessels to lower blood pressure.",
+    "how": [
+      "Usually taken once daily",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Dizziness",
+      "Back pain",
+      "Fatigue"
+    ],
+    "seeDoctor": [
+      "Swelling of face or throat",
+      "Severe dizziness or fainting",
+      "Reduced urination"
+    ],
+    "avoid": [
+      "Stopping suddenly without medical advice",
+      "Salt substitutes high in potassium without checking with your doctor"
+    ]
+  }
+}
