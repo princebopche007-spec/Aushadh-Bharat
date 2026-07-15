@@ -415,9 +415,12 @@ async function preprocessForOCR(sourceCanvas) {
     return basicPreprocess(sourceCanvas);
   }
 
+  const tick = () => new Promise(r => setTimeout(r, 0));
+
   const src = cv.imread(sourceCanvas);
   const gray = new cv.Mat();
   cv.cvtColor(src, gray, cv.COLOR_RGBA2GRAY);
+  await tick();
 
   // Deskew: find the dominant text angle via minAreaRect on thresholded
   // foreground pixels, then rotate to straighten it.
@@ -445,6 +448,7 @@ async function preprocessForOCR(sourceCanvas) {
     console.warn('Deskew step failed, continuing without it:', e);
     gray.copyTo(deskewed);
   }
+  await tick();
 
   // Adaptive threshold handles glare/uneven lighting on glossy strips
   // better than a single global threshold.
@@ -454,11 +458,13 @@ async function preprocessForOCR(sourceCanvas) {
     cv.ADAPTIVE_THRESH_GAUSSIAN_C, cv.THRESH_BINARY,
     31, 15
   );
+  await tick();
 
   // Mild sharpening to crisp up character edges after thresholding.
   const sharpened = new cv.Mat();
   const kernel = cv.matFromArray(3, 3, cv.CV_32F, [0, -1, 0, -1, 5, -1, 0, -1, 0]);
   cv.filter2D(thresholded, sharpened, -1, kernel);
+  await tick();
 
   const outCanvas = document.createElement('canvas');
   outCanvas.width = sharpened.cols;
@@ -558,7 +564,7 @@ function setupScan() {
       // deskew/threshold/sharpen passes on a multi-thousand-pixel-wide
       // image can lock up the main thread for a long time (looks like a
       // full page freeze). Cap the width before handing it to OpenCV.
-      const MAX_OCR_WIDTH = 1100;
+      const MAX_OCR_WIDTH = 800;
       let ocrInput = canvas;
       if (canvas.width > MAX_OCR_WIDTH) {
         const scale = MAX_OCR_WIDTH / canvas.width;
@@ -568,11 +574,19 @@ function setupScan() {
         small.getContext('2d').drawImage(canvas, 0, 0, small.width, small.height);
         ocrInput = small;
       }
-      const processedCanvas = await preprocessForOCR(ocrInput);
+
+      // Hard safety net: if preprocessing + OCR together take longer than
+      // this, bail out with an error instead of leaving the UI hung.
+      const withTimeout = (promise, ms, label) => Promise.race([
+        promise,
+        new Promise((_, reject) => setTimeout(() => reject(new Error(`${label} timed out`)), ms))
+      ]);
+
+      const processedCanvas = await withTimeout(preprocessForOCR(ocrInput), 20000, 'Image enhancement');
 
       status.innerHTML = `Reading text from image…<div class="progress-track"><div class="progress-fill" id="progressFill" style="width:65%"></div></div>`;
       const worker = await getTesseractWorker();
-      const { data } = await worker.recognize(processedCanvas, {}, { text: true });
+      const { data } = await withTimeout(worker.recognize(processedCanvas, {}, { text: true }), 20000, 'Text recognition');
 
       const fill = document.getElementById('progressFill');
       if (fill) fill.style.width = '100%';
