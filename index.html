@@ -281,6 +281,13 @@ function handleRouteProcessing() {
 }
 
 function renderView(view, data = null) {
+  // Release any still-open camera stream from the previous view before we
+  // tear down its DOM — otherwise getUserMedia() gets called again next
+  // time the scan view mounts while the old stream is still live, which
+  // can hang/freeze the camera on some devices (multiple open handles to
+  // the same physical camera).
+  stopActiveCameraStream();
+
   const app = document.getElementById('app');
   const template = document.getElementById(`tpl-${view}`);
   if (!template) return;
@@ -354,6 +361,19 @@ function setupSearch() {
 }
 
 // --- SCAN VIEW (Tesseract.js OCR + OpenCV.js preprocessing) ---
+// Tracks the currently-open camera stream (if any) so it can be released
+// whenever we navigate away from the scan view. Without this, re-entering
+// the scan view opens a second/third getUserMedia() handle to the same
+// camera while the old one is still live, which is a common cause of the
+// video feed freezing/hanging on mobile browsers.
+let activeCameraStream = null;
+function stopActiveCameraStream() {
+  if (activeCameraStream) {
+    activeCameraStream.getTracks().forEach(track => track.stop());
+    activeCameraStream = null;
+  }
+}
+
 let tesseractWorkerPromise = null;
 function getTesseractWorker() {
   if (!tesseractWorkerPromise) {
@@ -475,11 +495,21 @@ function setupScan() {
   const progressFill = document.getElementById('progressFill');
   const results = document.getElementById('scanResults');
 
+  // Make sure any leftover stream from a prior scan-view mount is closed
+  // before opening a new one (belt-and-suspenders alongside the cleanup
+  // in renderView()).
+  stopActiveCameraStream();
+
   let mediaStream = null;
   let torchOn = false;
 
   navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } })
-    .then(s => { mediaStream = s; video.srcObject = s; video.play(); })
+    .then(s => {
+      mediaStream = s;
+      activeCameraStream = s;
+      video.srcObject = s;
+      video.play();
+    })
     .catch(() => { status.innerHTML = "Camera access denied. Please allow camera permission and reload."; });
 
   torchBtn.addEventListener('click', async () => {
