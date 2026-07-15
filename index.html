@@ -550,7 +550,25 @@ function setupScan() {
 
     try {
       status.innerHTML = `Enhancing image (deskew, contrast)…<div class="progress-track"><div class="progress-fill" id="progressFill" style="width:40%"></div></div>`;
-      const processedCanvas = await preprocessForOCR(canvas);
+      // Yield to the browser so the status text above actually paints
+      // before the heavy synchronous OpenCV work below starts — without
+      // this, the UI can appear to freeze on the previous frame.
+      await new Promise(r => setTimeout(r, 30));
+      // OCR doesn't need full camera resolution, and running OpenCV's
+      // deskew/threshold/sharpen passes on a multi-thousand-pixel-wide
+      // image can lock up the main thread for a long time (looks like a
+      // full page freeze). Cap the width before handing it to OpenCV.
+      const MAX_OCR_WIDTH = 1100;
+      let ocrInput = canvas;
+      if (canvas.width > MAX_OCR_WIDTH) {
+        const scale = MAX_OCR_WIDTH / canvas.width;
+        const small = document.createElement('canvas');
+        small.width = MAX_OCR_WIDTH;
+        small.height = Math.round(canvas.height * scale);
+        small.getContext('2d').drawImage(canvas, 0, 0, small.width, small.height);
+        ocrInput = small;
+      }
+      const processedCanvas = await preprocessForOCR(ocrInput);
 
       status.innerHTML = `Reading text from image…<div class="progress-track"><div class="progress-fill" id="progressFill" style="width:65%"></div></div>`;
       const worker = await getTesseractWorker();
