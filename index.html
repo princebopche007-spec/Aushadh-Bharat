@@ -407,6 +407,15 @@ function waitForOpenCV(timeoutMs = 8000) {
 // threshold -> mild sharpening. Returns a new canvas ready for OCR.
 // Falls back to a plain grayscale/contrast pass if OpenCV isn't available.
 async function preprocessForOCR(sourceCanvas) {
+  // OpenCV.js path disabled: it was hanging the main thread on some
+  // devices (cv.imread() appears to get called before the WASM runtime
+  // is fully ready, and blocks indefinitely instead of erroring). Using
+  // the lightweight plain-canvas fallback for everyone instead — it's
+  // less powerful (no deskew) but fast and reliable.
+  return basicPreprocess(sourceCanvas);
+}
+
+async function preprocessForOCR_openCVDisabled(sourceCanvas) {
   let cv;
   try {
     cv = await waitForOpenCV();
