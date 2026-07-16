@@ -380,7 +380,32 @@ function getTesseractWorker() {
     // 'eng_best' is a more accurate (but slightly larger) trained model than
     // the default 'eng' — worth it since we're OCR-ing small strip text.
     tesseractWorkerPromise = Tesseract.createWorker('eng', 1, {
-      langPath: 'https://tessdata.projectnaptha.com/4.0.0_best'
+      langPath: 'https://tessdata.projectnaptha.com/4.0.0_best',
+      // Surfaces real Tesseract progress (worker init, model load, OCR
+      // recognition) both in the console and on the on-screen progress bar.
+      // Without this, worker creation and recognition are silent — if
+      // either one stalls (e.g. the worker's own internal fetch for its
+      // core WASM hangs), there is no signal at all that anything is
+      // happening, which is what made a genuine hang look identical to a
+      // fast, silent success.
+      logger: m => {
+        console.log('[tesseract]', m.status, m.progress);
+        if (typeof m.progress === 'number') {
+          const fill = document.getElementById('progressFill');
+          if (fill) {
+            // Our own crop/preprocess steps already own the 0-65% band;
+            // let Tesseract's own progress (worker load + recognition)
+            // animate the remaining 65-98% instead of sitting static.
+            fill.style.width = (65 + Math.round(m.progress * 33)) + '%';
+          }
+        }
+      }
+    }).catch(err => {
+      // If worker creation itself fails, don't leave future scan attempts
+      // stuck reusing this same rejected promise forever — reset so the
+      // next capture can try creating the worker again.
+      tesseractWorkerPromise = null;
+      throw err;
     });
   }
   return tesseractWorkerPromise;
@@ -594,7 +619,12 @@ function setupScan() {
       const processedCanvas = await withTimeout(preprocessForOCR(ocrInput), 20000, 'Image enhancement');
 
       status.innerHTML = `Reading text from image…<div class="progress-track"><div class="progress-fill" id="progressFill" style="width:65%"></div></div>`;
-      const worker = await getTesseractWorker();
+      // Worker creation previously had no timeout at all — if it stalled
+      // (e.g. the worker's own internal fetch for its core WASM hung),
+      // execution would sit on this line forever with no error and no
+      // console output, which is exactly the "stuck, nothing in console"
+      // symptom this was causing.
+      const worker = await withTimeout(getTesseractWorker(), 15000, 'OCR engine setup');
       const { data } = await withTimeout(worker.recognize(processedCanvas, {}, { text: true }), 20000, 'Text recognition');
 
       const fill = document.getElementById('progressFill');
@@ -603,7 +633,8 @@ function setupScan() {
       processOCRText(data.text || '');
     } catch (err) {
       console.error(err);
-      status.innerText = "Error analyzing image. Try again with better lighting.";
+      const reason = err && err.message ? ` (${err.message})` : '';
+      status.innerText = `Error analyzing image${reason}. Try again with better lighting.`;
       captureBtn.disabled = false;
     }
   });
