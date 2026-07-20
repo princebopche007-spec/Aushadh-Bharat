@@ -20,7 +20,19 @@
     "avoid": [
       "Alcohol",
       "Taking on an empty stomach",
-      "Long-term use without a doctor's advice"
+      "Long-term use without a doctor's advice",
+      "Use in pregnancy, especially the third trimester, without medical advice"
+    ],
+    "brands": [
+      "Hifenac",
+      "Zerodol",
+      "Aceclo",
+      "Dolokind",
+      "ACYTON"
+    ],
+    "forms": [
+      "Tablet (oral) — for joint/back pain and general inflammation",
+      "Topical gel — applied directly over the painful joint/muscle, e.g. Hifenac-P Gel"
     ]
   },
   "ACETAZOLAMIDE": {
@@ -44,6 +56,17 @@
     "avoid": [
       "Alcohol",
       "Driving if you feel drowsy or tingly"
+    ],
+    "brands": [
+      "Diamox",
+      "Acetamide",
+      "Avva",
+      "Zolamide",
+      "Iopar-SR"
+    ],
+    "forms": [
+      "Tablet (oral) — glaucoma, altitude sickness (most common household form)",
+      "Injection (IV) — hospital use only, for acute glaucoma or fluid overload"
     ]
   },
   "ACETYLSALICYLIC ACID": {
@@ -66,6 +89,13 @@
       "Giving to children under 16 (risk of Reye's syndrome)",
       "Alcohol",
       "Combining with other painkillers without advice"
+    ],
+    "brands": [
+      "Ecosprin",
+      "Disprin",
+      "Loprin",
+      "Colsprin",
+      "Delisprin"
     ]
   },
   "ALBENDAZOLE": {
@@ -82,10 +112,18 @@
     "seeDoctor": [
       "Severe abdominal pain",
       "Yellowing of skin or eyes",
-      "Unusual tiredness"
+      "Unusual tiredness",
+      "Fever, sore throat, or unusual bruising/bleeding (rare blood-count effects, especially with repeated courses)"
     ],
     "avoid": [
       "Use during pregnancy without medical advice"
+    ],
+    "brands": [
+      "Zentel",
+      "Noworm",
+      "Bandy",
+      "Albonox",
+      "Albenic"
     ]
   },
   "ALLOPURINOL": {
@@ -107,6 +145,17 @@
     "avoid": [
       "Alcohol",
       "Stopping suddenly during a gout flare without advice"
+    ],
+    "brands": [
+      "Zyloric",
+      "Lopurin",
+      "Alurick",
+      "Zyloprim",
+      "Aloprim"
+    ],
+    "forms": [
+      "Tablet (oral) — long-term gout prevention (most common household form)",
+      "Injection (IV) — hospital use only, e.g. during chemotherapy"
     ]
   },
   "AMITRIPTYLINE": {
@@ -131,6 +180,13 @@
       "Alcohol",
       "Driving until you know how it affects you",
       "Stopping suddenly without medical advice"
+    ],
+    "brands": [
+      "Tryptomer",
+      "Amitone",
+      "Elimel",
+      "Amitril",
+      "Sarotena"
     ]
   },
   "AMLODIPINE": {
@@ -153,6 +209,13 @@
     "avoid": [
       "Stopping suddenly without advice",
       "Grapefruit juice in large amounts"
+    ],
+    "brands": [
+      "Amlong",
+      "Amlopres",
+      "Amlokind",
+      "Amlopin",
+      "Amlodac"
     ]
   },
   "AMOXICILLIN": {
@@ -172,8 +235,18 @@
       "Severe watery diarrhoea"
     ],
     "avoid": [
-      "Stopping early even if you feel better",
-      "Alcohol excess"
+      "Stopping early even if you feel better"
+    ],
+    "brands": [
+      "Novamox",
+      "Mox",
+      "Wymox",
+      "Moxikem",
+      "Almox"
+    ],
+    "forms": [
+      "Capsule/Tablet/Syrup (oral) — most common household form",
+      "Injection (IV) — hospital use only, for more serious infections"
     ]
   },
   "AMOXICILLIN + CLAVULANIC ACID": {
@@ -195,6 +268,17 @@
     "avoid": [
       "Stopping the course early",
       "Alcohol"
+    ],
+    "brands": [
+      "Augmentin",
+      "Clavam",
+      "Moxikind-CV",
+      "Novaclox",
+      "Fightox"
+    ],
+    "forms": [
+      "Tablet/Syrup (oral) — most common household form",
+      "Injection (IV) — hospital use only"
     ]
   },
   "ATORVASTATIN": {
@@ -217,6 +301,13 @@
       "Grapefruit juice in large amounts",
       "Alcohol excess",
       "Stopping suddenly without advice"
+    ],
+    "brands": [
+      "Storvas",
+      "Atorva",
+      "Lipicure",
+      "Tonact",
+      "Attor"
     ]
   },
   "AZITHROMYCIN": {
@@ -238,6 +329,13 @@
     "avoid": [
       "Stopping the course early",
       "Antacids within 2 hours of dosing"
+    ],
+    "brands": [
+      "Azithral",
+      "Azee",
+      "Azicip",
+      "Aziwok",
+      "Azimax"
     ]
   },
   "BACLOFEN": {
@@ -261,6 +359,12 @@
       "Alcohol",
       "Driving until you know how it affects you",
       "Stopping suddenly (can cause withdrawal)"
+    ],
+    "brands": [
+      "Liofen",
+      "Lioresal",
+      "Baclosign",
+      "Bacloheal"
     ]
   },
   "CARBAMAZEPINE": {
@@ -285,6 +389,13 @@
       "Alcohol",
       "Stopping suddenly without medical advice",
       "Grapefruit juice"
+    ],
+    "brands": [
+      "Tegretol",
+      "Mazetol",
+      "Tegrital",
+      "Zeptol",
+      "Carmaz"
     ]
   },
   "CEFIXIME": {
@@ -301,10 +412,19 @@
     "seeDoctor": [
       "Severe or bloody diarrhoea",
       "Rash or hives",
-      "Difficulty breathing"
+      "Difficulty breathing",
+      "Confusion, convulsions, or unusual movements (rare, more likely with reduced kidney function)",
+      "Unusual bruising or bleeding"
     ],
     "avoid": [
       "Stopping the course early"
+    ],
+    "brands": [
+      "Taxim-O",
+      "Zifi",
+      "Cefi",
+      "Cefspan",
+      "Suprax"
     ]
   },
   "CETIRIZINE": {
@@ -325,6 +445,13 @@
     "avoid": [
       "Alcohol",
       "Driving if it makes you sleepy"
+    ],
+    "brands": [
+      "Alerid",
+      "Cetzine",
+      "Zyrtec",
+      "Okacet",
+      "Cetcip"
     ]
   },
   "CHLOROQUINE": {
@@ -348,10 +475,21 @@
     "avoid": [
       "Skipping doses during a malaria prevention course",
       "Long-term use without eye check-ups"
+    ],
+    "brands": [
+      "Lariago",
+      "Nivaquine-P",
+      "Malaquin",
+      "Maliago",
+      "Larquin"
+    ],
+    "forms": [
+      "Tablet/Syrup (oral) — malaria prevention/treatment at home",
+      "Injection — hospital use only, for severe malaria"
     ]
   },
   "CHOLECALCIFEROL": {
-    "uses": "Vitamin D3, used to treat or prevent vitamin D deficiency and support bone health.",
+    "uses": "Vitamin D3 — a fat-soluble vitamin the body needs to absorb calcium and keep bones, teeth, and muscles healthy. Used to treat or prevent vitamin D deficiency, and to support treatment of bone conditions like osteoporosis, rickets, and osteomalacia. Very commonly prescribed in India, since limited sun exposure, indoor lifestyles, and covered clothing mean deficiency is widespread even in a sunny country.",
     "how": [
       "Taken as directed — daily, weekly, or monthly depending on the dose",
       "Take with a meal containing some fat for better absorption"
@@ -365,10 +503,21 @@
     ],
     "avoid": [
       "Taking much higher doses than prescribed"
+    ],
+    "brands": [
+      "Calcirol",
+      "Uprise-D3",
+      "D-Rise",
+      "Arachitol",
+      "Sunbless"
+    ],
+    "forms": [
+      "Sachet/granules and capsules (oral) — most common household form, often a single high dose (e.g. 60,000 IU)",
+      "Injection (IM) — e.g. Arachitol, usually hospital/clinic-administered for severe deficiency"
     ]
   },
   "CIPROFLOXACIN": {
-    "uses": "An antibiotic used for urinary, respiratory, and some gut infections.",
+    "uses": "A broad-spectrum antibiotic (fluoroquinolone) used for urinary tract, respiratory, and some gut and typhoid infections. Also formulated as eye or ear drops for bacterial eye/ear infections, and as an IV form for more serious infections treated in hospital. It works by blocking bacteria from copying their own DNA, so it has no effect on viral infections like a cold or flu.",
     "how": [
       "Usually taken twice daily",
       "Drink plenty of water; avoid dairy near dosing time"
@@ -382,16 +531,31 @@
       "Tendon pain or swelling",
       "Severe diarrhoea",
       "Numbness or tingling",
-      "Rash"
+      "Rash",
+      "Seizures or convulsions",
+      "Irregular heartbeat",
+      "Unusual mood or mental changes (confusion, agitation, or severe anxiety)"
     ],
     "avoid": [
       "Dairy products and antacids near dosing time",
       "Excess sun exposure",
       "Strenuous exercise if you notice tendon pain"
+    ],
+    "brands": [
+      "Ciplox",
+      "Cifran",
+      "Ciprobid",
+      "Ciprodac",
+      "Cipro"
+    ],
+    "forms": [
+      "Tablet/capsule/syrup (oral) — for systemic infections, most common household form",
+      "Eye/ear drops — for bacterial conjunctivitis or ear infections, e.g. Ciplox Eye/Ear Drops",
+      "Injection (IV) — hospital use only, for more serious infections"
     ]
   },
   "CLARITHROMYCIN": {
-    "uses": "An antibiotic used for chest, throat, and skin infections, and as part of ulcer treatment.",
+    "uses": "An antibiotic (macrolide) used for chest, throat, sinus, and skin infections. Also used as part of a combination treatment to clear H. pylori, the bacteria responsible for many stomach ulcers. Often prescribed as an alternative for people who are allergic to penicillin.",
     "how": [
       "Usually taken twice daily",
       "Can be taken with or without food"
@@ -409,10 +573,17 @@
     "avoid": [
       "Stopping the course early",
       "Alcohol"
+    ],
+    "brands": [
+      "Claribid",
+      "Clarinova",
+      "Clarigard",
+      "Zoclar",
+      "Maclar"
     ]
   },
   "CLINDAMYCIN": {
-    "uses": "An antibiotic used for skin, dental, and certain deep tissue infections.",
+    "uses": "An antibiotic used for skin, dental, bone, and certain deep tissue infections, especially ones that don't respond well to more commonly used antibiotics. Available as an oral capsule for infections inside the body and as a topical gel or lotion for acne. Often chosen for people allergic to penicillin, or for infections involving bacteria that don't need oxygen to grow (anaerobic bacteria).",
     "how": [
       "Usually taken 3–4 times a day with a full glass of water",
       "Can be taken with food"
@@ -429,10 +600,22 @@
     "avoid": [
       "Lying down immediately after taking it",
       "Stopping the course early"
+    ],
+    "brands": [
+      "Dalacin",
+      "Clindac",
+      "Climycin",
+      "Clindac-A",
+      "Clinmax"
+    ],
+    "forms": [
+      "Capsule (oral) — for systemic infections",
+      "Topical gel/lotion — for acne, e.g. Clindac-A Gel",
+      "Injection (IV) — hospital use only, for serious infections"
     ]
   },
   "CLONAZEPAM": {
-    "uses": "Used to control seizures and certain anxiety or panic disorders.",
+    "uses": "A benzodiazepine used to control certain seizure disorders (including absence seizures) and to manage panic disorder or severe anxiety. It works by calming overactive electrical activity in the brain. Usually prescribed for short-term use, or carefully monitored long-term use, because of the risk of dependence.",
     "how": [
       "Take exactly as prescribed, usually once or twice daily",
       "Can be taken with or without food"
@@ -451,10 +634,16 @@
       "Alcohol",
       "Driving until you know how it affects you",
       "Stopping suddenly without medical advice"
+    ],
+    "brands": [
+      "Clonotril",
+      "Lonazep",
+      "Rivotril",
+      "Epitril"
     ]
   },
   "CLOPIDOGREL": {
-    "uses": "A blood-thinning medicine used to prevent heart attacks and strokes, especially after a stent.",
+    "uses": "A blood-thinning (antiplatelet) medicine that stops platelets from sticking together and forming clots. Used to prevent heart attacks and strokes, especially in people with a history of one, and is critical after a coronary stent to stop the stent from clotting shut. Often prescribed alongside low-dose aspirin for a set period after a stent procedure or heart attack.",
     "how": [
       "Usually taken once daily",
       "Take at the same time each day"
@@ -471,10 +660,17 @@
     "avoid": [
       "Stopping suddenly without medical advice (risk of clot)",
       "Taking with other blood thinners unless told to"
+    ],
+    "brands": [
+      "Clopilet",
+      "Deplatt",
+      "Clopivas",
+      "Plavix",
+      "Clavix"
     ]
   },
   "CLOTRIMAZOLE": {
-    "uses": "An antifungal cream or pessary used for fungal skin infections and vaginal thrush.",
+    "uses": "An antifungal used for fungal skin infections (like ringworm and athlete's foot) and vaginal thrush. It comes as a cream or powder for the skin, a vaginal pessary/tablet or cream for thrush, and an oral 'mouth paint' or lozenge for oral thrush — the right form and application method depends on which one you have, so check the packaging.",
     "how": [
       "Apply to the affected area as directed, usually 2–3 times daily",
       "Wash and dry the area before applying"
@@ -490,10 +686,22 @@
     "avoid": [
       "Using in the eyes",
       "Stopping treatment early even if symptoms improve"
+    ],
+    "brands": [
+      "Candid",
+      "Canesten",
+      "Candid-V",
+      "Canditrim",
+      "Clocip"
+    ],
+    "forms": [
+      "Cream/powder — for skin fungal infections",
+      "Vaginal pessary/tablet or cream — for vaginal thrush, e.g. Candid-V",
+      "Oral mouth paint/lozenge — for oral thrush"
     ]
   },
   "DIAZEPAM": {
-    "uses": "Used short-term for anxiety, muscle spasms, and to control seizures.",
+    "uses": "A benzodiazepine used short-term for anxiety, muscle spasms, and to control seizures; also used to ease alcohol withdrawal symptoms and to calm patients before certain medical or dental procedures. It works by calming overactive nerve activity in the brain. In hospitals it's also given as an injection or rectal gel for emergency seizure control.",
     "how": [
       "Take exactly as prescribed",
       "Can be taken with or without food"
@@ -512,6 +720,17 @@
       "Alcohol",
       "Driving until you know how it affects you",
       "Long-term use without medical review"
+    ],
+    "brands": [
+      "Calmpose",
+      "Valium",
+      "Placidox",
+      "Anxol",
+      "Alzepam"
+    ],
+    "forms": [
+      "Tablet (oral) — most common household form",
+      "Injection/rectal gel — hospital or emergency use for active seizures"
     ]
   },
   "DICLOFENAC": {
@@ -957,11 +1176,13 @@
     "seeDoctor": [
       "Severe or bloody diarrhoea",
       "Rash or hives",
-      "Difficulty breathing"
+      "Difficulty breathing",
+      "Unusual bruising or bleeding"
     ],
     "avoid": [
       "Stopping the course early",
-      "Crushing tablets unless told to"
+      "Crushing tablets unless told to",
+      "Relying solely on hormonal birth control pills during treatment — antibiotics can occasionally reduce how well they work"
     ]
   },
   "CHLORPHENIRAMINE": {
@@ -1297,6 +1518,549 @@
     "avoid": [
       "Stopping suddenly without medical advice",
       "Salt substitutes high in potassium without checking with your doctor"
+    ]
+  },
+  "RANITIDINE": {
+    "uses": "Reduces stomach acid; used for acidity, heartburn, and ulcers. Note: removed from India's NLEM in 2022 and under CDSCO monitoring for a possible cancer-linked impurity (NDMA), but it remains legally sold over the counter in India (e.g. as Aciloc, Rantac, Zinetac) as of the CDSCO's latest public statements.",
+    "how": [
+      "Usually taken before meals or at bedtime, as directed",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Constipation or diarrhoea",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Persistent stomach pain",
+      "Difficulty swallowing"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Self-medicating for long periods without medical review"
+    ]
+  },
+  "PARACETAMOL": {
+    "uses": "A pain reliever and fever reducer used for headache, body ache, and fever.",
+    "how": [
+      "Can be taken with or without food",
+      "Leave a gap of at least 4-6 hours between doses"
+    ],
+    "sideEffects": [
+      "Nausea (uncommon at normal doses)",
+      "Rash (rare)"
+    ],
+    "seeDoctor": [
+      "Fever lasting more than 3 days",
+      "Yellowing of skin or eyes",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Exceeding the recommended daily dose",
+      "Alcohol",
+      "Taking with other paracetamol-containing products at the same time"
+    ]
+  },
+  "ONDANSETRON": {
+    "uses": "Prevents and treats nausea and vomiting, including after surgery or chemotherapy.",
+    "how": [
+      "Usually taken as a single dose when needed, or as directed by your doctor",
+      "Tablet can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Constipation",
+      "Tiredness"
+    ],
+    "seeDoctor": [
+      "Irregular heartbeat",
+      "Severe stomach pain",
+      "Vision changes"
+    ],
+    "avoid": [
+      "Using regularly without medical advice",
+      "Alcohol"
+    ]
+  },
+  "METRONIDAZOLE": {
+    "uses": "An antibiotic used for infections caused by certain bacteria and parasites, including stomach and dental infections.",
+    "how": [
+      "Usually taken with food to reduce stomach upset",
+      "Complete the full course even if you feel better"
+    ],
+    "sideEffects": [
+      "Metallic taste",
+      "Nausea",
+      "Dry mouth"
+    ],
+    "seeDoctor": [
+      "Numbness or tingling in hands/feet",
+      "Severe rash",
+      "No improvement after a few days"
+    ],
+    "avoid": [
+      "Alcohol during treatment and for 2 days after",
+      "Stopping the course early"
+    ]
+  },
+  "LOPERAMIDE": {
+    "uses": "Controls sudden diarrhoea by slowing down gut movement.",
+    "how": [
+      "Take after each loose stool, as directed",
+      "Drink plenty of fluids alongside to prevent dehydration"
+    ],
+    "sideEffects": [
+      "Constipation",
+      "Stomach cramps",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Diarrhoea with high fever or blood in stools",
+      "No improvement after 2 days",
+      "Severe bloating"
+    ],
+    "avoid": [
+      "Use in young children without medical advice",
+      "Using for more than 2 days without consulting a doctor"
+    ]
+  },
+  "RABEPRAZOLE": {
+    "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
+    "how": [
+      "Usually taken once daily before breakfast",
+      "Swallow the tablet whole, don't crush or chew"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Nausea",
+      "Stomach pain"
+    ],
+    "seeDoctor": [
+      "Persistent diarrhoea",
+      "Unexplained weight loss",
+      "Difficulty swallowing"
+    ],
+    "avoid": [
+      "Long-term use without medical review"
+    ]
+  },
+  "ESOMEPRAZOLE": {
+    "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
+    "how": [
+      "Usually taken once daily, at least an hour before a meal",
+      "Swallow the capsule/tablet whole"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea or constipation"
+    ],
+    "seeDoctor": [
+      "Severe or persistent diarrhoea",
+      "Unexplained weight loss",
+      "Vomiting blood"
+    ],
+    "avoid": [
+      "Long-term use without medical review"
+    ]
+  },
+  "DROTAVERINE": {
+    "uses": "Relieves spasm-related pain in the stomach, intestines, and urinary tract (e.g. period cramps, abdominal cramps).",
+    "how": [
+      "Usually taken 1-3 times a day as needed, with or after food",
+      "Follow the dose your doctor recommends"
+    ],
+    "sideEffects": [
+      "Headache",
+      "Dizziness",
+      "Palpitations (uncommon)"
+    ],
+    "seeDoctor": [
+      "Pain that doesn't improve or worsens",
+      "Severe dizziness or fainting"
+    ],
+    "avoid": [
+      "Use without knowing the cause of the pain",
+      "Alcohol"
+    ]
+  },
+  "MEFENAMIC ACID": {
+    "uses": "A pain reliever used for period pain, headache, and mild-to-moderate pain and inflammation.",
+    "how": [
+      "Taken with food to reduce stomach upset",
+      "Not usually recommended for more than 7 days continuously"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Drowsiness",
+      "Diarrhoea"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Skin rash or swelling"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Taking on an empty stomach",
+      "Use during pregnancy without medical advice"
+    ]
+  },
+  "SERRATIOPEPTIDASE": {
+    "uses": "An enzyme medicine used to reduce swelling and inflammation, often after injury, surgery, or with infections.",
+    "how": [
+      "Usually taken on an empty stomach, as directed",
+      "Often prescribed alongside another medicine for the underlying condition"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Nausea",
+      "Skin rash (rare)"
+    ],
+    "seeDoctor": [
+      "Signs of allergic reaction",
+      "Swelling that doesn't improve"
+    ],
+    "avoid": [
+      "Use without medical guidance for unexplained swelling"
+    ]
+  },
+  "NIMESULIDE": {
+    "uses": "A pain and anti-inflammatory medicine used for short-term relief of pain such as joint or muscle pain.",
+    "how": [
+      "Usually taken after food",
+      "Only for short-term use, as directed by a doctor"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Drowsiness"
+    ],
+    "seeDoctor": [
+      "Yellowing of skin or eyes",
+      "Dark urine",
+      "Unusual tiredness"
+    ],
+    "avoid": [
+      "Use in children under 12",
+      "Long-term or unsupervised use",
+      "Alcohol"
+    ]
+  },
+  "CEFPODOXIME": {
+    "uses": "An antibiotic used for bacterial infections of the throat, ear, sinus, and urinary tract.",
+    "how": [
+      "Usually taken twice a day with food",
+      "Complete the full course even if symptoms improve"
+    ],
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Stomach pain",
+      "Ringing in ears (uncommon)"
+    ],
+    "seeDoctor": [
+      "Severe or bloody diarrhoea",
+      "Signs of allergic reaction",
+      "No improvement after a few days",
+      "Unusual bruising or bleeding"
+    ],
+    "avoid": [
+      "Stopping the course early",
+      "Skipping doses"
+    ]
+  },
+  "SALBUTAMOL": {
+    "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
+    "how": [
+      "Inhaler: shake well and use as directed, usually when needed",
+      "Tablet/syrup form taken as prescribed"
+    ],
+    "sideEffects": [
+      "Tremor",
+      "Fast heartbeat",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Breathlessness not relieved by the inhaler",
+      "Chest pain",
+      "Needing the inhaler more often than usual"
+    ],
+    "avoid": [
+      "Overusing the inhaler beyond prescribed frequency"
+    ]
+  },
+  "LEVOSALBUTAMOL": {
+    "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
+    "how": [
+      "Inhaler: shake well and use as directed, usually when needed",
+      "Tablet/syrup form taken as prescribed"
+    ],
+    "sideEffects": [
+      "Tremor",
+      "Fast heartbeat",
+      "Nervousness"
+    ],
+    "seeDoctor": [
+      "Breathlessness not relieved by the inhaler",
+      "Chest pain",
+      "Needing the inhaler more often than usual"
+    ],
+    "avoid": [
+      "Overusing the inhaler beyond prescribed frequency"
+    ]
+  },
+  "FERROUS SULFATE": {
+    "uses": "An iron supplement used to treat or prevent iron-deficiency anaemia.",
+    "how": [
+      "Best absorbed on an empty stomach, but can be taken with food if it upsets your stomach",
+      "Taking with vitamin C-rich food can help absorption"
+    ],
+    "sideEffects": [
+      "Constipation",
+      "Dark/black stools (normal)",
+      "Stomach upset"
+    ],
+    "seeDoctor": [
+      "Severe stomach pain",
+      "Signs of allergic reaction",
+      "No improvement in fatigue after weeks of use"
+    ],
+    "avoid": [
+      "Taking with tea, coffee, or calcium supplements at the same time (reduces absorption)"
+    ]
+  },
+  "FOLIC ACID": {
+    "uses": "A B-vitamin supplement used to treat or prevent folate deficiency, often prescribed during pregnancy.",
+    "how": [
+      "Usually taken once daily, with or without food"
+    ],
+    "sideEffects": [
+      "Generally well tolerated",
+      "Nausea (rare)"
+    ],
+    "seeDoctor": [
+      "Signs of allergic reaction",
+      "Unusual symptoms while pregnant"
+    ],
+    "avoid": [
+      "Skipping doses if prescribed during pregnancy"
+    ]
+  },
+  "ASCORBIC ACID": {
+    "uses": "Vitamin C supplement used to prevent or treat vitamin C deficiency and support wound healing.",
+    "how": [
+      "Usually taken once daily, with or without food"
+    ],
+    "sideEffects": [
+      "Stomach upset at high doses",
+      "Diarrhoea at high doses"
+    ],
+    "seeDoctor": [
+      "Signs of allergic reaction",
+      "Kidney stone symptoms with long-term high-dose use"
+    ],
+    "avoid": [
+      "Very high doses without medical advice, especially with kidney conditions"
+    ]
+  },
+  "CALCIUM CARBONATE + VITAMIN D3": {
+    "uses": "A supplement used to treat or prevent calcium and vitamin D deficiency, and to support bone health.",
+    "how": [
+      "Usually taken once or twice daily with food",
+      "Best taken with meals to improve absorption"
+    ],
+    "sideEffects": [
+      "Constipation",
+      "Bloating",
+      "Gas"
+    ],
+    "seeDoctor": [
+      "Signs of high calcium (nausea, confusion, excessive thirst)",
+      "Kidney stone symptoms"
+    ],
+    "avoid": [
+      "Taking with iron supplements at the same time (reduces absorption)",
+      "Excess use beyond prescribed dose"
+    ]
+  },
+  "NORFLOXACIN": {
+    "uses": "An antibiotic mainly used for urinary tract infections and some intestinal infections.",
+    "how": [
+      "Usually taken on an empty stomach, 1 hour before or 2 hours after food",
+      "Complete the full course even if you feel better"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Dizziness",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Tendon pain or swelling",
+      "Severe diarrhoea",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Dairy products and antacids near dosing time (reduces absorption)",
+      "Prolonged sun exposure",
+      "Stopping the course early"
+    ]
+  },
+  "OFLOXACIN": {
+    "uses": "An antibiotic used for urinary tract, respiratory, and some skin infections.",
+    "how": [
+      "Usually taken with or without food, at evenly spaced times",
+      "Complete the full course even if you feel better"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Dizziness",
+      "Insomnia"
+    ],
+    "seeDoctor": [
+      "Tendon pain or swelling",
+      "Severe diarrhoea",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Dairy products and antacids near dosing time",
+      "Prolonged sun exposure",
+      "Stopping the course early"
+    ]
+  },
+  "TINIDAZOLE": {
+    "uses": "An antibiotic/antiparasitic used for infections such as giardiasis, amoebiasis, and certain bacterial infections.",
+    "how": [
+      "Usually taken with food to reduce stomach upset",
+      "Often given as a short course; follow it exactly as prescribed"
+    ],
+    "sideEffects": [
+      "Metallic taste",
+      "Nausea",
+      "Dizziness"
+    ],
+    "seeDoctor": [
+      "Numbness or tingling",
+      "Severe rash",
+      "No improvement after the course"
+    ],
+    "avoid": [
+      "Alcohol during treatment and for 3 days after",
+      "Stopping the course early"
+    ]
+  },
+  "NAPROXEN": {
+    "uses": "A pain and anti-inflammatory medicine used for joint pain, period pain, and muscle pain.",
+    "how": [
+      "Taken with food or milk to reduce stomach upset",
+      "Swallow the tablet whole with water"
+    ],
+    "sideEffects": [
+      "Stomach upset",
+      "Heartburn",
+      "Headache"
+    ],
+    "seeDoctor": [
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Swelling of face or throat"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Taking on an empty stomach",
+      "Long-term use without a doctor's advice"
+    ]
+  },
+  "TRAMADOL": {
+    "uses": "A prescription pain reliever used for moderate to severe pain, typically after other pain relievers haven't helped.",
+    "how": [
+      "Take exactly as prescribed by your doctor, no more and no less",
+      "Can be taken with or without food"
+    ],
+    "sideEffects": [
+      "Nausea",
+      "Dizziness",
+      "Drowsiness",
+      "Constipation"
+    ],
+    "seeDoctor": [
+      "Difficulty breathing",
+      "Seizures",
+      "Severe confusion or drowsiness"
+    ],
+    "avoid": [
+      "Alcohol",
+      "Driving or operating machinery until you know how it affects you",
+      "Using more than prescribed or for longer than advised"
+    ]
+  },
+  "ITOPRIDE": {
+    "uses": "Helps the stomach empty faster; used for bloating, fullness, nausea, and indigestion.",
+    "how": [
+      "Usually taken before meals, as directed",
+      "Follow the dosing schedule your doctor recommends"
+    ],
+    "sideEffects": [
+      "Diarrhoea",
+      "Headache",
+      "Stomach pain"
+    ],
+    "seeDoctor": [
+      "Symptoms not improving after a few days",
+      "Signs of allergic reaction"
+    ],
+    "avoid": [
+      "Long-term use without medical review"
+    ]
+  },
+  "ORAL REHYDRATION SALTS": {
+    "uses": "Replaces water, salts, and minerals lost due to diarrhoea, vomiting, or excessive sweating, to prevent or treat dehydration.",
+    "how": [
+      "Dissolve the full sachet in the exact amount of clean water stated on the pack",
+      "Sip slowly and frequently, especially after each loose stool"
+    ],
+    "sideEffects": [
+      "Nausea (uncommon)",
+      "Bloating (if made too concentrated)"
+    ],
+    "seeDoctor": [
+      "Signs of severe dehydration (very little urine, extreme thirst, sunken eyes, lethargy)",
+      "Diarrhoea lasting more than 2 days",
+      "Blood in stools"
+    ],
+    "avoid": [
+      "Making the solution stronger or weaker than the instructions state",
+      "Adding sugar or salt beyond what's specified"
+    ]
+  },
+  "DIGENE": {
+    "uses": "An antacid used for fast relief from acidity, heartburn, gas, bloating, and indigestion. The tablet/gel combines aluminium hydroxide, magnesium hydroxide, and magnesium aluminium silicate (which neutralise excess stomach acid) with simethicone (which helps break up trapped gas bubbles). One of the most widely used household antacid brands in India, made by Abbott. If you're looking this up by salt name instead of brand, search Aluminium Hydroxide + Magnesium Hydroxide + Simethicone — Gelusil is a well-known equivalent-class brand with a similar combination.",
+    "how": [
+      "Tablet: chew 2-4 tablets as needed, after meals and at bedtime",
+      "Gel/liquid: take 1-2 teaspoons (5-10 ml) as needed, after meals and at bedtime",
+      "Do not exceed 4 tablets (or equivalent) in 24 hours unless a doctor says otherwise"
+    ],
+    "sideEffects": [
+      "Constipation (from the aluminium component)",
+      "Loose stools (from the magnesium component) — the two are combined partly to balance each other out",
+      "Mild stomach upset"
+    ],
+    "seeDoctor": [
+      "Symptoms lasting more than 2 weeks despite regular use",
+      "Black or bloody stools",
+      "Severe stomach pain",
+      "Signs of an allergic reaction"
+    ],
+    "avoid": [
+      "Taking within 2 hours of other medicines — antacids can reduce absorption of many drugs (e.g. antibiotics like tetracyclines/fluoroquinolones, iron supplements, thyroid medicine)",
+      "Using daily long-term without medical advice, since it can mask a more serious underlying condition",
+      "Exceeding the labelled dose"
+    ],
+    "forms": [
+      "Chewable tablet (multiple flavours)",
+      "Gel/liquid (bottle)",
+      "Digene UltraFizz — effervescent powder sachet"
     ]
   }
 }
