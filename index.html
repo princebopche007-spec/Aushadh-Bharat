@@ -6,10 +6,8 @@
 <title>AushadhBharat — Understand any medicine, in simple words.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<!-- Tesseract.js for browser-based OCR (MediaPipe has no text-recognition task, so we're back on this) -->
+<!-- Tesseract.js for browser-based OCR -->
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-<!-- OpenCV.js for client-side image preprocessing (deskew, contrast, adaptive threshold) before OCR -->
-<script async src="https://docs.opencv.org/4.9.0/opencv.js" onload="window.__cvReady = true;"></script>
 <style>
   :root{
     --primary: #2F8F83;
@@ -183,63 +181,12 @@
   .tts-btn.speaking{ background:var(--primary); color:#fff; border-color:var(--primary); }
   .detail-topbar-row{ display:flex; align-items:center; width:100%; }
 
-  /* ---------- MASCOT ---------- */
-  /* Small persistent avatar that slides in from the screen edge when he
-     starts talking — transparent PNG/WebP cutout, no card/border behind
-     it, no dimmed backdrop. Matches a clean "coach avatar" feel rather
-     than a big staged entrance. */
-  .mascot-overlay{
-    position:fixed; z-index:150; bottom:96px; left:-150px;
-    display:none; pointer-events:none;
-    transition: left 0.5s cubic-bezier(.22,1,.36,1), opacity 0.25s ease;
-  }
-  .mascot-overlay.visible{ display:block; }
-  .mascot-overlay.slide-in{ left:10px; }
-  .mascot-overlay.fading{ opacity:0; }
-
-  .mascot-img{
-    display:block;
-    filter: drop-shadow(0 6px 12px rgba(10,40,35,0.3));
-    transition: width 0.3s ease;
-  }
-  .mascot-img.fullbody-mode{ width:128px; height:auto; }
-  .mascot-img.headshot-mode{ width:60px; height:auto; }
-  .mascot-img.impact-punch{ animation: mascotImpactPunch 0.3s ease-out; }
-  @keyframes mascotImpactPunch{
-    0%   { transform:scale(1); }
-    35%  { transform:scale(1.1); }
-    100% { transform:scale(1); }
-  }
-
-  /* Home-page "welcome then runs off" mascot */
-  .mascot-welcome-overlay{
-    position:fixed; left:0; top:16%; width:100%; height:auto;
-    z-index:140; display:none; pointer-events:none;
-  }
-  .mascot-welcome-overlay.visible{ display:block; }
-  .mascot-welcome-img{
-    position:absolute; top:0; left:38%;
-    width:210px; height:auto;
-    filter: drop-shadow(0 10px 18px rgba(10,40,35,0.3));
-    transition: left 1.0s cubic-bezier(.55,0,.85,.35), opacity 0.3s ease;
-  }
-  .mascot-welcome-img.impact-punch{ animation: mascotImpactPunch 0.3s ease-out; }
-  .mascot-welcome-img.headshot-scale{ width:145px; }
-
   @media (prefers-reduced-motion: reduce){ * { transition:none !important; animation:none !important; } }
 </style>
 
 </head>
 <body>
 <div class="app" id="app"></div>
-
-<div class="mascot-welcome-overlay" id="mascotWelcomeOverlay">
-  <img class="mascot-welcome-img" id="mascotWelcomeImg" src="" alt="" />
-</div>
-
-<div class="mascot-overlay" id="mascotOverlay">
-  <img class="mascot-img fullbody-mode" id="mascotImg" src="" alt="AushadhBharat guide" />
-</div>
 
 <button class="lang-fab" id="langFab" aria-label="Change language" title="Change language">🌐</button>
 <div class="lang-modal" id="langModal" style="display:none;">
@@ -320,33 +267,22 @@
   <div class="topbar detail-topbar-row">
     <button class="back-btn" data-nav="back">←</button>
     <div class="wordmark"><span style="font-size:16px;" data-i18n="detail_header">Medicine details</span></div>
-    <button class="tts-btn" id="ttsBtn" style="display:none;"><span id="ttsIcon">🔊</span><span id="ttsLabel" data-i18n="tts_listen">Listen</span></button>
   </div>
   <div class="detail-pad" id="detailBody"></div>
 </template>
 
 <script>
-const MASCOT_LAND_FRAMES = [
-  "data:image/webp;base64,UklGRn4kAABXRUJQVlA4WAoAAAAQAAAAxwAA7wAAQUxQSEQRAAANT8K4bRtJsJNSpv/+FvHx2xoiIp/Z9Pa2GrWBkJHhdfoTJBBrOBMBbto5s3NBNF/CkW0rYXMeX0RC3f+CTUhGHUf0fwL4c81guy9/ExaRMEW+ISHBjNUzB[...]"
-];
+// ============================================================
+// GLOBAL STATE & CONFIG
+// ============================================================
+let DRUG_FACTS = null;
+let currentCameraStream = null;
+let isTorchEnabled = false;
+let isProcessing = false;
 
-const MASCOT_MOUTH_FRAMES = [
-  "data:image/webp;base64,UklGRqouAABXRUJQVlA4WAoAAAAQAAAAlQAAygAAQUxQSN8SAAAB/yckSPD/eGtEpO4TDCNJinK75++Qf8AHiBlE9H8C4kdJX0CStm0mF5CZRfaACck915EXcK+LJduM3fM/2QahATG7bSVzKpSqM6BK0zYArk5KWwdIJAFou[...]"
-];
-
-const MASCOT_GESTURE_FRAMES = [
-  "data:image/webp;base64,UklGRnQqAABXRUJQVlA4WAoAAAAQAAAAlQAAsgAAQUxQSA4RAAAB8Mb//yKn9f89X7NxFyRogntD3ZWi9RarK3U4depe3N2hfgotdRyKuzstUhyKhwjJ7ryeF3YzOzv7zjkfuRIRE4D/jy4h/zOQ0IAIyhWp8ERQrgCxaenp6[...]"
-];
-
-const MASCOT_WALK_FRAMES = [
-  "data:image/webp;base64,UklGRvIvAABXRUJQVlA4WAoAAAAQAAAAvQAAngEAQUxQSDYSAAANx+K4bSRHgqrW+80/oI3I313t72KIiNyqqjq+614fbSGgTtD3rctXepo70yWBYxHzz3Es80v1KxxUfcyPAgcX+iThSJLctqnBggSo8P8HM0Dlm28R/Z8A/[...]"
-];
-
-// --- I18N: language switcher + translations for static UI chrome.
-// Note: this translates the app's own interface text only. The medicine
-// facts themselves (from drugs.json) stay in English for now — translating
-// medical content accurately needs pharmacist/native-speaker review before
-// it ships, so it's kept out of scope here.
+// ============================================================
+// I18N SETUP
+// ============================================================
 const I18N = {
   en: {
     hero_h1: "Understand any medicine, in simple words.",
@@ -364,75 +300,12 @@ const I18N = {
     scan_status_default: "Point your camera at a medicine strip or box, then tap Capture.",
     scan_source_note: "First scan may take a few extra seconds while the recognition model downloads. It's cached after that.",
     detail_header: "Medicine details",
-    tts_listen: "Listen",
-    tts_stop: "Stop",
-    tts_unsupported: "Text-to-speech isn't supported on this browser.",
-    info_uses: "What it's used for",
-    info_how: "How to take it",
-    info_side_effects: "Common side effects",
-    info_see_doctor: "See a doctor if",
-    info_avoid: "Avoid",
-    global_disclaimer: "This is educational information only, not medical advice. Always follow your doctor's or pharmacist's instructions.",
-    mascot_welcome_speech: "Hi, I'm your AushadhBharat guide! Scan or search a medicine to get started.",
-    did_you_mean: "Did you mean",
-    match_strong: "Strong match",
-    match_possible: "Possible match",
-    match_exact: "Exact/partial match",
-    match_close: "Close match",
     empty_no_text: "Couldn't read any text. Try lining the name up more precisely inside the box.",
     empty_no_scan_match: "No medicine matched the scanned text. Try Search instead, or scan again.",
-    empty_no_search_match: (q) => `No matches found for "${q}".`,
-    empty_start_typing: (n) => `Start typing to search ${n} medicines.`,
-    empty_no_info: (k) => `No information found for "${k}".`,
-    loading_db: "Loading medicine database…",
     loading_generic: "Loading…",
-    error_db_load: "Couldn't load the medicine database. Check your connection and try again.",
-    error_db_load_reload: "Couldn't load the medicine database. Check your connection and reload."
-  },
-  hi: {
-    hero_h1: "किसी भी दवा को आसान भाषा में समझें।",
-    hero_sub: "दवा की पट्टी को स्कैन करें या नाम टाइप करें और तुरंत जानें कि यह किसलिए है, कैसे लें, संभावित साइड इफेक्ट्स और सावधानियां।",
-    scan_title: "दवा स्कैन करें",
-    scan_desc: "दवा की पट्टी, ब्लिस्टर पैक या डिब्बे को स्कैन करने के लिए कैमरा इस्तेमाल करें।",
-    search_title: "दवा खोजें",
-    search_desc: "खोजने के लिए दवा का नाम टाइप करें।",
-    home_footer: "यह ऐप केवल शैक्षिक जानकारी देता है। हमेशा किसी योग्य स्वास्थ्य विशेषज्ञ से परामर्श लें।",
-    search_header: "खोजें",
-    search_placeholder: "दवा का नाम टाइप करें...",
-    scan_header: "दवा स्कैन करें",
-    scan_hint: "बॉक्स के अंदर केवल ब्रांड या साल्ट नाम को सीध में रखें",
-    scan_capture_btn: "कैप्चर करें और पहचानें",
-    scan_status_default: "अपने कैमरे को दवा की पट्टी या डिब्बे पर रखें, फिर कैप्चर पर टैप करें।",
-    scan_source_note: "पहली स्कैन में पहचान मॉडल डाउनलोड होने के कारण थोड़ा अधिक समय लग सकता है। इसके बाद यह कैश हो जाता है।",
-    detail_header: "दवा का विवरण",
-    tts_listen: "सुनें",
-    tts_stop: "रोकें",
-    tts_unsupported: "इस ब्राउज़र पर टेक्स्ट-टू-स्पीच उपलब्ध नहीं है।",
-    info_uses: "यह किसलिए इस्तेमाल होती है",
-    info_how: "कैसे लें",
-    info_side_effects: "सामान्य दुष्प्रभाव",
-    info_see_doctor: "डॉक्टर से कब मिलें",
-    info_avoid: "क्या न करें",
-    global_disclaimer: "यह केवल शैक्षिक जानकारी है, चिकित्सीय सलाह नहीं। हमेशा अपने डॉक्टर या फार्मासिस्ट की सलाह मानें।",
-    mascot_welcome_speech: "नमस्ते, मैं आपका AushadhBharat गाइड हूँ! शुरू करने के लिए कोई दवा स्कैन करें या खोजें।",
-    did_you_mean: "क्या आपका मतलब था",
-    match_strong: "पूर्ण मेल",
-    match_possible: "संभावित मेल",
-    match_exact: "सटीक/आंशिक मेल",
-    match_close: "करीबी मेल",
-    empty_no_text: "कोई टेक्स्ट नहीं पढ़ा जा सका। नाम को बॉक्स के अंदर सही तरीके से रखने का प्रयास करें।",
-    empty_no_scan_match: "स्कैन किए गए टेक्स्ट से कोई दवा मेल नहीं खाई। इसके बजाय खोज आजमाएं, या फिर से स्कैन करें।",
-    empty_no_search_match: (q) => `"${q}" के लिए कोई मेल नहीं मिला।`,
-    empty_start_typing: (n) => `${n} दवाओं में खोजने के लिए टाइप करना शुरू करें।`,
-    empty_no_info: (k) => `"${k}" के लिए कोई जानकारी नहीं मिली।`,
-    loading_db: "दवा डेटाबेस लोड हो रहा है…",
-    loading_generic: "लोड हो रहा है…",
-    error_db_load: "दवा डेटाबेस लोड नहीं हो सका। अपना कनेक्शन जांचें और फिर से कोशिश करें।",
-    error_db_load_reload: "दवा डेटाबेस लोड नहीं हो सका। अपना कनेक्शन जांचें और पेज रीलोड करें।"
   }
 };
 
-// Maps our language codes to BCP-47 tags for the Web Speech API voice lookup.
 const TTS_LANG_MAP = { en: 'en-IN', hi: 'hi-IN', mr: 'mr-IN', bn: 'bn-IN', ta: 'ta-IN', gu: 'gu-IN' };
 
 function getLang() { return localStorage.getItem('appLang') || 'en'; }
@@ -440,12 +313,6 @@ function setLang(lang) {
   localStorage.setItem('appLang', lang);
   applyTranslations();
   updateLangModalActiveState();
-  // Re-render dynamic result lists (search/scan) so their labels pick up
-  // the new language immediately instead of only on next keystroke.
-  const hash = window.location.hash || '#home';
-  if (hash.startsWith('#search') && document.getElementById('searchInput')) {
-    document.getElementById('searchInput').dispatchEvent(new Event('input'));
-  }
 }
 function t(key) {
   const lang = getLang();
@@ -487,7 +354,227 @@ function setupLangSwitcher() {
   updateLangModalActiveState();
 }
 
-// Initialize the app
+// ============================================================
+// LIGHTWEIGHT IMAGE ENHANCEMENT (No OpenCV)
+// ============================================================
+
+// Apply brightness/contrast adjustment directly on canvas
+function enhanceImageQuality(canvas) {
+  const ctx = canvas.getContext('2d');
+  const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const data = imageData.data;
+
+  // Increase contrast and brightness for better text recognition
+  const contrast = 1.5;
+  const brightness = 10;
+
+  for (let i = 0; i < data.length; i += 4) {
+    // Apply to R, G, B channels only (skip alpha)
+    for (let j = 0; j < 3; j++) {
+      let pixel = data[i + j];
+      // Contrast adjustment
+      pixel = (pixel - 128) * contrast + 128;
+      // Brightness adjustment
+      pixel += brightness;
+      // Clamp to 0-255
+      data[i + j] = Math.max(0, Math.min(255, pixel));
+    }
+  }
+
+  ctx.putImageData(imageData, 0, 0);
+  return canvas;
+}
+
+// ============================================================
+// CAMERA & OCR FUNCTIONS
+// ============================================================
+
+function stopActiveCameraStream() {
+  if (currentCameraStream) {
+    currentCameraStream.getTracks().forEach(track => track.stop());
+    currentCameraStream = null;
+  }
+}
+
+async function startCamera() {
+  try {
+    const constraints = {
+      video: {
+        facingMode: 'environment',
+        width: { ideal: 1280 },
+        height: { ideal: 720 }
+      },
+      audio: false
+    };
+    
+    currentCameraStream = await navigator.mediaDevices.getUserMedia(constraints);
+    const video = document.getElementById('camVideo');
+    if (video) {
+      video.srcObject = currentCameraStream;
+      video.onloadedmetadata = () => {
+        video.play();
+        updateScanStatus('✓ Camera ready. Align text inside the box.');
+      };
+    }
+  } catch (err) {
+    console.error('Camera error:', err);
+    updateScanStatus('❌ Camera access denied. Check permissions.');
+  }
+}
+
+async function toggleTorch() {
+  if (!currentCameraStream) return;
+  
+  try {
+    const videoTrack = currentCameraStream.getVideoTracks()[0];
+    if (!videoTrack) return;
+    
+    const constraints = {
+      advanced: [{ torch: !isTorchEnabled }]
+    };
+    await videoTrack.applyConstraints(constraints);
+    isTorchEnabled = !isTorchEnabled;
+  } catch (err) {
+    console.warn('Torch not supported or failed:', err.message);
+  }
+}
+
+async function captureAndOCR() {
+  if (isProcessing) return;
+  isProcessing = true;
+
+  const video = document.getElementById('camVideo');
+  const canvas = document.getElementById('camCanvas');
+  const ctx = canvas.getContext('2d');
+  
+  if (!video || !canvas) {
+    isProcessing = false;
+    return;
+  }
+
+  try {
+    // Set canvas size to match video
+    canvas.width = video.videoWidth;
+    canvas.height = video.videoHeight;
+    
+    // Draw current frame to canvas
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    
+    updateScanStatus('📸 Enhancing image...');
+    setProgress(20);
+    
+    // Lightweight enhancement (no OpenCV)
+    enhanceImageQuality(canvas);
+    
+    updateScanStatus('🔍 Running OCR...');
+    setProgress(40);
+    
+    // Use Tesseract.js to extract text
+    const result = await Tesseract.recognize(canvas, 'eng', {
+      logger: (m) => {
+        if (m.status === 'recognizing') {
+          setProgress(40 + (m.progress * 50)); // 40-90% range for OCR
+        }
+      }
+    });
+
+    const scannedText = result.data.text.trim().toUpperCase();
+    console.log('Scanned text:', scannedText);
+    
+    setProgress(90);
+    
+    if (!scannedText || scannedText.length < 2) {
+      updateScanStatus('❌ ' + t('empty_no_text'));
+      setTimeout(() => setProgress(0), 500);
+      isProcessing = false;
+      return;
+    }
+
+    updateScanStatus('🔎 Matching medicine...');
+    
+    await loadDrugData();
+    const matches = findMedicineMatches(scannedText);
+    
+    setProgress(100);
+    setTimeout(() => setProgress(0), 500);
+
+    if (matches.length > 0) {
+      window.location.hash = '#detail/' + encodeURIComponent(matches[0].key);
+    } else {
+      updateScanStatus('❌ ' + t('empty_no_scan_match'));
+      setTimeout(() => setProgress(0), 1500);
+    }
+  } catch (err) {
+    console.error('OCR error:', err);
+    updateScanStatus('❌ OCR failed. Try again.');
+    setTimeout(() => setProgress(0), 1500);
+  }
+
+  isProcessing = false;
+}
+
+function findMedicineMatches(text) {
+  if (!DRUG_FACTS) return [];
+  
+  // Extract keywords (words > 3 chars)
+  const keywords = text.split(/\s+/).filter(w => w.length > 3);
+  const matches = [];
+
+  for (const [medicineName, data] of Object.entries(DRUG_FACTS)) {
+    let score = 0;
+    const upperMedicine = medicineName.toUpperCase();
+    
+    // Check for exact substring match (highest priority)
+    if (upperMedicine.includes(text)) {
+      score += 100;
+    } else {
+      // Check keyword matches
+      for (const keyword of keywords) {
+        if (upperMedicine.includes(keyword)) {
+          score += 20;
+        }
+      }
+    }
+
+    if (score > 0) {
+      matches.push({ key: medicineName, score });
+    }
+  }
+
+  return matches.sort((a, b) => b.score - a.score).slice(0, 5);
+}
+
+function updateScanStatus(message) {
+  const status = document.getElementById('scanStatus');
+  if (status) {
+    status.innerHTML = `<span>${message}</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>`;
+  }
+}
+
+function setProgress(percent) {
+  const fill = document.getElementById('progressFill');
+  if (fill) {
+    fill.style.width = Math.min(percent, 100) + '%';
+  }
+}
+
+async function loadDrugData() {
+  if (DRUG_FACTS) return;
+  
+  try {
+    const response = await fetch('drugs.json');
+    if (!response.ok) throw new Error('Failed to load drugs.json');
+    DRUG_FACTS = await response.json();
+  } catch (err) {
+    console.error('Database load error:', err);
+    DRUG_FACTS = {};
+  }
+}
+
+// ============================================================
+// ROUTER & VIEW RENDERING
+// ============================================================
+
 function init() {
   setupLangSwitcher();
   window.addEventListener('hashchange', handleRouteProcessing);
@@ -502,6 +589,8 @@ function handleRouteProcessing() {
 }
 
 function renderView(view, data = null) {
+  stopActiveCameraStream();
+  
   const app = document.getElementById('app');
   const template = document.getElementById('tpl-' + view);
   if (!template) return;
@@ -511,13 +600,11 @@ function renderView(view, data = null) {
   app.appendChild(clone);
   applyTranslations();
   
-  // Setup event listeners based on view
   if (view === 'home') {
     document.querySelectorAll('[data-nav]').forEach(btn => {
       btn.addEventListener('click', () => {
         const nav = btn.getAttribute('data-nav');
-        if (nav === 'back') window.location.hash = '#home';
-        else window.location.hash = '#' + nav;
+        window.location.hash = '#' + nav;
       });
     });
   } else if (view === 'search') {
@@ -528,7 +615,6 @@ function renderView(view, data = null) {
     setupDetailView(data);
   }
   
-  // Setup back navigation for all views
   document.querySelectorAll('[data-nav="back"]').forEach(btn => {
     btn.addEventListener('click', () => {
       window.location.hash = '#home';
@@ -538,43 +624,55 @@ function renderView(view, data = null) {
 
 function setupSearchView() {
   const searchInput = document.getElementById('searchInput');
+  const clearBtn = document.getElementById('clearBtn');
+  
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       const query = e.target.value.trim();
-      // TODO: Implement search functionality
-      console.log('Search:', query);
+      clearBtn.style.display = query ? 'block' : 'none';
+    });
+  }
+  
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      if (searchInput) {
+        searchInput.value = '';
+        clearBtn.style.display = 'none';
+        searchInput.focus();
+      }
     });
   }
 }
 
 function setupScanView() {
+  startCamera();
+  
   const captureBtn = document.getElementById('captureBtn');
   const torchBtn = document.getElementById('torchBtn');
   
   if (captureBtn) {
-    captureBtn.addEventListener('click', () => {
-      // TODO: Implement camera capture functionality
-      console.log('Capture clicked');
-    });
+    captureBtn.addEventListener('click', captureAndOCR);
   }
   
   if (torchBtn) {
-    torchBtn.addEventListener('click', () => {
-      // TODO: Implement torch toggle
-      console.log('Torch clicked');
-    });
+    torchBtn.addEventListener('click', toggleTorch);
   }
 }
 
 function setupDetailView(medicineName) {
   const detailBody = document.getElementById('detailBody');
   if (detailBody) {
-    // TODO: Load and display medicine details
-    detailBody.innerHTML = `<p>Details for: ${medicineName}</p>`;
+    detailBody.innerHTML = `
+      <div class="detail-name">${medicineName}</div>
+      <div class="info-card">
+        <div class="info-head">
+          <h3>⏳ Loading details...</h3>
+        </div>
+      </div>
+    `;
   }
 }
 
-// Start the app
 document.addEventListener('DOMContentLoaded', init);
 </script>
 
