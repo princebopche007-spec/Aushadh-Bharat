@@ -1,28 +1,5 @@
 {
   "ACECLOFENAC": {
-    "uses": "A pain and anti-inflammatory medicine used for joint pain, back pain, and swelling after injury.",
-    "how": [
-      "Usually taken twice a day after food",
-      "Swallow whole with water, don't crush unless told to"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Nausea",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Swelling of face or throat",
-      "Difficulty breathing"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Taking on an empty stomach",
-      "Long-term use without a doctor's advice",
-      "Use in pregnancy, especially the third trimester, without medical advice"
-    ],
     "brands": [
       "Hifenac",
       "Zerodol",
@@ -30,33 +7,66 @@
       "Dolokind",
       "ACYTON"
     ],
-    "forms": [
-      "Tablet (oral) — for joint/back pain and general inflammation",
-      "Topical gel — applied directly over the painful joint/muscle, e.g. Hifenac-P Gel"
-    ]
+    "en": {
+      "uses": "A pain and anti-inflammatory medicine used for joint pain, back pain, and swelling after injury.",
+      "how": [
+        "Usually taken twice a day after food",
+        "Swallow whole with water, don't crush unless told to"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Nausea",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Swelling of face or throat",
+        "Difficulty breathing"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Taking on an empty stomach",
+        "Long-term use without a doctor's advice",
+        "Use in pregnancy, especially the third trimester, without medical advice"
+      ],
+      "forms": [
+        "Tablet (oral) — for joint/back pain and general inflammation",
+        "Topical gel — applied directly over the painful joint/muscle, e.g. Hifenac-P Gel"
+      ]
+    },
+    "hi": {
+      "uses": "दर्द और सूजन कम करने वाली दवा, जो जोड़ों के दर्द, कमर दर्द और चोट के बाद होने वाली सूजन में इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में दो बार, भोजन के बाद लें",
+        "पानी के साथ पूरी निगल लें, बताए बिना क्रश न करें"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "जी मिचलाना",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "चेहरे या गले में सूजन",
+        "सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "डॉक्टर की सलाह के बिना लंबे समय तक इस्तेमाल",
+        "गर्भावस्था में, खासकर तीसरी तिमाही में, बिना चिकित्सीय सलाह के इस्तेमाल"
+      ],
+      "forms": [
+        "टैबलेट (मुंह से) — जोड़ों/कमर दर्द और सूजन के लिए",
+        "टॉपिकल जेल — दर्द वाले जोड़/मांसपेशी पर सीधे लगाई जाती है, जैसे Hifenac-P जेल"
+      ]
+    }
   },
   "ACETAZOLAMIDE": {
-    "uses": "Reduces fluid pressure inside the eye (glaucoma) and is also used to prevent altitude sickness.",
-    "how": [
-      "Taken as directed, often 1–4 times a day",
-      "Take with food to reduce stomach upset"
-    ],
-    "sideEffects": [
-      "Tingling in hands, feet, or lips",
-      "Increased urination",
-      "Taste changes",
-      "Fatigue"
-    ],
-    "seeDoctor": [
-      "Severe skin rash",
-      "Yellowing of skin or eyes",
-      "Confusion",
-      "Unusual bruising or bleeding"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving if you feel drowsy or tingly"
-    ],
     "brands": [
       "Diamox",
       "Acetamide",
@@ -64,88 +74,166 @@
       "Zolamide",
       "Iopar-SR"
     ],
-    "forms": [
-      "Tablet (oral) — glaucoma, altitude sickness (most common household form)",
-      "Injection (IV) — hospital use only, for acute glaucoma or fluid overload"
-    ]
+    "en": {
+      "uses": "Reduces fluid pressure inside the eye (glaucoma) and is also used to prevent altitude sickness.",
+      "how": [
+        "Taken as directed, often 1–4 times a day",
+        "Take with food to reduce stomach upset"
+      ],
+      "sideEffects": [
+        "Tingling in hands, feet, or lips",
+        "Increased urination",
+        "Taste changes",
+        "Fatigue"
+      ],
+      "seeDoctor": [
+        "Severe skin rash",
+        "Yellowing of skin or eyes",
+        "Confusion",
+        "Unusual bruising or bleeding"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving if you feel drowsy or tingly"
+      ],
+      "forms": [
+        "Tablet (oral) — glaucoma, altitude sickness (most common household form)",
+        "Injection (IV) — hospital use only, for acute glaucoma or fluid overload"
+      ]
+    },
+    "hi": {
+      "uses": "आंख के अंदर तरल पदार्थ का दबाव कम करती है (ग्लूकोमा में) और ऊंचाई पर होने वाली बीमारी (altitude sickness) रोकने में भी इस्तेमाल होती है।",
+      "how": [
+        "बताए अनुसार ली जाती है, अक्सर दिन में 1–4 बार",
+        "पेट खराब होने से बचाने के लिए भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "हाथों, पैरों या होंठों में झुनझुनी",
+        "बार-बार पेशाब आना",
+        "स्वाद में बदलाव",
+        "थकान"
+      ],
+      "seeDoctor": [
+        "गंभीर त्वचा पर चकत्ते",
+        "त्वचा या आंखों का पीला पड़ना",
+        "भ्रम",
+        "बिना वजह चोट लगना या खून बहना"
+      ],
+      "avoid": [
+        "शराब",
+        "नींद या झुनझुनी महसूस होने पर गाड़ी चलाना"
+      ],
+      "forms": [
+        "टैबलेट (मुंह से) — ग्लूकोमा, ऊंचाई की बीमारी के लिए (घर पर सबसे आम रूप)",
+        "इंजेक्शन (IV) — केवल अस्पताल में, गंभीर ग्लूकोमा या तरल पदार्थ बढ़ने पर"
+      ]
+    }
   },
   "ACETYLSALICYLIC ACID": {
-    "uses": "Also called Aspirin. Used in low doses to prevent heart attacks and strokes, and in higher doses for pain and fever.",
-    "how": [
-      "Low-dose tablets are usually taken once daily",
-      "Take with or after food to protect the stomach"
-    ],
-    "sideEffects": [
-      "Stomach irritation",
-      "Heartburn",
-      "Easy bruising"
-    ],
-    "seeDoctor": [
-      "Black stools or vomiting blood",
-      "Ringing in the ears",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Giving to children under 16 (risk of Reye's syndrome)",
-      "Alcohol",
-      "Combining with other painkillers without advice"
-    ],
     "brands": [
       "Ecosprin",
       "Disprin",
       "Loprin",
       "Colsprin",
       "Delisprin"
-    ]
+    ],
+    "en": {
+      "uses": "Also called Aspirin. Used in low doses to prevent heart attacks and strokes, and in higher doses for pain and fever.",
+      "how": [
+        "Low-dose tablets are usually taken once daily",
+        "Take with or after food to protect the stomach"
+      ],
+      "sideEffects": [
+        "Stomach irritation",
+        "Heartburn",
+        "Easy bruising"
+      ],
+      "seeDoctor": [
+        "Black stools or vomiting blood",
+        "Ringing in the ears",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Giving to children under 16 (risk of Reye's syndrome)",
+        "Alcohol",
+        "Combining with other painkillers without advice"
+      ]
+    },
+    "hi": {
+      "uses": "इसे एस्पिरिन भी कहा जाता है। कम खुराक में हार्ट अटैक और स्ट्रोक से बचाव के लिए, और अधिक खुराक में दर्द व बुखार के लिए इस्तेमाल होती है।",
+      "how": [
+        "कम खुराक वाली टैबलेट आमतौर पर दिन में एक बार ली जाती है",
+        "पेट की सुरक्षा के लिए भोजन के साथ या बाद में लें"
+      ],
+      "sideEffects": [
+        "पेट में जलन",
+        "सीने में जलन",
+        "आसानी से चोट के निशान पड़ना"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या खून की उल्टी",
+        "कानों में आवाज़ गूंजना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "16 साल से कम उम्र के बच्चों को देना (Reye's syndrome का खतरा)",
+        "शराब",
+        "बिना सलाह अन्य दर्द निवारक दवाओं के साथ मिलाना"
+      ]
+    }
   },
   "ALBENDAZOLE": {
-    "uses": "An antiparasitic medicine used to treat worm infections in the intestine.",
-    "how": [
-      "Usually taken as a single dose or short course",
-      "Chew or crush the tablet and take with a meal"
-    ],
-    "sideEffects": [
-      "Mild stomach pain",
-      "Headache",
-      "Nausea"
-    ],
-    "seeDoctor": [
-      "Severe abdominal pain",
-      "Yellowing of skin or eyes",
-      "Unusual tiredness",
-      "Fever, sore throat, or unusual bruising/bleeding (rare blood-count effects, especially with repeated courses)"
-    ],
-    "avoid": [
-      "Use during pregnancy without medical advice"
-    ],
     "brands": [
       "Zentel",
       "Noworm",
       "Bandy",
       "Albonox",
       "Albenic"
-    ]
+    ],
+    "en": {
+      "uses": "An antiparasitic medicine used to treat worm infections in the intestine.",
+      "how": [
+        "Usually taken as a single dose or short course",
+        "Chew or crush the tablet and take with a meal"
+      ],
+      "sideEffects": [
+        "Mild stomach pain",
+        "Headache",
+        "Nausea"
+      ],
+      "seeDoctor": [
+        "Severe abdominal pain",
+        "Yellowing of skin or eyes",
+        "Unusual tiredness",
+        "Fever, sore throat, or unusual bruising/bleeding (rare blood-count effects, especially with repeated courses)"
+      ],
+      "avoid": [
+        "Use during pregnancy without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "एक एंटीपैरासिटिक दवा, जो आंतों में होने वाले कीड़ों (worm infection) के इलाज के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर एक बार या छोटे कोर्स के रूप में ली जाती है",
+        "टैबलेट को चबाकर या क्रश करके भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "हल्का पेट दर्द",
+        "सिरदर्द",
+        "जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "पेट में तेज़ दर्द",
+        "त्वचा या आंखों का पीला पड़ना",
+        "असामान्य थकान",
+        "बुखार, गले में खराश, या असामान्य चोट/खून आना (खून की गिनती पर दुर्लभ असर, खासकर बार-बार कोर्स लेने पर)"
+      ],
+      "avoid": [
+        "गर्भावस्था में बिना चिकित्सीय सलाह के इस्तेमाल"
+      ]
+    }
   },
   "ALLOPURINOL": {
-    "uses": "Lowers uric acid levels in the blood to prevent gout attacks and kidney stones.",
-    "how": [
-      "Taken once daily after food",
-      "Drink plenty of water while on this medicine"
-    ],
-    "sideEffects": [
-      "Mild rash",
-      "Nausea",
-      "Drowsiness"
-    ],
-    "seeDoctor": [
-      "Severe skin rash or blistering",
-      "Fever with rash",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Stopping suddenly during a gout flare without advice"
-    ],
     "brands": [
       "Zyloric",
       "Lopurin",
@@ -153,90 +241,168 @@
       "Zyloprim",
       "Aloprim"
     ],
-    "forms": [
-      "Tablet (oral) — long-term gout prevention (most common household form)",
-      "Injection (IV) — hospital use only, e.g. during chemotherapy"
-    ]
+    "en": {
+      "uses": "Lowers uric acid levels in the blood to prevent gout attacks and kidney stones.",
+      "how": [
+        "Taken once daily after food",
+        "Drink plenty of water while on this medicine"
+      ],
+      "sideEffects": [
+        "Mild rash",
+        "Nausea",
+        "Drowsiness"
+      ],
+      "seeDoctor": [
+        "Severe skin rash or blistering",
+        "Fever with rash",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Stopping suddenly during a gout flare without advice"
+      ],
+      "forms": [
+        "Tablet (oral) — long-term gout prevention (most common household form)",
+        "Injection (IV) — hospital use only, e.g. during chemotherapy"
+      ]
+    },
+    "hi": {
+      "uses": "गाउट के दौरे और किडनी स्टोन रोकने के लिए खून में यूरिक एसिड का स्तर कम करती है।",
+      "how": [
+        "भोजन के बाद दिन में एक बार लें",
+        "इस दवा के दौरान भरपूर पानी पिएं"
+      ],
+      "sideEffects": [
+        "हल्के चकत्ते",
+        "जी मिचलाना",
+        "नींद आना"
+      ],
+      "seeDoctor": [
+        "गंभीर त्वचा पर चकत्ते या छाले",
+        "चकत्तों के साथ बुखार",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "शराब",
+        "गाउट के दौरे के दौरान बिना सलाह दवा बंद करना"
+      ],
+      "forms": [
+        "टैबलेट (मुंह से) — गाउट की दीर्घकालिक रोकथाम (घर पर सबसे आम रूप)",
+        "इंजेक्शन (IV) — केवल अस्पताल में, जैसे कीमोथेरेपी के दौरान"
+      ]
+    }
   },
   "AMITRIPTYLINE": {
-    "uses": "Used in low doses for nerve pain and to help prevent migraines; in higher doses it treats depression.",
-    "how": [
-      "Usually taken once at night since it can cause drowsiness",
-      "Effects for pain may take 1–2 weeks to show"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dry mouth",
-      "Constipation",
-      "Weight gain"
-    ],
-    "seeDoctor": [
-      "Fast or irregular heartbeat",
-      "Severe confusion",
-      "Thoughts of self-harm",
-      "Difficulty urinating"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving until you know how it affects you",
-      "Stopping suddenly without medical advice"
-    ],
     "brands": [
       "Tryptomer",
       "Amitone",
       "Elimel",
       "Amitril",
       "Sarotena"
-    ]
+    ],
+    "en": {
+      "uses": "Used in low doses for nerve pain and to help prevent migraines; in higher doses it treats depression.",
+      "how": [
+        "Usually taken once at night since it can cause drowsiness",
+        "Effects for pain may take 1–2 weeks to show"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Constipation",
+        "Weight gain"
+      ],
+      "seeDoctor": [
+        "Fast or irregular heartbeat",
+        "Severe confusion",
+        "Thoughts of self-harm",
+        "Difficulty urinating"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving until you know how it affects you",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "कम खुराक में नसों के दर्द और माइग्रेन रोकने के लिए, और अधिक खुराक में डिप्रेशन के इलाज के लिए इस्तेमाल होती है।",
+      "how": [
+        "नींद आने की वजह से आमतौर पर रात में एक बार ली जाती है",
+        "दर्द के लिए असर दिखने में 1–2 हफ्ते लग सकते हैं"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "मुंह सूखना",
+        "कब्ज़",
+        "वज़न बढ़ना"
+      ],
+      "seeDoctor": [
+        "तेज़ या अनियमित दिल की धड़कन",
+        "गंभीर भ्रम",
+        "आत्म-हानि के विचार",
+        "पेशाब करने में कठिनाई"
+      ],
+      "avoid": [
+        "शराब",
+        "जब तक पता न हो कि यह दवा आप पर कैसा असर करती है, तब तक गाड़ी न चलाएं",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "AMLODIPINE": {
-    "uses": "A blood pressure medicine that relaxes blood vessels, also used for chest pain (angina).",
-    "how": [
-      "Taken once daily, with or without food",
-      "Take at the same time each day"
-    ],
-    "sideEffects": [
-      "Ankle swelling",
-      "Flushing",
-      "Headache",
-      "Fatigue"
-    ],
-    "seeDoctor": [
-      "Severe dizziness or fainting",
-      "Chest pain that worsens",
-      "Very slow or fast heartbeat"
-    ],
-    "avoid": [
-      "Stopping suddenly without advice",
-      "Grapefruit juice in large amounts"
-    ],
     "brands": [
       "Amlong",
       "Amlopres",
       "Amlokind",
       "Amlopin",
       "Amlodac"
-    ]
+    ],
+    "en": {
+      "uses": "A blood pressure medicine that relaxes blood vessels, also used for chest pain (angina).",
+      "how": [
+        "Taken once daily, with or without food",
+        "Take at the same time each day"
+      ],
+      "sideEffects": [
+        "Ankle swelling",
+        "Flushing",
+        "Headache",
+        "Fatigue"
+      ],
+      "seeDoctor": [
+        "Severe dizziness or fainting",
+        "Chest pain that worsens",
+        "Very slow or fast heartbeat"
+      ],
+      "avoid": [
+        "Stopping suddenly without advice",
+        "Grapefruit juice in large amounts"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा, जो रक्त वाहिकाओं को आराम देती है; सीने के दर्द (एंजाइना) में भी इस्तेमाल होती है।",
+      "how": [
+        "दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है",
+        "हर दिन एक ही समय पर लें"
+      ],
+      "sideEffects": [
+        "टखनों में सूजन",
+        "चेहरे पर लाली",
+        "सिरदर्द",
+        "थकान"
+      ],
+      "seeDoctor": [
+        "गंभीर चक्कर आना या बेहोशी",
+        "सीने का दर्द बढ़ना",
+        "दिल की धड़कन बहुत धीमी या तेज़ होना"
+      ],
+      "avoid": [
+        "बिना सलाह अचानक बंद करना",
+        "अधिक मात्रा में ग्रेपफ्रूट जूस"
+      ]
+    }
   },
   "AMOXICILLIN": {
-    "uses": "An antibiotic used to treat bacterial infections of the ear, throat, chest, urine and skin.",
-    "how": [
-      "Usually taken 2–3 times a day, spaced evenly",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Diarrhoea",
-      "Mild rash"
-    ],
-    "seeDoctor": [
-      "Severe rash or hives",
-      "Difficulty breathing or swallowing",
-      "Severe watery diarrhoea"
-    ],
-    "avoid": [
-      "Stopping early even if you feel better"
-    ],
     "brands": [
       "Novamox",
       "Mox",
@@ -244,31 +410,56 @@
       "Moxikem",
       "Almox"
     ],
-    "forms": [
-      "Capsule/Tablet/Syrup (oral) — most common household form",
-      "Injection (IV) — hospital use only, for more serious infections"
-    ]
+    "en": {
+      "uses": "An antibiotic used to treat bacterial infections of the ear, throat, chest, urine and skin.",
+      "how": [
+        "Usually taken 2–3 times a day, spaced evenly",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Diarrhoea",
+        "Mild rash"
+      ],
+      "seeDoctor": [
+        "Severe rash or hives",
+        "Difficulty breathing or swallowing",
+        "Severe watery diarrhoea"
+      ],
+      "avoid": [
+        "Stopping early even if you feel better"
+      ],
+      "forms": [
+        "Capsule/Tablet/Syrup (oral) — most common household form",
+        "Injection (IV) — hospital use only, for more serious infections"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो कान, गले, सीने, पेशाब और त्वचा के बैक्टीरियल संक्रमण के इलाज के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में 2–3 बार, समान अंतराल पर ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "दस्त",
+        "हल्के चकत्ते"
+      ],
+      "seeDoctor": [
+        "गंभीर चकत्ते या पित्ती",
+        "सांस लेने या निगलने में तकलीफ",
+        "गंभीर पानी जैसे दस्त"
+      ],
+      "avoid": [
+        "ठीक महसूस होने पर भी बीच में दवा बंद करना"
+      ],
+      "forms": [
+        "कैप्सूल/टैबलेट/सिरप (मुंह से) — घर पर सबसे आम रूप",
+        "इंजेक्शन (IV) — केवल अस्पताल में, अधिक गंभीर संक्रमण के लिए"
+      ]
+    }
   },
   "AMOXICILLIN + CLAVULANIC ACID": {
-    "uses": "A stronger antibiotic combination used for infections that plain amoxicillin can't fully treat.",
-    "how": [
-      "Usually taken 2–3 times a day with food to reduce stomach upset",
-      "Complete the full course"
-    ],
-    "sideEffects": [
-      "Diarrhoea",
-      "Nausea",
-      "Mild rash"
-    ],
-    "seeDoctor": [
-      "Yellowing of skin or eyes",
-      "Severe or bloody diarrhoea",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Stopping the course early",
-      "Alcohol"
-    ],
     "brands": [
       "Augmentin",
       "Clavam",
@@ -276,206 +467,375 @@
       "Novaclox",
       "Fightox"
     ],
-    "forms": [
-      "Tablet/Syrup (oral) — most common household form",
-      "Injection (IV) — hospital use only"
-    ]
+    "en": {
+      "uses": "A stronger antibiotic combination used for infections that plain amoxicillin can't fully treat.",
+      "how": [
+        "Usually taken 2–3 times a day with food to reduce stomach upset",
+        "Complete the full course"
+      ],
+      "sideEffects": [
+        "Diarrhoea",
+        "Nausea",
+        "Mild rash"
+      ],
+      "seeDoctor": [
+        "Yellowing of skin or eyes",
+        "Severe or bloody diarrhoea",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Stopping the course early",
+        "Alcohol"
+      ],
+      "forms": [
+        "Tablet/Syrup (oral) — most common household form",
+        "Injection (IV) — hospital use only"
+      ]
+    },
+    "hi": {
+      "uses": "एक मज़बूत एंटीबायोटिक मिश्रण, जो उन संक्रमणों के लिए इस्तेमाल होता है जिन्हें अकेला अमॉक्सिसिलिन पूरी तरह ठीक नहीं कर पाता।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए आमतौर पर दिन में 2–3 बार भोजन के साथ लें",
+        "पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "दस्त",
+        "जी मिचलाना",
+        "हल्के चकत्ते"
+      ],
+      "seeDoctor": [
+        "त्वचा या आंखों का पीला पड़ना",
+        "गंभीर या खून वाले दस्त",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना",
+        "शराब"
+      ],
+      "forms": [
+        "टैबलेट/सिरप (मुंह से) — घर पर सबसे आम रूप",
+        "इंजेक्शन (IV) — केवल अस्पताल में"
+      ]
+    }
   },
   "ATORVASTATIN": {
-    "uses": "A cholesterol-lowering medicine that reduces the risk of heart attack and stroke.",
-    "how": [
-      "Usually taken once daily, often at night",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Mild muscle aches",
-      "Headache",
-      "Digestive upset"
-    ],
-    "seeDoctor": [
-      "Unexplained muscle pain, tenderness or weakness",
-      "Dark urine",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Grapefruit juice in large amounts",
-      "Alcohol excess",
-      "Stopping suddenly without advice"
-    ],
     "brands": [
       "Storvas",
       "Atorva",
       "Lipicure",
       "Tonact",
       "Attor"
-    ]
+    ],
+    "en": {
+      "uses": "A cholesterol-lowering medicine that reduces the risk of heart attack and stroke.",
+      "how": [
+        "Usually taken once daily, often at night",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Mild muscle aches",
+        "Headache",
+        "Digestive upset"
+      ],
+      "seeDoctor": [
+        "Unexplained muscle pain, tenderness or weakness",
+        "Dark urine",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Grapefruit juice in large amounts",
+        "Alcohol excess",
+        "Stopping suddenly without advice"
+      ]
+    },
+    "hi": {
+      "uses": "कोलेस्ट्रॉल कम करने वाली दवा, जो हार्ट अटैक और स्ट्रोक का खतरा घटाती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, अक्सर रात में ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "हल्का मांसपेशियों में दर्द",
+        "सिरदर्द",
+        "पाचन संबंधी गड़बड़ी"
+      ],
+      "seeDoctor": [
+        "बिना वजह मांसपेशियों में दर्द, कोमलता या कमज़ोरी",
+        "गहरे रंग का पेशाब",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "अधिक मात्रा में ग्रेपफ्रूट जूस",
+        "अधिक शराब सेवन",
+        "बिना सलाह अचानक बंद करना"
+      ]
+    }
   },
   "AZITHROMYCIN": {
-    "uses": "An antibiotic used for respiratory, skin, and some sexually transmitted infections.",
-    "how": [
-      "Usually taken once daily for 3–5 days",
-      "Take on an empty stomach unless told otherwise"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Diarrhoea",
-      "Stomach pain"
-    ],
-    "seeDoctor": [
-      "Irregular heartbeat",
-      "Severe skin rash",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Stopping the course early",
-      "Antacids within 2 hours of dosing"
-    ],
     "brands": [
       "Azithral",
       "Azee",
       "Azicip",
       "Aziwok",
       "Azimax"
-    ]
+    ],
+    "en": {
+      "uses": "An antibiotic used for respiratory, skin, and some sexually transmitted infections.",
+      "how": [
+        "Usually taken once daily for 3–5 days",
+        "Take on an empty stomach unless told otherwise"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Diarrhoea",
+        "Stomach pain"
+      ],
+      "seeDoctor": [
+        "Irregular heartbeat",
+        "Severe skin rash",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Stopping the course early",
+        "Antacids within 2 hours of dosing"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो सांस, त्वचा और कुछ यौन संचारित संक्रमणों के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर 3–5 दिनों तक दिन में एक बार ली जाती है",
+        "बताया न गया हो तो खाली पेट लें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "दस्त",
+        "पेट दर्द"
+      ],
+      "seeDoctor": [
+        "दिल की धड़कन अनियमित होना",
+        "गंभीर त्वचा पर चकत्ते",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना",
+        "दवा लेने के 2 घंटे के अंदर एंटासिड लेना"
+      ]
+    }
   },
   "BACLOFEN": {
-    "uses": "A muscle relaxant used for muscle spasms and stiffness, often from spinal or nerve conditions.",
-    "how": [
-      "Usually started at a low dose and increased gradually",
-      "Take with food if it upsets your stomach"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Weakness",
-      "Dizziness",
-      "Nausea"
-    ],
-    "seeDoctor": [
-      "Severe confusion",
-      "Difficulty breathing",
-      "Hallucinations"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving until you know how it affects you",
-      "Stopping suddenly (can cause withdrawal)"
-    ],
     "brands": [
       "Liofen",
       "Lioresal",
       "Baclosign",
       "Bacloheal"
-    ]
+    ],
+    "en": {
+      "uses": "A muscle relaxant used for muscle spasms and stiffness, often from spinal or nerve conditions.",
+      "how": [
+        "Usually started at a low dose and increased gradually",
+        "Take with food if it upsets your stomach"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Weakness",
+        "Dizziness",
+        "Nausea"
+      ],
+      "seeDoctor": [
+        "Severe confusion",
+        "Difficulty breathing",
+        "Hallucinations"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving until you know how it affects you",
+        "Stopping suddenly (can cause withdrawal)"
+      ]
+    },
+    "hi": {
+      "uses": "मांसपेशियों को आराम देने वाली दवा, जो मांसपेशियों में ऐंठन और अकड़न के लिए इस्तेमाल होती है, अक्सर रीढ़ या नसों से जुड़ी स्थितियों में।",
+      "how": [
+        "आमतौर पर कम खुराक से शुरू करके धीरे-धीरे बढ़ाई जाती है",
+        "पेट खराब होने पर भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "कमज़ोरी",
+        "चक्कर आना",
+        "जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "गंभीर भ्रम",
+        "सांस लेने में तकलीफ",
+        "मतिभ्रम (hallucinations)"
+      ],
+      "avoid": [
+        "शराब",
+        "जब तक पता न हो कि यह दवा आप पर कैसा असर करती है, तब तक गाड़ी न चलाएं",
+        "अचानक बंद करना (इससे वापसी के लक्षण हो सकते हैं)"
+      ]
+    }
   },
   "CARBAMAZEPINE": {
-    "uses": "Used to control seizures (epilepsy) and certain types of nerve pain, including trigeminal neuralgia.",
-    "how": [
-      "Usually taken 2–3 times a day with food",
-      "Dose is often increased slowly by your doctor"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dizziness",
-      "Nausea",
-      "Blurred vision"
-    ],
-    "seeDoctor": [
-      "Severe skin rash or blistering",
-      "Yellowing of skin or eyes",
-      "Unusual bruising or bleeding",
-      "Fever with sore throat"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Stopping suddenly without medical advice",
-      "Grapefruit juice"
-    ],
     "brands": [
       "Tegretol",
       "Mazetol",
       "Tegrital",
       "Zeptol",
       "Carmaz"
-    ]
+    ],
+    "en": {
+      "uses": "Used to control seizures (epilepsy) and certain types of nerve pain, including trigeminal neuralgia.",
+      "how": [
+        "Usually taken 2–3 times a day with food",
+        "Dose is often increased slowly by your doctor"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dizziness",
+        "Nausea",
+        "Blurred vision"
+      ],
+      "seeDoctor": [
+        "Severe skin rash or blistering",
+        "Yellowing of skin or eyes",
+        "Unusual bruising or bleeding",
+        "Fever with sore throat"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Stopping suddenly without medical advice",
+        "Grapefruit juice"
+      ]
+    },
+    "hi": {
+      "uses": "मिर्गी के दौरों को नियंत्रित करने और कुछ प्रकार के नसों के दर्द (जैसे trigeminal neuralgia) के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर भोजन के साथ दिन में 2–3 बार ली जाती है",
+        "खुराक अक्सर डॉक्टर द्वारा धीरे-धीरे बढ़ाई जाती है"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "चक्कर आना",
+        "जी मिचलाना",
+        "धुंधला दिखना"
+      ],
+      "seeDoctor": [
+        "गंभीर त्वचा पर चकत्ते या छाले",
+        "त्वचा या आंखों का पीला पड़ना",
+        "बिना वजह चोट लगना या खून बहना",
+        "बुखार के साथ गले में खराश"
+      ],
+      "avoid": [
+        "शराब",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "ग्रेपफ्रूट जूस"
+      ]
+    }
   },
   "CEFIXIME": {
-    "uses": "An antibiotic used for infections of the throat, ear, urinary tract, and chest.",
-    "how": [
-      "Usually taken once or twice daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Diarrhoea",
-      "Nausea",
-      "Stomach discomfort"
-    ],
-    "seeDoctor": [
-      "Severe or bloody diarrhoea",
-      "Rash or hives",
-      "Difficulty breathing",
-      "Confusion, convulsions, or unusual movements (rare, more likely with reduced kidney function)",
-      "Unusual bruising or bleeding"
-    ],
-    "avoid": [
-      "Stopping the course early"
-    ],
     "brands": [
       "Taxim-O",
       "Zifi",
       "Cefi",
       "Cefspan",
       "Suprax"
-    ]
+    ],
+    "en": {
+      "uses": "An antibiotic used for infections of the throat, ear, urinary tract, and chest.",
+      "how": [
+        "Usually taken once or twice daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Diarrhoea",
+        "Nausea",
+        "Stomach discomfort"
+      ],
+      "seeDoctor": [
+        "Severe or bloody diarrhoea",
+        "Rash or hives",
+        "Difficulty breathing",
+        "Confusion, convulsions, or unusual movements (rare, more likely with reduced kidney function)",
+        "Unusual bruising or bleeding"
+      ],
+      "avoid": [
+        "Stopping the course early"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो गले, कान, पेशाब और सीने के संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "दस्त",
+        "जी मिचलाना",
+        "पेट में असहजता"
+      ],
+      "seeDoctor": [
+        "गंभीर या खून वाले दस्त",
+        "चकत्ते या पित्ती",
+        "सांस लेने में तकलीफ",
+        "भ्रम, दौरे, या असामान्य हरकतें (दुर्लभ, किडनी की क्षमता कम होने पर अधिक संभावना)",
+        "बिना वजह चोट लगना या खून बहना"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना"
+      ]
+    }
   },
   "CETIRIZINE": {
-    "uses": "An antihistamine used to relieve allergy symptoms like sneezing, runny nose, and itchy eyes.",
-    "how": [
-      "Usually taken once daily, with or without food",
-      "Can be taken at night if it makes you drowsy"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dry mouth",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Severe allergic reaction (swelling, difficulty breathing)",
-      "Irregular heartbeat"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving if it makes you sleepy"
-    ],
     "brands": [
       "Alerid",
       "Cetzine",
       "Zyrtec",
       "Okacet",
       "Cetcip"
-    ]
+    ],
+    "en": {
+      "uses": "An antihistamine used to relieve allergy symptoms like sneezing, runny nose, and itchy eyes.",
+      "how": [
+        "Usually taken once daily, with or without food",
+        "Can be taken at night if it makes you drowsy"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Severe allergic reaction (swelling, difficulty breathing)",
+        "Irregular heartbeat"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving if it makes you sleepy"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीहिस्टामाइन, जो एलर्जी के लक्षण जैसे छींक, नाक बहना और आंखों में खुजली से राहत देती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है",
+        "अगर नींद आती हो तो रात में ली जा सकती है"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "मुंह सूखना",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "गंभीर एलर्जी प्रतिक्रिया (सूजन, सांस लेने में तकलीफ)",
+        "दिल की धड़कन अनियमित होना"
+      ],
+      "avoid": [
+        "शराब",
+        "नींद आने पर गाड़ी चलाना"
+      ]
+    }
   },
   "CHLOROQUINE": {
-    "uses": "Used to prevent and treat malaria, and sometimes for certain autoimmune conditions.",
-    "how": [
-      "Take exactly as prescribed for prevention or treatment",
-      "Take with food to reduce stomach upset"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Headache",
-      "Itching",
-      "Blurred vision"
-    ],
-    "seeDoctor": [
-      "Vision changes",
-      "Irregular heartbeat",
-      "Severe dizziness",
-      "Ringing in ears"
-    ],
-    "avoid": [
-      "Skipping doses during a malaria prevention course",
-      "Long-term use without eye check-ups"
-    ],
     "brands": [
       "Lariago",
       "Nivaquine-P",
@@ -483,27 +843,62 @@
       "Maliago",
       "Larquin"
     ],
-    "forms": [
-      "Tablet/Syrup (oral) — malaria prevention/treatment at home",
-      "Injection — hospital use only, for severe malaria"
-    ]
+    "en": {
+      "uses": "Used to prevent and treat malaria, and sometimes for certain autoimmune conditions.",
+      "how": [
+        "Take exactly as prescribed for prevention or treatment",
+        "Take with food to reduce stomach upset"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Headache",
+        "Itching",
+        "Blurred vision"
+      ],
+      "seeDoctor": [
+        "Vision changes",
+        "Irregular heartbeat",
+        "Severe dizziness",
+        "Ringing in ears"
+      ],
+      "avoid": [
+        "Skipping doses during a malaria prevention course",
+        "Long-term use without eye check-ups"
+      ],
+      "forms": [
+        "Tablet/Syrup (oral) — malaria prevention/treatment at home",
+        "Injection — hospital use only, for severe malaria"
+      ]
+    },
+    "hi": {
+      "uses": "मलेरिया की रोकथाम और इलाज के लिए, और कभी-कभी कुछ ऑटोइम्यून स्थितियों में इस्तेमाल होती है।",
+      "how": [
+        "रोकथाम या इलाज के लिए ठीक बताए अनुसार लें",
+        "पेट खराब होने से बचाने के लिए भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "सिरदर्द",
+        "खुजली",
+        "धुंधला दिखना"
+      ],
+      "seeDoctor": [
+        "देखने में बदलाव",
+        "दिल की धड़कन अनियमित होना",
+        "गंभीर चक्कर आना",
+        "कानों में आवाज़ गूंजना"
+      ],
+      "avoid": [
+        "मलेरिया रोकथाम कोर्स के दौरान खुराक छोड़ना",
+        "आंखों की जांच के बिना लंबे समय तक इस्तेमाल"
+      ],
+      "forms": [
+        "टैबलेट/सिरप (मुंह से) — घर पर मलेरिया रोकथाम/इलाज",
+        "इंजेक्शन — केवल अस्पताल में, गंभीर मलेरिया के लिए"
+      ]
+    }
   },
   "CHOLECALCIFEROL": {
-    "uses": "Vitamin D3 — a fat-soluble vitamin the body needs to absorb calcium and keep bones, teeth, and muscles healthy. Used to treat or prevent vitamin D deficiency, and to support treatment of bone conditions like osteoporosis, rickets, and osteomalacia. Very commonly prescribed in India, since limited sun exposure, indoor lifestyles, and covered clothing mean deficiency is widespread even in a sunny country.",
-    "how": [
-      "Taken as directed — daily, weekly, or monthly depending on the dose",
-      "Take with a meal containing some fat for better absorption"
-    ],
-    "sideEffects": [
-      "Usually well tolerated",
-      "Mild nausea in some people"
-    ],
-    "seeDoctor": [
-      "Symptoms of too much vitamin D: nausea, vomiting, weakness, confusion (rare with correct dosing)"
-    ],
-    "avoid": [
-      "Taking much higher doses than prescribed"
-    ],
     "brands": [
       "Calcirol",
       "Uprise-D3",
@@ -511,36 +906,50 @@
       "Arachitol",
       "Sunbless"
     ],
-    "forms": [
-      "Sachet/granules and capsules (oral) — most common household form, often a single high dose (e.g. 60,000 IU)",
-      "Injection (IM) — e.g. Arachitol, usually hospital/clinic-administered for severe deficiency"
-    ]
+    "en": {
+      "uses": "Vitamin D3 — a fat-soluble vitamin the body needs to absorb calcium and keep bones, teeth, and muscles healthy. Used to treat or prevent vitamin D deficiency, and to support treatment of bone conditions like osteoporosis, rickets, and osteomalacia. Very commonly prescribed in India, since limited sun exposure, indoor lifestyles, and covered clothing mean deficiency is widespread even in a sunny country.",
+      "how": [
+        "Taken as directed — daily, weekly, or monthly depending on the dose",
+        "Take with a meal containing some fat for better absorption"
+      ],
+      "sideEffects": [
+        "Usually well tolerated",
+        "Mild nausea in some people"
+      ],
+      "seeDoctor": [
+        "Symptoms of too much vitamin D: nausea, vomiting, weakness, confusion (rare with correct dosing)"
+      ],
+      "avoid": [
+        "Taking much higher doses than prescribed"
+      ],
+      "forms": [
+        "Sachet/granules and capsules (oral) — most common household form, often a single high dose (e.g. 60,000 IU)",
+        "Injection (IM) — e.g. Arachitol, usually hospital/clinic-administered for severe deficiency"
+      ]
+    },
+    "hi": {
+      "uses": "विटामिन D3 — एक वसा में घुलनशील विटामिन, जिसकी शरीर को कैल्शियम अवशोषित करने और हड्डियों, दांतों व मांसपेशियों को स्वस्थ रखने के लिए ज़रूरत होती है। विटामिन D की कमी के इलाज/रोकथाम के लिए, और ऑस्टियोपोरोसिस, रिकेट्स व ऑस्टियोमलेशिया जैसी हड्डियों की स्थितियों में सहायक इलाज के रूप में इस्तेमाल होती है। भारत में बहुत आम रूप से दी जाती है, क्योंकि धूप में कम समय बिताना, घर के अंदर रहने वाली जीवनशैली और शरीर को ढकने वाले कपड़े धूप वाले देश में भी कमी को आम बना देते हैं।",
+      "how": [
+        "खुराक के अनुसार रोज़, हफ्ते में या महीने में एक बार ली जाती है",
+        "बेहतर अवशोषण के लिए कुछ वसा वाले भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "आमतौर पर अच्छी तरह सहन होती है",
+        "कुछ लोगों में हल्की जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "अधिक विटामिन D के लक्षण: जी मिचलाना, उल्टी, कमज़ोरी, भ्रम (सही खुराक में दुर्लभ)"
+      ],
+      "avoid": [
+        "बताई गई खुराक से बहुत अधिक लेना"
+      ],
+      "forms": [
+        "साशे/ग्रैन्यूल्स और कैप्सूल (मुंह से) — घर पर सबसे आम रूप, अक्सर एक ही उच्च खुराक (जैसे 60,000 IU)",
+        "इंजेक्शन (IM) — जैसे Arachitol, आमतौर पर गंभीर कमी में अस्पताल/क्लिनिक में दी जाती है"
+      ]
+    }
   },
   "CIPROFLOXACIN": {
-    "uses": "A broad-spectrum antibiotic (fluoroquinolone) used for urinary tract, respiratory, and some gut and typhoid infections. Also formulated as eye or ear drops for bacterial eye/ear infections, and as an IV form for more serious infections treated in hospital. It works by blocking bacteria from copying their own DNA, so it has no effect on viral infections like a cold or flu.",
-    "how": [
-      "Usually taken twice daily",
-      "Drink plenty of water; avoid dairy near dosing time"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Diarrhoea",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Tendon pain or swelling",
-      "Severe diarrhoea",
-      "Numbness or tingling",
-      "Rash",
-      "Seizures or convulsions",
-      "Irregular heartbeat",
-      "Unusual mood or mental changes (confusion, agitation, or severe anxiety)"
-    ],
-    "avoid": [
-      "Dairy products and antacids near dosing time",
-      "Excess sun exposure",
-      "Strenuous exercise if you notice tendon pain"
-    ],
     "brands": [
       "Ciplox",
       "Cifran",
@@ -548,59 +957,121 @@
       "Ciprodac",
       "Cipro"
     ],
-    "forms": [
-      "Tablet/capsule/syrup (oral) — for systemic infections, most common household form",
-      "Eye/ear drops — for bacterial conjunctivitis or ear infections, e.g. Ciplox Eye/Ear Drops",
-      "Injection (IV) — hospital use only, for more serious infections"
-    ]
+    "en": {
+      "uses": "A broad-spectrum antibiotic (fluoroquinolone) used for urinary tract, respiratory, and some gut and typhoid infections. Also formulated as eye or ear drops for bacterial eye/ear infections, and as an IV form for more serious infections treated in hospital. It works by blocking bacteria from copying their own DNA, so it has no effect on viral infections like a cold or flu.",
+      "how": [
+        "Usually taken twice daily",
+        "Drink plenty of water; avoid dairy near dosing time"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Diarrhoea",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Tendon pain or swelling",
+        "Severe diarrhoea",
+        "Numbness or tingling",
+        "Rash",
+        "Seizures or convulsions",
+        "Irregular heartbeat",
+        "Unusual mood or mental changes (confusion, agitation, or severe anxiety)"
+      ],
+      "avoid": [
+        "Dairy products and antacids near dosing time",
+        "Excess sun exposure",
+        "Strenuous exercise if you notice tendon pain"
+      ],
+      "forms": [
+        "Tablet/capsule/syrup (oral) — for systemic infections, most common household form",
+        "Eye/ear drops — for bacterial conjunctivitis or ear infections, e.g. Ciplox Eye/Ear Drops",
+        "Injection (IV) — hospital use only, for more serious infections"
+      ]
+    },
+    "hi": {
+      "uses": "एक व्यापक-स्पेक्ट्रम एंटीबायोटिक (फ्लोरोक्विनोलोन), जो पेशाब, सांस और कुछ पेट व टाइफाइड संक्रमण के लिए इस्तेमाल होती है। आंख या कान की बैक्टीरियल संक्रमण के लिए आई/ईयर ड्रॉप्स के रूप में भी उपलब्ध है, और अधिक गंभीर संक्रमणों के लिए अस्पताल में IV रूप में भी दी जाती है। यह बैक्टीरिया को अपना DNA कॉपी करने से रोकती है, इसलिए इसका सर्दी-ज़ुकाम जैसे वायरल संक्रमण पर कोई असर नहीं होता।",
+      "how": [
+        "आमतौर पर दिन में दो बार ली जाती है",
+        "भरपूर पानी पिएं; दवा लेने के समय डेयरी उत्पाद से बचें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "दस्त",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "टेंडन में दर्द या सूजन",
+        "गंभीर दस्त",
+        "सुन्नपन या झुनझुनी",
+        "चकत्ते",
+        "दौरे",
+        "दिल की धड़कन अनियमित होना",
+        "असामान्य मूड या मानसिक बदलाव (भ्रम, बेचैनी, तेज़ चिंता)"
+      ],
+      "avoid": [
+        "दवा लेने के समय डेयरी उत्पाद और एंटासिड",
+        "अधिक धूप में रहना",
+        "टेंडन में दर्द महसूस होने पर ज़ोरदार व्यायाम"
+      ],
+      "forms": [
+        "टैबलेट/कैप्सूल/सिरप (मुंह से) — पूरे शरीर के संक्रमण के लिए, घर पर सबसे आम रूप",
+        "आई/ईयर ड्रॉप्स — बैक्टीरियल कंजंक्टिवाइटिस या कान संक्रमण के लिए, जैसे Ciplox आई/ईयर ड्रॉप्स",
+        "इंजेक्शन (IV) — केवल अस्पताल में, अधिक गंभीर संक्रमण के लिए"
+      ]
+    }
   },
   "CLARITHROMYCIN": {
-    "uses": "An antibiotic (macrolide) used for chest, throat, sinus, and skin infections. Also used as part of a combination treatment to clear H. pylori, the bacteria responsible for many stomach ulcers. Often prescribed as an alternative for people who are allergic to penicillin.",
-    "how": [
-      "Usually taken twice daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Taste disturbance",
-      "Nausea",
-      "Stomach upset"
-    ],
-    "seeDoctor": [
-      "Irregular heartbeat",
-      "Severe diarrhoea",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Stopping the course early",
-      "Alcohol"
-    ],
     "brands": [
       "Claribid",
       "Clarinova",
       "Clarigard",
       "Zoclar",
       "Maclar"
-    ]
+    ],
+    "en": {
+      "uses": "An antibiotic (macrolide) used for chest, throat, sinus, and skin infections. Also used as part of a combination treatment to clear H. pylori, the bacteria responsible for many stomach ulcers. Often prescribed as an alternative for people who are allergic to penicillin.",
+      "how": [
+        "Usually taken twice daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Taste disturbance",
+        "Nausea",
+        "Stomach upset"
+      ],
+      "seeDoctor": [
+        "Irregular heartbeat",
+        "Severe diarrhoea",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Stopping the course early",
+        "Alcohol"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक (मैक्रोलाइड), जो सीने, गले, साइनस और त्वचा के संक्रमण के लिए इस्तेमाल होती है। पेट के अल्सर के लिए ज़िम्मेदार बैक्टीरिया H. pylori को खत्म करने वाले संयोजन इलाज के हिस्से के रूप में भी इस्तेमाल होती है। अक्सर पेनिसिलिन से एलर्जी वालों के लिए विकल्प के रूप में दी जाती है।",
+      "how": [
+        "आमतौर पर दिन में दो बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "स्वाद में गड़बड़ी",
+        "जी मिचलाना",
+        "पेट खराब होना"
+      ],
+      "seeDoctor": [
+        "दिल की धड़कन अनियमित होना",
+        "गंभीर दस्त",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना",
+        "शराब"
+      ]
+    }
   },
   "CLINDAMYCIN": {
-    "uses": "An antibiotic used for skin, dental, bone, and certain deep tissue infections, especially ones that don't respond well to more commonly used antibiotics. Available as an oral capsule for infections inside the body and as a topical gel or lotion for acne. Often chosen for people allergic to penicillin, or for infections involving bacteria that don't need oxygen to grow (anaerobic bacteria).",
-    "how": [
-      "Usually taken 3–4 times a day with a full glass of water",
-      "Can be taken with food"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Diarrhoea",
-      "Metallic taste"
-    ],
-    "seeDoctor": [
-      "Severe or bloody diarrhoea (can happen even weeks after stopping)",
-      "Rash"
-    ],
-    "avoid": [
-      "Lying down immediately after taking it",
-      "Stopping the course early"
-    ],
     "brands": [
       "Dalacin",
       "Clindac",
@@ -608,85 +1079,159 @@
       "Clindac-A",
       "Clinmax"
     ],
-    "forms": [
-      "Capsule (oral) — for systemic infections",
-      "Topical gel/lotion — for acne, e.g. Clindac-A Gel",
-      "Injection (IV) — hospital use only, for serious infections"
-    ]
+    "en": {
+      "uses": "An antibiotic used for skin, dental, bone, and certain deep tissue infections, especially ones that don't respond well to more commonly used antibiotics. Available as an oral capsule for infections inside the body and as a topical gel or lotion for acne. Often chosen for people allergic to penicillin, or for infections involving bacteria that don't need oxygen to grow (anaerobic bacteria).",
+      "how": [
+        "Usually taken 3–4 times a day with a full glass of water",
+        "Can be taken with food"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Diarrhoea",
+        "Metallic taste"
+      ],
+      "seeDoctor": [
+        "Severe or bloody diarrhoea (can happen even weeks after stopping)",
+        "Rash"
+      ],
+      "avoid": [
+        "Lying down immediately after taking it",
+        "Stopping the course early"
+      ],
+      "forms": [
+        "Capsule (oral) — for systemic infections",
+        "Topical gel/lotion — for acne, e.g. Clindac-A Gel",
+        "Injection (IV) — hospital use only, for serious infections"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो त्वचा, दांत, हड्डी और कुछ गहरे ऊतक संक्रमणों के लिए इस्तेमाल होती है, खासकर जो आमतौर पर इस्तेमाल होने वाली एंटीबायोटिक्स से ठीक नहीं होते। शरीर के अंदर के संक्रमणों के लिए मुंह से कैप्सूल और मुंहासों के लिए टॉपिकल जेल/लोशन के रूप में उपलब्ध है। अक्सर पेनिसिलिन से एलर्जी वालों के लिए, या बिना ऑक्सीजन के पनपने वाले बैक्टीरिया (anaerobic) के संक्रमण में चुनी जाती है।",
+      "how": [
+        "आमतौर पर दिन में 3–4 बार पूरे गिलास पानी के साथ ली जाती है",
+        "भोजन के साथ ली जा सकती है"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "दस्त",
+        "मुंह में धातु जैसा स्वाद"
+      ],
+      "seeDoctor": [
+        "गंभीर या खून वाले दस्त (दवा बंद करने के हफ्तों बाद भी हो सकता है)",
+        "चकत्ते"
+      ],
+      "avoid": [
+        "लेने के तुरंत बाद लेट जाना",
+        "कोर्स बीच में बंद करना"
+      ],
+      "forms": [
+        "कैप्सूल (मुंह से) — पूरे शरीर के संक्रमण के लिए",
+        "टॉपिकल जेल/लोशन — मुंहासों के लिए, जैसे Clindac-A जेल",
+        "इंजेक्शन (IV) — केवल अस्पताल में, गंभीर संक्रमण के लिए"
+      ]
+    }
   },
   "CLONAZEPAM": {
-    "uses": "A benzodiazepine used to control certain seizure disorders (including absence seizures) and to manage panic disorder or severe anxiety. It works by calming overactive electrical activity in the brain. Usually prescribed for short-term use, or carefully monitored long-term use, because of the risk of dependence.",
-    "how": [
-      "Take exactly as prescribed, usually once or twice daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dizziness",
-      "Poor coordination"
-    ],
-    "seeDoctor": [
-      "Severe confusion",
-      "Difficulty breathing",
-      "Thoughts of self-harm"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving until you know how it affects you",
-      "Stopping suddenly without medical advice"
-    ],
     "brands": [
       "Clonotril",
       "Lonazep",
       "Rivotril",
       "Epitril"
-    ]
+    ],
+    "en": {
+      "uses": "A benzodiazepine used to control certain seizure disorders (including absence seizures) and to manage panic disorder or severe anxiety. It works by calming overactive electrical activity in the brain. Usually prescribed for short-term use, or carefully monitored long-term use, because of the risk of dependence.",
+      "how": [
+        "Take exactly as prescribed, usually once or twice daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dizziness",
+        "Poor coordination"
+      ],
+      "seeDoctor": [
+        "Severe confusion",
+        "Difficulty breathing",
+        "Thoughts of self-harm"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving until you know how it affects you",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "एक बेंज़ोडायज़ेपीन, जो कुछ प्रकार के मिर्गी के दौरों (जैसे absence seizures) को नियंत्रित करने और पैनिक डिसऑर्डर या गंभीर चिंता को संभालने के लिए इस्तेमाल होती है। यह दिमाग की अत्यधिक विद्युत गतिविधि को शांत करती है। आमतौर पर कम समय के लिए, या सावधानीपूर्वक निगरानी में लंबे समय के लिए दी जाती है, क्योंकि इसकी आदत लगने का खतरा होता है।",
+      "how": [
+        "ठीक बताए अनुसार लें, आमतौर पर दिन में एक या दो बार",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "चक्कर आना",
+        "कमज़ोर संतुलन"
+      ],
+      "seeDoctor": [
+        "गंभीर भ्रम",
+        "सांस लेने में तकलीफ",
+        "आत्म-हानि के विचार"
+      ],
+      "avoid": [
+        "शराब",
+        "जब तक पता न हो कि यह दवा आप पर कैसा असर करती है, तब तक गाड़ी न चलाएं",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "CLOPIDOGREL": {
-    "uses": "A blood-thinning (antiplatelet) medicine that stops platelets from sticking together and forming clots. Used to prevent heart attacks and strokes, especially in people with a history of one, and is critical after a coronary stent to stop the stent from clotting shut. Often prescribed alongside low-dose aspirin for a set period after a stent procedure or heart attack.",
-    "how": [
-      "Usually taken once daily",
-      "Take at the same time each day"
-    ],
-    "sideEffects": [
-      "Easy bruising",
-      "Mild stomach upset"
-    ],
-    "seeDoctor": [
-      "Unusual bleeding or bruising",
-      "Black or bloody stools",
-      "Signs of a stroke"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice (risk of clot)",
-      "Taking with other blood thinners unless told to"
-    ],
     "brands": [
       "Clopilet",
       "Deplatt",
       "Clopivas",
       "Plavix",
       "Clavix"
-    ]
+    ],
+    "en": {
+      "uses": "A blood-thinning (antiplatelet) medicine that stops platelets from sticking together and forming clots. Used to prevent heart attacks and strokes, especially in people with a history of one, and is critical after a coronary stent to stop the stent from clotting shut. Often prescribed alongside low-dose aspirin for a set period after a stent procedure or heart attack.",
+      "how": [
+        "Usually taken once daily",
+        "Take at the same time each day"
+      ],
+      "sideEffects": [
+        "Easy bruising",
+        "Mild stomach upset"
+      ],
+      "seeDoctor": [
+        "Unusual bleeding or bruising",
+        "Black or bloody stools",
+        "Signs of a stroke"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice (risk of clot)",
+        "Taking with other blood thinners unless told to"
+      ]
+    },
+    "hi": {
+      "uses": "खून पतला करने वाली (एंटीप्लेटलेट) दवा, जो प्लेटलेट्स को आपस में चिपककर थक्का बनाने से रोकती है। हार्ट अटैक और स्ट्रोक से बचाव के लिए, खासकर जिन्हें पहले हो चुका है, और कोरोनरी स्टेंट के बाद स्टेंट में थक्का बनने से रोकने के लिए बेहद ज़रूरी है। अक्सर स्टेंट प्रक्रिया या हार्ट अटैक के बाद एक तय समय के लिए कम खुराक वाली एस्पिरिन के साथ दी जाती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "हर दिन एक ही समय पर लें"
+      ],
+      "sideEffects": [
+        "आसानी से चोट के निशान पड़ना",
+        "हल्का पेट खराब होना"
+      ],
+      "seeDoctor": [
+        "असामान्य खून बहना या चोट लगना",
+        "मल का काला होना या उसमें खून आना",
+        "स्ट्रोक के लक्षण"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना (थक्के का खतरा)",
+        "बताए बिना अन्य खून पतला करने वाली दवाओं के साथ लेना"
+      ]
+    }
   },
   "CLOTRIMAZOLE": {
-    "uses": "An antifungal used for fungal skin infections (like ringworm and athlete's foot) and vaginal thrush. It comes as a cream or powder for the skin, a vaginal pessary/tablet or cream for thrush, and an oral 'mouth paint' or lozenge for oral thrush — the right form and application method depends on which one you have, so check the packaging.",
-    "how": [
-      "Apply to the affected area as directed, usually 2–3 times daily",
-      "Wash and dry the area before applying"
-    ],
-    "sideEffects": [
-      "Mild burning or irritation at the site"
-    ],
-    "seeDoctor": [
-      "Severe irritation",
-      "No improvement after a week",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Using in the eyes",
-      "Stopping treatment early even if symptoms improve"
-    ],
     "brands": [
       "Candid",
       "Canesten",
@@ -694,33 +1239,56 @@
       "Canditrim",
       "Clocip"
     ],
-    "forms": [
-      "Cream/powder — for skin fungal infections",
-      "Vaginal pessary/tablet or cream — for vaginal thrush, e.g. Candid-V",
-      "Oral mouth paint/lozenge — for oral thrush"
-    ]
+    "en": {
+      "uses": "An antifungal used for fungal skin infections (like ringworm and athlete's foot) and vaginal thrush. It comes as a cream or powder for the skin, a vaginal pessary/tablet or cream for thrush, and an oral 'mouth paint' or lozenge for oral thrush — the right form and application method depends on which one you have, so check the packaging.",
+      "how": [
+        "Apply to the affected area as directed, usually 2–3 times daily",
+        "Wash and dry the area before applying"
+      ],
+      "sideEffects": [
+        "Mild burning or irritation at the site"
+      ],
+      "seeDoctor": [
+        "Severe irritation",
+        "No improvement after a week",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Using in the eyes",
+        "Stopping treatment early even if symptoms improve"
+      ],
+      "forms": [
+        "Cream/powder — for skin fungal infections",
+        "Vaginal pessary/tablet or cream — for vaginal thrush, e.g. Candid-V",
+        "Oral mouth paint/lozenge — for oral thrush"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीफंगल, जो त्वचा के फंगल संक्रमण (जैसे दाद और एथलीट्स फुट) और योनि थ्रश के लिए इस्तेमाल होती है। यह त्वचा के लिए क्रीम या पाउडर, थ्रश के लिए वेजाइनल पेसरी/टैबलेट या क्रीम, और मुंह के थ्रश के लिए मुंह से लगाई जाने वाली दवा या लोज़ेंज के रूप में आती है — सही रूप और इस्तेमाल का तरीका आपके पास मौजूद प्रकार पर निर्भर करता है, इसलिए पैकेजिंग ज़रूर देखें।",
+      "how": [
+        "बताए अनुसार प्रभावित जगह पर लगाएं, आमतौर पर दिन में 2–3 बार",
+        "लगाने से पहले जगह को धोकर सुखा लें"
+      ],
+      "sideEffects": [
+        "लगाने की जगह हल्की जलन या जलन का एहसास"
+      ],
+      "seeDoctor": [
+        "गंभीर जलन",
+        "एक हफ्ते बाद भी सुधार न होना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "आंखों में लगाना",
+        "लक्षण सुधरने पर भी इलाज बीच में बंद करना"
+      ],
+      "forms": [
+        "क्रीम/पाउडर — त्वचा के फंगल संक्रमण के लिए",
+        "वेजाइनल पेसरी/टैबलेट या क्रीम — योनि थ्रश के लिए, जैसे Candid-V",
+        "मुंह से लगाई जाने वाली दवा/लोज़ेंज — मुंह के थ्रश के लिए"
+      ]
+    }
   },
   "DIAZEPAM": {
-    "uses": "A benzodiazepine used short-term for anxiety, muscle spasms, and to control seizures; also used to ease alcohol withdrawal symptoms and to calm patients before certain medical or dental procedures. It works by calming overactive nerve activity in the brain. In hospitals it's also given as an injection or rectal gel for emergency seizure control.",
-    "how": [
-      "Take exactly as prescribed",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Muscle weakness",
-      "Confusion"
-    ],
-    "seeDoctor": [
-      "Difficulty breathing",
-      "Severe drowsiness or unresponsiveness",
-      "Thoughts of self-harm"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving until you know how it affects you",
-      "Long-term use without medical review"
-    ],
     "brands": [
       "Calmpose",
       "Valium",
@@ -728,1339 +1296,2906 @@
       "Anxol",
       "Alzepam"
     ],
-    "forms": [
-      "Tablet (oral) — most common household form",
-      "Injection/rectal gel — hospital or emergency use for active seizures"
-    ]
+    "en": {
+      "uses": "A benzodiazepine used short-term for anxiety, muscle spasms, and to control seizures; also used to ease alcohol withdrawal symptoms and to calm patients before certain medical or dental procedures. It works by calming overactive nerve activity in the brain. In hospitals it's also given as an injection or rectal gel for emergency seizure control.",
+      "how": [
+        "Take exactly as prescribed",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Muscle weakness",
+        "Confusion"
+      ],
+      "seeDoctor": [
+        "Difficulty breathing",
+        "Severe drowsiness or unresponsiveness",
+        "Thoughts of self-harm"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving until you know how it affects you",
+        "Long-term use without medical review"
+      ],
+      "forms": [
+        "Tablet (oral) — most common household form",
+        "Injection/rectal gel — hospital or emergency use for active seizures"
+      ]
+    },
+    "hi": {
+      "uses": "एक बेंज़ोडायज़ेपीन, जो थोड़े समय के लिए चिंता, मांसपेशियों की ऐंठन और दौरे नियंत्रित करने के लिए, और शराब छोड़ने के लक्षणों को कम करने व कुछ चिकित्सीय/दांतों की प्रक्रियाओं से पहले मरीज़ को शांत करने के लिए इस्तेमाल होती है। यह दिमाग की अत्यधिक नस गतिविधि को शांत करती है। अस्पतालों में इसे आपातकालीन दौरों को नियंत्रित करने के लिए इंजेक्शन या रेक्टल जेल के रूप में भी दिया जाता है।",
+      "how": [
+        "ठीक बताए अनुसार लें",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "मांसपेशियों में कमज़ोरी",
+        "भ्रम"
+      ],
+      "seeDoctor": [
+        "सांस लेने में तकलीफ",
+        "गंभीर नींद या बेहोशी जैसी स्थिति",
+        "आत्म-हानि के विचार"
+      ],
+      "avoid": [
+        "शराब",
+        "जब तक पता न हो कि यह दवा आप पर कैसा असर करती है, तब तक गाड़ी न चलाएं",
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ],
+      "forms": [
+        "टैबलेट (मुंह से) — घर पर सबसे आम रूप",
+        "इंजेक्शन/रेक्टल जेल — अस्पताल या आपातकाल में सक्रिय दौरे नियंत्रित करने के लिए"
+      ]
+    }
   },
   "DICLOFENAC": {
-    "uses": "A pain and anti-inflammatory medicine for joint pain, muscle pain, and swelling.",
-    "how": [
-      "Usually taken 2–3 times a day after food",
-      "Gel forms are applied directly to the painful area"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Swelling of face or difficulty breathing"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Empty-stomach dosing",
-      "Long-term use without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain and anti-inflammatory medicine for joint pain, muscle pain, and swelling.",
+      "how": [
+        "Usually taken 2–3 times a day after food",
+        "Gel forms are applied directly to the painful area"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Swelling of face or difficulty breathing"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Empty-stomach dosing",
+        "Long-term use without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "जोड़ों और मांसपेशियों के दर्द व सूजन के लिए एक दर्द और सूजन-रोधी दवा।",
+      "how": [
+        "आमतौर पर भोजन के बाद दिन में 2–3 बार ली जाती है",
+        "जेल रूप को सीधे दर्द वाली जगह पर लगाया जाता है"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "चेहरे में सूजन या सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "चिकित्सीय सलाह के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "DICYCLOMINE": {
-    "uses": "Used to relieve stomach cramps and spasms, including in irritable bowel syndrome.",
-    "how": [
-      "Usually taken before meals, 3–4 times daily",
-      "Follow your doctor's dosing instructions"
-    ],
-    "sideEffects": [
-      "Dry mouth",
-      "Blurred vision",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Difficulty urinating",
-      "Fast heartbeat",
-      "Severe confusion"
-    ],
-    "avoid": [
-      "Driving if it blurs your vision or makes you drowsy",
-      "Alcohol"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to relieve stomach cramps and spasms, including in irritable bowel syndrome.",
+      "how": [
+        "Usually taken before meals, 3–4 times daily",
+        "Follow your doctor's dosing instructions"
+      ],
+      "sideEffects": [
+        "Dry mouth",
+        "Blurred vision",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Difficulty urinating",
+        "Fast heartbeat",
+        "Severe confusion"
+      ],
+      "avoid": [
+        "Driving if it blurs your vision or makes you drowsy",
+        "Alcohol"
+      ]
+    },
+    "hi": {
+      "uses": "पेट में ऐंठन और मरोड़ से राहत के लिए इस्तेमाल होती है, जिसमें इरिटेबल बॉवेल सिंड्रोम (IBS) भी शामिल है।",
+      "how": [
+        "आमतौर पर भोजन से पहले, दिन में 3–4 बार ली जाती है",
+        "अपने डॉक्टर की खुराक संबंधी सलाह का पालन करें"
+      ],
+      "sideEffects": [
+        "मुंह सूखना",
+        "धुंधला दिखना",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "पेशाब करने में कठिनाई",
+        "तेज़ दिल की धड़कन",
+        "गंभीर भ्रम"
+      ],
+      "avoid": [
+        "धुंधला दिखने या नींद आने पर गाड़ी चलाना",
+        "शराब"
+      ]
+    }
   },
   "DIGOXIN": {
-    "uses": "A heart medicine used to treat certain irregular heart rhythms and heart failure.",
-    "how": [
-      "Taken once daily at the same time",
-      "Do not double a missed dose"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Loss of appetite",
-      "Visual disturbances (seeing yellow/green halos)"
-    ],
-    "seeDoctor": [
-      "Irregular or very slow heartbeat",
-      "Severe nausea or vomiting",
-      "Confusion"
-    ],
-    "avoid": [
-      "Taking extra doses even if you feel unwell",
-      "Skipping regular blood level checks"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A heart medicine used to treat certain irregular heart rhythms and heart failure.",
+      "how": [
+        "Taken once daily at the same time",
+        "Do not double a missed dose"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Loss of appetite",
+        "Visual disturbances (seeing yellow/green halos)"
+      ],
+      "seeDoctor": [
+        "Irregular or very slow heartbeat",
+        "Severe nausea or vomiting",
+        "Confusion"
+      ],
+      "avoid": [
+        "Taking extra doses even if you feel unwell",
+        "Skipping regular blood level checks"
+      ]
+    },
+    "hi": {
+      "uses": "एक हृदय की दवा, जो कुछ अनियमित हृदय गति और हार्ट फेलियर के इलाज के लिए इस्तेमाल होती है।",
+      "how": [
+        "हर दिन एक ही समय पर, दिन में एक बार ली जाती है",
+        "छूटी हुई खुराक को दोगुना न करें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "भूख न लगना",
+        "देखने में गड़बड़ी (पीले/हरे घेरे दिखना)"
+      ],
+      "seeDoctor": [
+        "अनियमित या बहुत धीमी दिल की धड़कन",
+        "गंभीर जी मिचलाना या उल्टी",
+        "भ्रम"
+      ],
+      "avoid": [
+        "ठीक महसूस न होने पर भी अतिरिक्त खुराक लेना",
+        "नियमित ब्लड लेवल जांच छोड़ना"
+      ]
+    }
   },
   "DILTIAZEM": {
-    "uses": "A blood pressure and heart rhythm medicine, also used for chest pain (angina).",
-    "how": [
-      "Usually taken once or twice daily",
-      "Swallow extended-release tablets whole, don't crush"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Ankle swelling",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Very slow heartbeat",
-      "Severe dizziness or fainting",
-      "Swelling with breathlessness"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Grapefruit juice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure and heart rhythm medicine, also used for chest pain (angina).",
+      "how": [
+        "Usually taken once or twice daily",
+        "Swallow extended-release tablets whole, don't crush"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Ankle swelling",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Very slow heartbeat",
+        "Severe dizziness or fainting",
+        "Swelling with breathlessness"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Grapefruit juice"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर और हृदय गति की दवा, जो सीने के दर्द (एंजाइना) में भी इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार ली जाती है",
+        "एक्सटेंडेड-रिलीज़ टैबलेट को पूरा निगलें, क्रश न करें"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "टखनों में सूजन",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "बहुत धीमी दिल की धड़कन",
+        "गंभीर चक्कर आना या बेहोशी",
+        "सूजन के साथ सांस फूलना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "ग्रेपफ्रूट जूस"
+      ]
+    }
   },
   "DOMPERIDONE": {
-    "uses": "Used to relieve nausea, vomiting, and bloating by helping the stomach empty faster.",
-    "how": [
-      "Usually taken 15–30 minutes before meals, up to 3 times a day",
-      "Use for the shortest time needed"
-    ],
-    "sideEffects": [
-      "Dry mouth",
-      "Headache",
-      "Mild stomach cramps"
-    ],
-    "seeDoctor": [
-      "Irregular heartbeat or palpitations",
-      "Fainting",
-      "Unusual breast changes"
-    ],
-    "avoid": [
-      "Use for longer than advised by your doctor",
-      "Combining with certain heart medicines without advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to relieve nausea, vomiting, and bloating by helping the stomach empty faster.",
+      "how": [
+        "Usually taken 15–30 minutes before meals, up to 3 times a day",
+        "Use for the shortest time needed"
+      ],
+      "sideEffects": [
+        "Dry mouth",
+        "Headache",
+        "Mild stomach cramps"
+      ],
+      "seeDoctor": [
+        "Irregular heartbeat or palpitations",
+        "Fainting",
+        "Unusual breast changes"
+      ],
+      "avoid": [
+        "Use for longer than advised by your doctor",
+        "Combining with certain heart medicines without advice"
+      ]
+    },
+    "hi": {
+      "uses": "पेट को जल्दी खाली करने में मदद करके जी मिचलाना, उल्टी और सूजन (bloating) से राहत देती है।",
+      "how": [
+        "आमतौर पर भोजन से 15–30 मिनट पहले, दिन में 3 बार तक ली जाती है",
+        "जितने कम समय के लिए ज़रूरी हो, उतना ही इस्तेमाल करें"
+      ],
+      "sideEffects": [
+        "मुंह सूखना",
+        "सिरदर्द",
+        "हल्की पेट में ऐंठन"
+      ],
+      "seeDoctor": [
+        "दिल की धड़कन अनियमित होना या तेज़ धड़कन महसूस होना",
+        "बेहोशी",
+        "स्तनों में असामान्य बदलाव"
+      ],
+      "avoid": [
+        "डॉक्टर की बताई अवधि से ज़्यादा इस्तेमाल",
+        "बिना सलाह कुछ हृदय संबंधी दवाओं के साथ मिलाना"
+      ]
+    }
   },
   "DONEPEZIL": {
-    "uses": "Used to help with memory and thinking symptoms in Alzheimer's disease.",
-    "how": [
-      "Usually taken once daily at bedtime",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Diarrhoea",
-      "Vivid dreams",
-      "Loss of appetite"
-    ],
-    "seeDoctor": [
-      "Very slow heartbeat or fainting",
-      "New or worsening confusion"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to help with memory and thinking symptoms in Alzheimer's disease.",
+      "how": [
+        "Usually taken once daily at bedtime",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Diarrhoea",
+        "Vivid dreams",
+        "Loss of appetite"
+      ],
+      "seeDoctor": [
+        "Very slow heartbeat or fainting",
+        "New or worsening confusion"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "अल्ज़ाइमर रोग में याददाश्त और सोचने-समझने की क्षमता में मदद करने के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर सोने से पहले दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "दस्त",
+        "स्पष्ट सपने आना",
+        "भूख न लगना"
+      ],
+      "seeDoctor": [
+        "बहुत धीमी दिल की धड़कन या बेहोशी",
+        "नई या बढ़ती हुई भ्रम की स्थिति"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "DOXYCYCLINE": {
-    "uses": "An antibiotic used for chest, skin, and some sexually transmitted infections, and for malaria prevention.",
-    "how": [
-      "Usually taken once or twice daily with a full glass of water",
-      "Take with food to reduce stomach upset"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Sun sensitivity",
-      "Stomach upset"
-    ],
-    "seeDoctor": [
-      "Severe skin burning after sun exposure",
-      "Difficulty swallowing",
-      "Severe diarrhoea"
-    ],
-    "avoid": [
-      "Lying down right after taking it",
-      "Direct sun exposure without protection",
-      "Dairy or antacids near dosing time"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic used for chest, skin, and some sexually transmitted infections, and for malaria prevention.",
+      "how": [
+        "Usually taken once or twice daily with a full glass of water",
+        "Take with food to reduce stomach upset"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Sun sensitivity",
+        "Stomach upset"
+      ],
+      "seeDoctor": [
+        "Severe skin burning after sun exposure",
+        "Difficulty swallowing",
+        "Severe diarrhoea"
+      ],
+      "avoid": [
+        "Lying down right after taking it",
+        "Direct sun exposure without protection",
+        "Dairy or antacids near dosing time"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो सीने, त्वचा और कुछ यौन संचारित संक्रमणों के लिए, और मलेरिया रोकथाम के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार पूरे गिलास पानी के साथ ली जाती है",
+        "पेट खराब होने से बचाने के लिए भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "धूप के प्रति संवेदनशीलता",
+        "पेट खराब होना"
+      ],
+      "seeDoctor": [
+        "धूप में निकलने के बाद त्वचा का गंभीर रूप से जलना",
+        "निगलने में कठिनाई",
+        "गंभीर दस्त"
+      ],
+      "avoid": [
+        "लेने के तुरंत बाद लेट जाना",
+        "बिना सुरक्षा सीधी धूप में रहना",
+        "दवा लेने के समय डेयरी उत्पाद या एंटासिड"
+      ]
+    }
   },
   "ENALAPRIL": {
-    "uses": "A blood pressure medicine (ACE inhibitor) also used in heart failure.",
-    "how": [
-      "Usually taken once or twice daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Dry cough",
-      "Dizziness",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Swelling of face, lips or throat",
-      "Severe dizziness or fainting",
-      "Difficulty breathing"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Salt substitutes high in potassium without checking with your doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure medicine (ACE inhibitor) also used in heart failure.",
+      "how": [
+        "Usually taken once or twice daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Dry cough",
+        "Dizziness",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Swelling of face, lips or throat",
+        "Severe dizziness or fainting",
+        "Difficulty breathing"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Salt substitutes high in potassium without checking with your doctor"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा (ACE inhibitor), जो हार्ट फेलियर में भी इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "सूखी खांसी",
+        "चक्कर आना",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "चेहरे, होंठों या गले में सूजन",
+        "गंभीर चक्कर आना या बेहोशी",
+        "सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "बिना डॉक्टर से जांचे पोटैशियम युक्त नमक के विकल्प"
+      ]
+    }
   },
   "ETODOLAC": {
-    "uses": "A pain and anti-inflammatory medicine used for arthritis, joint pain, and general pain relief.",
-    "how": [
-      "Usually taken once or twice daily with food",
-      "Swallow whole, don't crush extended-release tablets"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Headache",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Swelling of face or difficulty breathing"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Empty-stomach dosing",
-      "Long-term use without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain and anti-inflammatory medicine used for arthritis, joint pain, and general pain relief.",
+      "how": [
+        "Usually taken once or twice daily with food",
+        "Swallow whole, don't crush extended-release tablets"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Headache",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Swelling of face or difficulty breathing"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Empty-stomach dosing",
+        "Long-term use without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "गठिया, जोड़ों के दर्द और सामान्य दर्द से राहत के लिए एक दर्द और सूजन-रोधी दवा।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार भोजन के साथ ली जाती है",
+        "पूरा निगलें, एक्सटेंडेड-रिलीज़ टैबलेट क्रश न करें"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "सिरदर्द",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "चेहरे में सूजन या सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "चिकित्सीय सलाह के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "KETOROLAC": {
-    "uses": "A strong short-term pain reliever, often used after surgery or for severe acute pain.",
-    "how": [
-      "Used only for short periods (usually up to 5 days)",
-      "Take with food to protect your stomach"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Drowsiness",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Reduced urination",
-      "Swelling of face or difficulty breathing"
-    ],
-    "avoid": [
-      "Using for longer than your doctor advises",
-      "Alcohol",
-      "Combining with other NSAIDs like ibuprofen or diclofenac"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A strong short-term pain reliever, often used after surgery or for severe acute pain.",
+      "how": [
+        "Used only for short periods (usually up to 5 days)",
+        "Take with food to protect your stomach"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Drowsiness",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Reduced urination",
+        "Swelling of face or difficulty breathing"
+      ],
+      "avoid": [
+        "Using for longer than your doctor advises",
+        "Alcohol",
+        "Combining with other NSAIDs like ibuprofen or diclofenac"
+      ]
+    },
+    "hi": {
+      "uses": "एक तेज़ असर वाली दर्द निवारक दवा, जो अक्सर सर्जरी के बाद या गंभीर तीव्र दर्द के लिए इस्तेमाल होती है।",
+      "how": [
+        "केवल थोड़े समय के लिए इस्तेमाल की जाती है (आमतौर पर अधिकतम 5 दिन)",
+        "पेट की सुरक्षा के लिए भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "नींद आना",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "पेशाब कम आना",
+        "चेहरे में सूजन या सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "डॉक्टर की बताई अवधि से ज़्यादा इस्तेमाल",
+        "शराब",
+        "आइबुप्रोफेन या डाइक्लोफेनाक जैसी अन्य NSAID दवाओं के साथ मिलाना"
+      ]
+    }
   },
   "METFORMIN": {
-    "uses": "A first-line medicine for type 2 diabetes that helps control blood sugar levels.",
-    "how": [
-      "Usually taken with meals to reduce stomach upset",
-      "It can take a few weeks to see the full effect on blood sugar"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Loose motions, especially when starting",
-      "Stomach discomfort",
-      "A metallic taste"
-    ],
-    "seeDoctor": [
-      "Unusual muscle pain along with weakness",
-      "Fast or difficult breathing",
-      "Persistent vomiting",
-      "Unusual tiredness or drowsiness"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Skipping meals right after a dose",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A first-line medicine for type 2 diabetes that helps control blood sugar levels.",
+      "how": [
+        "Usually taken with meals to reduce stomach upset",
+        "It can take a few weeks to see the full effect on blood sugar"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Loose motions, especially when starting",
+        "Stomach discomfort",
+        "A metallic taste"
+      ],
+      "seeDoctor": [
+        "Unusual muscle pain along with weakness",
+        "Fast or difficult breathing",
+        "Persistent vomiting",
+        "Unusual tiredness or drowsiness"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Skipping meals right after a dose",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "टाइप 2 डायबिटीज़ के लिए पहली पसंद की दवा, जो ब्लड शुगर नियंत्रित करने में मदद करती है।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए आमतौर पर भोजन के साथ ली जाती है",
+        "ब्लड शुगर पर पूरा असर दिखने में कुछ हफ्ते लग सकते हैं"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "पतले दस्त, खासकर शुरुआत में",
+        "पेट में असहजता",
+        "मुंह में धातु जैसा स्वाद"
+      ],
+      "seeDoctor": [
+        "कमज़ोरी के साथ असामान्य मांसपेशियों में दर्द",
+        "तेज़ या मुश्किल सांस",
+        "लगातार उल्टी",
+        "असामान्य थकान या नींद आना"
+      ],
+      "avoid": [
+        "शराब",
+        "खुराक लेने के तुरंत बाद भोजन छोड़ना",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "OMEPRAZOLE": {
-    "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
-    "how": [
-      "Usually taken once daily before breakfast",
-      "Swallow the capsule whole, don't chew"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Stomach pain",
-      "Nausea"
-    ],
-    "seeDoctor": [
-      "Severe or persistent diarrhoea",
-      "Unexplained weight loss",
-      "Difficulty swallowing"
-    ],
-    "avoid": [
-      "Long-term use without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
+      "how": [
+        "Usually taken once daily before breakfast",
+        "Swallow the capsule whole, don't chew"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Stomach pain",
+        "Nausea"
+      ],
+      "seeDoctor": [
+        "Severe or persistent diarrhoea",
+        "Unexplained weight loss",
+        "Difficulty swallowing"
+      ],
+      "avoid": [
+        "Long-term use without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट का एसिड कम करती है; एसिडिटी, रिफ्लक्स और अल्सर के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर नाश्ते से पहले दिन में एक बार ली जाती है",
+        "कैप्सूल को पूरा निगलें, चबाएं नहीं"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "पेट दर्द",
+        "जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "गंभीर या लगातार दस्त",
+        "बिना वजह वज़न घटना",
+        "निगलने में कठिनाई"
+      ],
+      "avoid": [
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "PANTOPRAZOLE": {
-    "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
-    "how": [
-      "Usually taken once daily before a meal",
-      "Swallow the tablet whole, don't crush"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Diarrhoea",
-      "Stomach pain"
-    ],
-    "seeDoctor": [
-      "Severe or persistent diarrhoea",
-      "Unexplained weight loss",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Long-term use without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Reduces stomach acid; used for acidity, reflux, and ulcers.",
+      "how": [
+        "Usually taken once daily before a meal",
+        "Swallow the tablet whole, don't crush"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Diarrhoea",
+        "Stomach pain"
+      ],
+      "seeDoctor": [
+        "Severe or persistent diarrhoea",
+        "Unexplained weight loss",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Long-term use without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट का एसिड कम करती है; एसिडिटी, रिफ्लक्स और अल्सर के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर भोजन से पहले दिन में एक बार ली जाती है",
+        "टैबलेट को पूरा निगलें, क्रश न करें"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "दस्त",
+        "पेट दर्द"
+      ],
+      "seeDoctor": [
+        "गंभीर या लगातार दस्त",
+        "बिना वजह वज़न घटना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "LOSARTAN": {
-    "uses": "A blood pressure medicine (ARB) also used to protect the kidneys in diabetes.",
-    "how": [
-      "Usually taken once daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Dizziness",
-      "Fatigue",
-      "Mild cough"
-    ],
-    "seeDoctor": [
-      "Severe dizziness or fainting",
-      "Swelling of face or throat",
-      "Reduced urination"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Salt substitutes high in potassium without checking with your doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure medicine (ARB) also used to protect the kidneys in diabetes.",
+      "how": [
+        "Usually taken once daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Dizziness",
+        "Fatigue",
+        "Mild cough"
+      ],
+      "seeDoctor": [
+        "Severe dizziness or fainting",
+        "Swelling of face or throat",
+        "Reduced urination"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Salt substitutes high in potassium without checking with your doctor"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा (ARB), जो डायबिटीज़ में किडनी की सुरक्षा के लिए भी इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "चक्कर आना",
+        "थकान",
+        "हल्की खांसी"
+      ],
+      "seeDoctor": [
+        "गंभीर चक्कर आना या बेहोशी",
+        "चेहरे या गले में सूजन",
+        "पेशाब कम आना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "बिना डॉक्टर से जांचे पोटैशियम युक्त नमक के विकल्प"
+      ]
+    }
   },
   "IBUPROFEN": {
-    "uses": "A common pain, fever, and anti-inflammatory medicine used for headaches, muscle pain, and fever.",
-    "how": [
-      "Usually taken every 6–8 hours with food",
-      "Do not exceed the maximum daily dose on the label"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Nausea"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Swelling of face or difficulty breathing"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Empty-stomach dosing",
-      "Long-term daily use without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A common pain, fever, and anti-inflammatory medicine used for headaches, muscle pain, and fever.",
+      "how": [
+        "Usually taken every 6–8 hours with food",
+        "Do not exceed the maximum daily dose on the label"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Nausea"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Swelling of face or difficulty breathing"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Empty-stomach dosing",
+        "Long-term daily use without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "सिरदर्द, मांसपेशियों के दर्द और बुखार के लिए एक आम दर्द, बुखार और सूजन-रोधी दवा।",
+      "how": [
+        "आमतौर पर हर 6–8 घंटे में भोजन के साथ ली जाती है",
+        "लेबल पर बताई गई अधिकतम दैनिक खुराक से ज़्यादा न लें"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "चेहरे में सूजन या सांस लेने में तकलीफ"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "चिकित्सीय सलाह के बिना रोज़ लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "AMBROXOL": {
-    "uses": "A cough medicine that helps loosen and clear mucus from the airways.",
-    "how": [
-      "Usually taken 2-3 times a day",
-      "Can be taken with or without food",
-      "Drink plenty of water alongside it"
-    ],
-    "sideEffects": [
-      "Mild nausea",
-      "Stomach upset",
-      "Dry mouth"
-    ],
-    "seeDoctor": [
-      "Severe skin rash or blistering",
-      "Difficulty breathing",
-      "Persistent cough beyond a week"
-    ],
-    "avoid": [
-      "Combining with other cough suppressants unless advised"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A cough medicine that helps loosen and clear mucus from the airways.",
+      "how": [
+        "Usually taken 2-3 times a day",
+        "Can be taken with or without food",
+        "Drink plenty of water alongside it"
+      ],
+      "sideEffects": [
+        "Mild nausea",
+        "Stomach upset",
+        "Dry mouth"
+      ],
+      "seeDoctor": [
+        "Severe skin rash or blistering",
+        "Difficulty breathing",
+        "Persistent cough beyond a week"
+      ],
+      "avoid": [
+        "Combining with other cough suppressants unless advised"
+      ]
+    },
+    "hi": {
+      "uses": "खांसी की दवा, जो वायुमार्ग से बलगम को ढीला करके साफ करने में मदद करती है।",
+      "how": [
+        "आमतौर पर दिन में 2–3 बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है",
+        "साथ में भरपूर पानी पिएं"
+      ],
+      "sideEffects": [
+        "हल्की जी मिचलाना",
+        "पेट खराब होना",
+        "मुंह सूखना"
+      ],
+      "seeDoctor": [
+        "गंभीर त्वचा पर चकत्ते या छाले",
+        "सांस लेने में तकलीफ",
+        "एक हफ्ते से ज़्यादा खांसी बने रहना"
+      ],
+      "avoid": [
+        "बिना सलाह अन्य खांसी दबाने वाली दवाओं के साथ मिलाना"
+      ]
+    }
   },
   "AMIODARONE": {
-    "uses": "Used to control serious irregular heart rhythms.",
-    "how": [
-      "Taken exactly as prescribed, often once daily",
-      "Take with food to reduce stomach upset"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Tremor",
-      "Sensitivity to sunlight"
-    ],
-    "seeDoctor": [
-      "New or worsening breathlessness",
-      "Yellowing of skin or eyes",
-      "Vision changes",
-      "Unexplained cough"
-    ],
-    "avoid": [
-      "Direct sun exposure without protection",
-      "Stopping suddenly without medical advice",
-      "Grapefruit juice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to control serious irregular heart rhythms.",
+      "how": [
+        "Taken exactly as prescribed, often once daily",
+        "Take with food to reduce stomach upset"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Tremor",
+        "Sensitivity to sunlight"
+      ],
+      "seeDoctor": [
+        "New or worsening breathlessness",
+        "Yellowing of skin or eyes",
+        "Vision changes",
+        "Unexplained cough"
+      ],
+      "avoid": [
+        "Direct sun exposure without protection",
+        "Stopping suddenly without medical advice",
+        "Grapefruit juice"
+      ]
+    },
+    "hi": {
+      "uses": "गंभीर अनियमित हृदय गति नियंत्रित करने के लिए इस्तेमाल होती है।",
+      "how": [
+        "ठीक बताए अनुसार लें, अक्सर दिन में एक बार",
+        "पेट खराब होने से बचाने के लिए भोजन के साथ लें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "कंपन (tremor)",
+        "धूप के प्रति संवेदनशीलता"
+      ],
+      "seeDoctor": [
+        "नई या बढ़ती हुई सांस फूलना",
+        "त्वचा या आंखों का पीला पड़ना",
+        "देखने में बदलाव",
+        "बिना वजह खांसी"
+      ],
+      "avoid": [
+        "बिना सुरक्षा सीधी धूप में रहना",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "ग्रेपफ्रूट जूस"
+      ]
+    }
   },
   "BISOPROLOL": {
-    "uses": "A beta-blocker used for high blood pressure, chest pain, and certain heart rhythm problems.",
-    "how": [
-      "Taken once daily, usually in the morning",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Fatigue",
-      "Cold hands or feet",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Very slow heartbeat",
-      "Severe breathlessness",
-      "Fainting"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Alcohol in excess"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A beta-blocker used for high blood pressure, chest pain, and certain heart rhythm problems.",
+      "how": [
+        "Taken once daily, usually in the morning",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Fatigue",
+        "Cold hands or feet",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Very slow heartbeat",
+        "Severe breathlessness",
+        "Fainting"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Alcohol in excess"
+      ]
+    },
+    "hi": {
+      "uses": "बीटा-ब्लॉकर, जो हाई ब्लड प्रेशर, सीने के दर्द और कुछ हृदय गति की समस्याओं के लिए इस्तेमाल होती है।",
+      "how": [
+        "दिन में एक बार, आमतौर पर सुबह ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "थकान",
+        "हाथ-पैर ठंडे होना",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "बहुत धीमी दिल की धड़कन",
+        "गंभीर सांस फूलना",
+        "बेहोशी"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "अधिक शराब सेवन"
+      ]
+    }
   },
   "BUDESONIDE": {
-    "uses": "An inhaled steroid used to control asthma and prevent asthma attacks; also used as a nasal spray for allergies.",
-    "how": [
-      "Used regularly as directed, even when you feel well",
-      "Rinse your mouth with water after using the inhaler"
-    ],
-    "sideEffects": [
-      "Hoarse voice",
-      "Throat irritation",
-      "Oral thrush (with inhaler)"
-    ],
-    "seeDoctor": [
-      "Worsening breathlessness despite using it",
-      "White patches in the mouth",
-      "No improvement in symptoms"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Skipping the mouth rinse after inhaler use"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An inhaled steroid used to control asthma and prevent asthma attacks; also used as a nasal spray for allergies.",
+      "how": [
+        "Used regularly as directed, even when you feel well",
+        "Rinse your mouth with water after using the inhaler"
+      ],
+      "sideEffects": [
+        "Hoarse voice",
+        "Throat irritation",
+        "Oral thrush (with inhaler)"
+      ],
+      "seeDoctor": [
+        "Worsening breathlessness despite using it",
+        "White patches in the mouth",
+        "No improvement in symptoms"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Skipping the mouth rinse after inhaler use"
+      ]
+    },
+    "hi": {
+      "uses": "अस्थमा नियंत्रित करने और अस्थमा के दौरे रोकने के लिए इस्तेमाल होने वाला इनहेल्ड स्टेरॉयड; एलर्जी के लिए नेज़ल स्प्रे के रूप में भी इस्तेमाल होती है।",
+      "how": [
+        "बताए अनुसार नियमित रूप से इस्तेमाल करें, भले ही आप ठीक महसूस करें",
+        "इनहेलर इस्तेमाल के बाद पानी से मुंह धोएं"
+      ],
+      "sideEffects": [
+        "आवाज़ भारी होना",
+        "गले में जलन",
+        "मुंह में सफेद फंगस (इनहेलर के साथ)"
+      ],
+      "seeDoctor": [
+        "इस्तेमाल के बावजूद सांस फूलना बढ़ना",
+        "मुंह में सफेद धब्बे",
+        "लक्षणों में सुधार न होना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "इनहेलर के बाद मुंह धोना भूलना"
+      ]
+    }
   },
   "CANDESARTAN": {
-    "uses": "A blood pressure medicine (ARB) also used in some cases of heart failure.",
-    "how": [
-      "Usually taken once daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Dizziness",
-      "Headache",
-      "Back pain"
-    ],
-    "seeDoctor": [
-      "Swelling of face or throat",
-      "Severe dizziness or fainting",
-      "Reduced urination"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Salt substitutes high in potassium without checking with your doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure medicine (ARB) also used in some cases of heart failure.",
+      "how": [
+        "Usually taken once daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Dizziness",
+        "Headache",
+        "Back pain"
+      ],
+      "seeDoctor": [
+        "Swelling of face or throat",
+        "Severe dizziness or fainting",
+        "Reduced urination"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Salt substitutes high in potassium without checking with your doctor"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा (ARB), जो कुछ मामलों में हार्ट फेलियर में भी इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "चक्कर आना",
+        "सिरदर्द",
+        "कमर दर्द"
+      ],
+      "seeDoctor": [
+        "चेहरे या गले में सूजन",
+        "गंभीर चक्कर आना या बेहोशी",
+        "पेशाब कम आना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "बिना डॉक्टर से जांचे पोटैशियम युक्त नमक के विकल्प"
+      ]
+    }
   },
   "CEFUROXIME": {
-    "uses": "An antibiotic used for respiratory, urinary, skin, and ENT infections.",
-    "how": [
-      "Usually taken twice daily with food",
-      "Complete the full course"
-    ],
-    "sideEffects": [
-      "Diarrhoea",
-      "Nausea",
-      "Stomach discomfort"
-    ],
-    "seeDoctor": [
-      "Severe or bloody diarrhoea",
-      "Rash or hives",
-      "Difficulty breathing",
-      "Unusual bruising or bleeding"
-    ],
-    "avoid": [
-      "Stopping the course early",
-      "Crushing tablets unless told to",
-      "Relying solely on hormonal birth control pills during treatment — antibiotics can occasionally reduce how well they work"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic used for respiratory, urinary, skin, and ENT infections.",
+      "how": [
+        "Usually taken twice daily with food",
+        "Complete the full course"
+      ],
+      "sideEffects": [
+        "Diarrhoea",
+        "Nausea",
+        "Stomach discomfort"
+      ],
+      "seeDoctor": [
+        "Severe or bloody diarrhoea",
+        "Rash or hives",
+        "Difficulty breathing",
+        "Unusual bruising or bleeding"
+      ],
+      "avoid": [
+        "Stopping the course early",
+        "Crushing tablets unless told to",
+        "Relying solely on hormonal birth control pills during treatment — antibiotics can occasionally reduce how well they work"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो सांस, पेशाब, त्वचा और कान-नाक-गले के संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में दो बार भोजन के साथ ली जाती है",
+        "पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "दस्त",
+        "जी मिचलाना",
+        "पेट में असहजता"
+      ],
+      "seeDoctor": [
+        "गंभीर या खून वाले दस्त",
+        "चकत्ते या पित्ती",
+        "सांस लेने में तकलीफ",
+        "बिना वजह चोट लगना या खून बहना"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना",
+        "बताए बिना टैबलेट क्रश करना",
+        "इलाज के दौरान सिर्फ हार्मोनल गर्भनिरोधक गोली पर निर्भर रहना — एंटीबायोटिक्स कभी-कभी इनका असर कम कर सकती हैं"
+      ]
+    }
   },
   "CHLORPHENIRAMINE": {
-    "uses": "An antihistamine used for allergy symptoms, hay fever, and itching.",
-    "how": [
-      "Usually taken every 4-6 hours as needed",
-      "Can cause drowsiness, so caution when driving"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dry mouth",
-      "Blurred vision"
-    ],
-    "seeDoctor": [
-      "Severe allergic reaction",
-      "Difficulty urinating",
-      "Rapid heartbeat"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving or operating machinery if drowsy"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antihistamine used for allergy symptoms, hay fever, and itching.",
+      "how": [
+        "Usually taken every 4-6 hours as needed",
+        "Can cause drowsiness, so caution when driving"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Blurred vision"
+      ],
+      "seeDoctor": [
+        "Severe allergic reaction",
+        "Difficulty urinating",
+        "Rapid heartbeat"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving or operating machinery if drowsy"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीहिस्टामाइन, जो एलर्जी के लक्षण, हे-फीवर और खुजली के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर हर 4–6 घंटे में ज़रूरत पड़ने पर ली जाती है",
+        "नींद आ सकती है, गाड़ी चलाते समय सावधान रहें"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "मुंह सूखना",
+        "धुंधला दिखना"
+      ],
+      "seeDoctor": [
+        "गंभीर एलर्जी प्रतिक्रिया",
+        "पेशाब करने में कठिनाई",
+        "तेज़ दिल की धड़कन"
+      ],
+      "avoid": [
+        "शराब",
+        "नींद आने पर गाड़ी चलाना या मशीन चलाना"
+      ]
+    }
   },
   "CILNIDIPINE": {
-    "uses": "A blood pressure medicine that relaxes blood vessels, commonly used for hypertension.",
-    "how": [
-      "Usually taken once daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Dizziness",
-      "Ankle swelling"
-    ],
-    "seeDoctor": [
-      "Severe dizziness or fainting",
-      "Chest pain",
-      "Very slow or fast heartbeat"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Grapefruit juice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure medicine that relaxes blood vessels, commonly used for hypertension.",
+      "how": [
+        "Usually taken once daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Dizziness",
+        "Ankle swelling"
+      ],
+      "seeDoctor": [
+        "Severe dizziness or fainting",
+        "Chest pain",
+        "Very slow or fast heartbeat"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Grapefruit juice"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा, जो रक्त वाहिकाओं को आराम देती है, हाई ब्लड प्रेशर के लिए आम तौर पर इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "चक्कर आना",
+        "टखनों में सूजन"
+      ],
+      "seeDoctor": [
+        "गंभीर चक्कर आना या बेहोशी",
+        "सीने का दर्द",
+        "दिल की धड़कन बहुत धीमी या तेज़ होना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "ग्रेपफ्रूट जूस"
+      ]
+    }
   },
   "CLOBETASOL": {
-    "uses": "A strong steroid cream/ointment used for severe skin conditions like eczema and psoriasis.",
-    "how": [
-      "Apply a thin layer to the affected area as directed, usually once or twice daily",
-      "Use only on the area advised, for the shortest time needed"
-    ],
-    "sideEffects": [
-      "Thinning of skin with prolonged use",
-      "Mild burning or stinging"
-    ],
-    "seeDoctor": [
-      "Skin infection at the application site",
-      "No improvement after 2 weeks",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Using on the face unless specifically told to",
-      "Using for longer than prescribed",
-      "Covering treated skin tightly unless advised"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A strong steroid cream/ointment used for severe skin conditions like eczema and psoriasis.",
+      "how": [
+        "Apply a thin layer to the affected area as directed, usually once or twice daily",
+        "Use only on the area advised, for the shortest time needed"
+      ],
+      "sideEffects": [
+        "Thinning of skin with prolonged use",
+        "Mild burning or stinging"
+      ],
+      "seeDoctor": [
+        "Skin infection at the application site",
+        "No improvement after 2 weeks",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Using on the face unless specifically told to",
+        "Using for longer than prescribed",
+        "Covering treated skin tightly unless advised"
+      ]
+    },
+    "hi": {
+      "uses": "एक तेज़ असर वाली स्टेरॉयड क्रीम/ऑइंटमेंट, जो एक्ज़िमा और सोरायसिस जैसी गंभीर त्वचा स्थितियों के लिए इस्तेमाल होती है।",
+      "how": [
+        "बताए अनुसार प्रभावित जगह पर पतली परत लगाएं, आमतौर पर दिन में एक या दो बार",
+        "केवल बताई गई जगह पर, जितने कम समय के लिए ज़रूरी हो"
+      ],
+      "sideEffects": [
+        "लंबे इस्तेमाल से त्वचा का पतला होना",
+        "हल्की जलन या चुभन"
+      ],
+      "seeDoctor": [
+        "लगाने की जगह पर संक्रमण",
+        "2 हफ्ते बाद भी सुधार न होना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "चेहरे पर लगाना, जब तक खासतौर पर न बताया गया हो",
+        "बताई गई अवधि से ज़्यादा इस्तेमाल",
+        "बताए बिना उपचारित त्वचा को कसकर ढकना"
+      ]
+    }
   },
   "CLOZAPINE": {
-    "uses": "Used for schizophrenia that hasn't responded to other treatments.",
-    "how": [
-      "Taken exactly as prescribed, dose adjusted gradually by your doctor",
-      "Regular blood tests are required throughout treatment"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Weight gain",
-      "Increased saliva production"
-    ],
-    "seeDoctor": [
-      "Fever, sore throat, or signs of infection (report immediately)",
-      "Fast heartbeat",
-      "Severe constipation"
-    ],
-    "avoid": [
-      "Skipping required blood tests",
-      "Alcohol",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used for schizophrenia that hasn't responded to other treatments.",
+      "how": [
+        "Taken exactly as prescribed, dose adjusted gradually by your doctor",
+        "Regular blood tests are required throughout treatment"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Weight gain",
+        "Increased saliva production"
+      ],
+      "seeDoctor": [
+        "Fever, sore throat, or signs of infection (report immediately)",
+        "Fast heartbeat",
+        "Severe constipation"
+      ],
+      "avoid": [
+        "Skipping required blood tests",
+        "Alcohol",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "स्किज़ोफ्रेनिया के लिए इस्तेमाल होती है जो अन्य इलाजों से ठीक नहीं हुआ हो।",
+      "how": [
+        "ठीक बताए अनुसार लें, डॉक्टर द्वारा खुराक धीरे-धीरे बढ़ाई जाती है",
+        "इलाज के दौरान नियमित ब्लड टेस्ट ज़रूरी हैं"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "वज़न बढ़ना",
+        "लार अधिक बनना"
+      ],
+      "seeDoctor": [
+        "बुखार, गले में खराश, या संक्रमण के लक्षण (तुरंत बताएं)",
+        "तेज़ दिल की धड़कन",
+        "गंभीर कब्ज़"
+      ],
+      "avoid": [
+        "ज़रूरी ब्लड टेस्ट छोड़ना",
+        "शराब",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "DAPAGLIFLOZIN": {
-    "uses": "A diabetes medicine that helps the kidneys remove excess sugar through urine.",
-    "how": [
-      "Usually taken once daily in the morning",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Increased urination",
-      "Genital itching or infection",
-      "Thirst"
-    ],
-    "seeDoctor": [
-      "Signs of a urinary or genital infection",
-      "Unusual tiredness with nausea (rare but serious)",
-      "Dehydration symptoms"
-    ],
-    "avoid": [
-      "Skipping fluids on hot days",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A diabetes medicine that helps the kidneys remove excess sugar through urine.",
+      "how": [
+        "Usually taken once daily in the morning",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Increased urination",
+        "Genital itching or infection",
+        "Thirst"
+      ],
+      "seeDoctor": [
+        "Signs of a urinary or genital infection",
+        "Unusual tiredness with nausea (rare but serious)",
+        "Dehydration symptoms"
+      ],
+      "avoid": [
+        "Skipping fluids on hot days",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "डायबिटीज़ की दवा, जो किडनी को पेशाब के ज़रिए अतिरिक्त शुगर बाहर निकालने में मदद करती है।",
+      "how": [
+        "आमतौर पर सुबह दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "बार-बार पेशाब आना",
+        "जननांग में खुजली या संक्रमण",
+        "प्यास लगना"
+      ],
+      "seeDoctor": [
+        "पेशाब या जननांग संक्रमण के लक्षण",
+        "जी मिचलाना के साथ असामान्य थकान (दुर्लभ लेकिन गंभीर)",
+        "शरीर में पानी की कमी के लक्षण"
+      ],
+      "avoid": [
+        "गर्म दिनों में पानी कम पीना",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "DESLORATADINE": {
-    "uses": "A non-drowsy antihistamine used for allergy symptoms like sneezing, itching, and runny nose.",
-    "how": [
-      "Taken once daily, with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Dry mouth",
-      "Fatigue (uncommon)"
-    ],
-    "seeDoctor": [
-      "Severe allergic reaction",
-      "Irregular heartbeat"
-    ],
-    "avoid": [
-      "Exceeding the recommended dose"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A non-drowsy antihistamine used for allergy symptoms like sneezing, itching, and runny nose.",
+      "how": [
+        "Taken once daily, with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Dry mouth",
+        "Fatigue (uncommon)"
+      ],
+      "seeDoctor": [
+        "Severe allergic reaction",
+        "Irregular heartbeat"
+      ],
+      "avoid": [
+        "Exceeding the recommended dose"
+      ]
+    },
+    "hi": {
+      "uses": "नींद न लाने वाला एंटीहिस्टामाइन, जो छींक, खुजली और नाक बहने जैसे एलर्जी के लक्षणों के लिए इस्तेमाल होती है।",
+      "how": [
+        "दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "मुंह सूखना",
+        "थकान (कम होता है)"
+      ],
+      "seeDoctor": [
+        "गंभीर एलर्जी प्रतिक्रिया",
+        "दिल की धड़कन अनियमित होना"
+      ],
+      "avoid": [
+        "बताई गई खुराक से ज़्यादा लेना"
+      ]
+    }
   },
   "DEXAMETHASONE": {
-    "uses": "A steroid used to reduce inflammation and swelling in many conditions.",
-    "how": [
-      "Take exactly as prescribed, usually with food",
-      "Do not stop suddenly if used for more than a few days"
-    ],
-    "sideEffects": [
-      "Increased appetite",
-      "Mood changes",
-      "Trouble sleeping"
-    ],
-    "seeDoctor": [
-      "Severe stomach pain",
-      "Signs of infection",
-      "Vision changes",
-      "Severe mood or behaviour changes"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Live vaccines without checking with your doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A steroid used to reduce inflammation and swelling in many conditions.",
+      "how": [
+        "Take exactly as prescribed, usually with food",
+        "Do not stop suddenly if used for more than a few days"
+      ],
+      "sideEffects": [
+        "Increased appetite",
+        "Mood changes",
+        "Trouble sleeping"
+      ],
+      "seeDoctor": [
+        "Severe stomach pain",
+        "Signs of infection",
+        "Vision changes",
+        "Severe mood or behaviour changes"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Live vaccines without checking with your doctor"
+      ]
+    },
+    "hi": {
+      "uses": "कई स्थितियों में सूजन कम करने के लिए इस्तेमाल होने वाला स्टेरॉयड।",
+      "how": [
+        "ठीक बताए अनुसार लें, आमतौर पर भोजन के साथ",
+        "कुछ दिनों से ज़्यादा इस्तेमाल करने पर अचानक बंद न करें"
+      ],
+      "sideEffects": [
+        "भूख बढ़ना",
+        "मूड में बदलाव",
+        "नींद न आना"
+      ],
+      "seeDoctor": [
+        "पेट में तेज़ दर्द",
+        "संक्रमण के लक्षण",
+        "देखने में बदलाव",
+        "गंभीर मूड या व्यवहार में बदलाव"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "डॉक्टर से पूछे बिना लाइव वैक्सीन लगवाना"
+      ]
+    }
   },
   "DULOXETINE": {
-    "uses": "Used for depression, anxiety, and certain types of nerve pain.",
-    "how": [
-      "Usually taken once daily",
-      "Swallow the capsule whole, don't crush or open it"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Dry mouth",
-      "Fatigue",
-      "Sweating"
-    ],
-    "seeDoctor": [
-      "Thoughts of self-harm",
-      "Yellowing of skin or eyes",
-      "Severe mood changes"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used for depression, anxiety, and certain types of nerve pain.",
+      "how": [
+        "Usually taken once daily",
+        "Swallow the capsule whole, don't crush or open it"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Dry mouth",
+        "Fatigue",
+        "Sweating"
+      ],
+      "seeDoctor": [
+        "Thoughts of self-harm",
+        "Yellowing of skin or eyes",
+        "Severe mood changes"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "डिप्रेशन, चिंता और कुछ प्रकार के नसों के दर्द के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "कैप्सूल को पूरा निगलें, क्रश या खोलें नहीं"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "मुंह सूखना",
+        "थकान",
+        "पसीना आना"
+      ],
+      "seeDoctor": [
+        "आत्म-हानि के विचार",
+        "त्वचा या आंखों का पीला पड़ना",
+        "गंभीर मूड बदलाव"
+      ],
+      "avoid": [
+        "शराब",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "ESCITALOPRAM": {
-    "uses": "Used to treat depression and anxiety disorders.",
-    "how": [
-      "Usually taken once daily, with or without food",
-      "Effects may take 2-4 weeks to become noticeable"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Dry mouth",
-      "Sleep changes",
-      "Reduced sex drive"
-    ],
-    "seeDoctor": [
-      "Thoughts of self-harm",
-      "Severe agitation or confusion",
-      "Unusual bleeding"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to treat depression and anxiety disorders.",
+      "how": [
+        "Usually taken once daily, with or without food",
+        "Effects may take 2-4 weeks to become noticeable"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Dry mouth",
+        "Sleep changes",
+        "Reduced sex drive"
+      ],
+      "seeDoctor": [
+        "Thoughts of self-harm",
+        "Severe agitation or confusion",
+        "Unusual bleeding"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "डिप्रेशन और चिंता विकारों के इलाज के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है",
+        "असर दिखने में 2–4 हफ्ते लग सकते हैं"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "मुंह सूखना",
+        "नींद में बदलाव",
+        "यौन इच्छा में कमी"
+      ],
+      "seeDoctor": [
+        "आत्म-हानि के विचार",
+        "गंभीर बेचैनी या भ्रम",
+        "असामान्य खून बहना"
+      ],
+      "avoid": [
+        "शराब",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "FEBUXOSTAT": {
-    "uses": "Lowers uric acid levels to prevent gout attacks, used when allopurinol isn't suitable.",
-    "how": [
-      "Taken once daily, with or without food",
-      "Drink plenty of water"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Joint pain",
-      "Mild rash"
-    ],
-    "seeDoctor": [
-      "Severe skin rash",
-      "Chest pain",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Stopping during a gout flare without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Lowers uric acid levels to prevent gout attacks, used when allopurinol isn't suitable.",
+      "how": [
+        "Taken once daily, with or without food",
+        "Drink plenty of water"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Joint pain",
+        "Mild rash"
+      ],
+      "seeDoctor": [
+        "Severe skin rash",
+        "Chest pain",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Stopping during a gout flare without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "गाउट के दौरे रोकने के लिए यूरिक एसिड का स्तर कम करती है, जब एलोप्यूरिनॉल उपयुक्त न हो।",
+      "how": [
+        "दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है",
+        "भरपूर पानी पिएं"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "जोड़ों में दर्द",
+        "हल्के चकत्ते"
+      ],
+      "seeDoctor": [
+        "गंभीर त्वचा पर चकत्ते",
+        "सीने का दर्द",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "गाउट के दौरे के दौरान बिना चिकित्सीय सलाह दवा बंद करना"
+      ]
+    }
   },
   "FLUCONAZOLE": {
-    "uses": "An antifungal medicine used for yeast infections and fungal skin/nail infections.",
-    "how": [
-      "Often taken as a single dose or short course, with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Nausea",
-      "Stomach discomfort"
-    ],
-    "seeDoctor": [
-      "Yellowing of skin or eyes",
-      "Severe skin rash",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Alcohol excess",
-      "Taking with certain other medicines without checking"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antifungal medicine used for yeast infections and fungal skin/nail infections.",
+      "how": [
+        "Often taken as a single dose or short course, with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Nausea",
+        "Stomach discomfort"
+      ],
+      "seeDoctor": [
+        "Yellowing of skin or eyes",
+        "Severe skin rash",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Alcohol excess",
+        "Taking with certain other medicines without checking"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीफंगल दवा, जो यीस्ट संक्रमण और फंगल त्वचा/नाखून संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "अक्सर एक ही खुराक या छोटे कोर्स के रूप में ली जाती है, भोजन के साथ या बिना भोजन के"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "जी मिचलाना",
+        "पेट में असहजता"
+      ],
+      "seeDoctor": [
+        "त्वचा या आंखों का पीला पड़ना",
+        "गंभीर त्वचा पर चकत्ते",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "अधिक शराब सेवन",
+        "बिना जांचे कुछ अन्य दवाओं के साथ लेना"
+      ]
+    }
   },
   "GLIMEPIRIDE": {
-    "uses": "Used to control blood sugar in type 2 diabetes by helping the pancreas release more insulin.",
-    "how": [
-      "Usually taken once daily with breakfast or the first main meal",
-      "Don't skip meals after taking it"
-    ],
-    "sideEffects": [
-      "Low blood sugar (shakiness, sweating, hunger)",
-      "Headache",
-      "Nausea"
-    ],
-    "seeDoctor": [
-      "Severe low blood sugar symptoms (confusion, fainting)",
-      "Skin rash",
-      "Yellowing of skin or eyes"
-    ],
-    "avoid": [
-      "Skipping meals after a dose",
-      "Alcohol",
-      "Missing regular blood sugar checks"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to control blood sugar in type 2 diabetes by helping the pancreas release more insulin.",
+      "how": [
+        "Usually taken once daily with breakfast or the first main meal",
+        "Don't skip meals after taking it"
+      ],
+      "sideEffects": [
+        "Low blood sugar (shakiness, sweating, hunger)",
+        "Headache",
+        "Nausea"
+      ],
+      "seeDoctor": [
+        "Severe low blood sugar symptoms (confusion, fainting)",
+        "Skin rash",
+        "Yellowing of skin or eyes"
+      ],
+      "avoid": [
+        "Skipping meals after a dose",
+        "Alcohol",
+        "Missing regular blood sugar checks"
+      ]
+    },
+    "hi": {
+      "uses": "अग्न्याशय से अधिक इंसुलिन निकलवाकर टाइप 2 डायबिटीज़ में ब्लड शुगर नियंत्रित करने के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, नाश्ते या पहले मुख्य भोजन के साथ ली जाती है",
+        "खुराक लेने के बाद भोजन न छोड़ें"
+      ],
+      "sideEffects": [
+        "ब्लड शुगर कम होना (कंपन, पसीना, भूख)",
+        "सिरदर्द",
+        "जी मिचलाना"
+      ],
+      "seeDoctor": [
+        "ब्लड शुगर गंभीर रूप से कम होने के लक्षण (भ्रम, बेहोशी)",
+        "त्वचा पर चकत्ते",
+        "त्वचा या आंखों का पीला पड़ना"
+      ],
+      "avoid": [
+        "खुराक लेने के बाद भोजन छोड़ना",
+        "शराब",
+        "नियमित ब्लड शुगर जांच छोड़ना"
+      ]
+    }
   },
   "HYDROXYCHLOROQUINE": {
-    "uses": "Used for certain autoimmune conditions like rheumatoid arthritis and lupus, and for malaria.",
-    "how": [
-      "Taken with food or milk to reduce stomach upset",
-      "Effects for autoimmune conditions can take weeks to months"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Stomach upset",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Vision changes (regular eye check-ups are needed)",
-      "Muscle weakness",
-      "Irregular heartbeat"
-    ],
-    "avoid": [
-      "Skipping recommended eye examinations",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used for certain autoimmune conditions like rheumatoid arthritis and lupus, and for malaria.",
+      "how": [
+        "Taken with food or milk to reduce stomach upset",
+        "Effects for autoimmune conditions can take weeks to months"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Stomach upset",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Vision changes (regular eye check-ups are needed)",
+        "Muscle weakness",
+        "Irregular heartbeat"
+      ],
+      "avoid": [
+        "Skipping recommended eye examinations",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "रुमेटॉइड आर्थराइटिस और ल्यूपस जैसी कुछ ऑटोइम्यून स्थितियों के लिए, और मलेरिया के लिए इस्तेमाल होती है।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए भोजन या दूध के साथ ली जाती है",
+        "ऑटोइम्यून स्थितियों में असर दिखने में हफ्तों से महीनों लग सकते हैं"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "पेट खराब होना",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "देखने में बदलाव (नियमित आंख जांच ज़रूरी है)",
+        "मांसपेशियों में कमज़ोरी",
+        "दिल की धड़कन अनियमित होना"
+      ],
+      "avoid": [
+        "बताई गई आंख जांच छोड़ना",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "LEVOCETIRIZINE": {
-    "uses": "An antihistamine used for allergy symptoms such as sneezing, itching, and hives.",
-    "how": [
-      "Usually taken once daily, often at night",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Drowsiness",
-      "Dry mouth",
-      "Fatigue"
-    ],
-    "seeDoctor": [
-      "Severe allergic reaction",
-      "Irregular heartbeat"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving if it makes you drowsy"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antihistamine used for allergy symptoms such as sneezing, itching, and hives.",
+      "how": [
+        "Usually taken once daily, often at night",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Fatigue"
+      ],
+      "seeDoctor": [
+        "Severe allergic reaction",
+        "Irregular heartbeat"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving if it makes you drowsy"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीहिस्टामाइन, जो छींक, खुजली और पित्ती जैसे एलर्जी के लक्षणों के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, अक्सर रात में ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "नींद आना",
+        "मुंह सूखना",
+        "थकान"
+      ],
+      "seeDoctor": [
+        "गंभीर एलर्जी प्रतिक्रिया",
+        "दिल की धड़कन अनियमित होना"
+      ],
+      "avoid": [
+        "शराब",
+        "नींद आने पर गाड़ी चलाना"
+      ]
+    }
   },
   "MONTELUKAST": {
-    "uses": "Used to prevent asthma symptoms and to relieve allergic rhinitis (hay fever).",
-    "how": [
-      "Usually taken once daily in the evening",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Stomach pain",
-      "Mild fatigue"
-    ],
-    "seeDoctor": [
-      "Mood or behaviour changes",
-      "Difficulty breathing that worsens",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Using as a rescue inhaler substitute",
-      "Stopping suddenly without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Used to prevent asthma symptoms and to relieve allergic rhinitis (hay fever).",
+      "how": [
+        "Usually taken once daily in the evening",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Stomach pain",
+        "Mild fatigue"
+      ],
+      "seeDoctor": [
+        "Mood or behaviour changes",
+        "Difficulty breathing that worsens",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Using as a rescue inhaler substitute",
+        "Stopping suddenly without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "अस्थमा के लक्षण रोकने और एलर्जिक राइनाइटिस (हे-फीवर) से राहत के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर शाम को दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "पेट दर्द",
+        "हल्की थकान"
+      ],
+      "seeDoctor": [
+        "मूड या व्यवहार में बदलाव",
+        "सांस लेने में तकलीफ बढ़ना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "इसे रेस्क्यू इनहेलर के विकल्प के रूप में इस्तेमाल करना",
+        "डॉक्टर की सलाह के बिना अचानक बंद करना"
+      ]
+    }
   },
   "TELMISARTAN": {
-    "uses": "A blood pressure medicine (ARB) that relaxes blood vessels to lower blood pressure.",
-    "how": [
-      "Usually taken once daily",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Dizziness",
-      "Back pain",
-      "Fatigue"
-    ],
-    "seeDoctor": [
-      "Swelling of face or throat",
-      "Severe dizziness or fainting",
-      "Reduced urination"
-    ],
-    "avoid": [
-      "Stopping suddenly without medical advice",
-      "Salt substitutes high in potassium without checking with your doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A blood pressure medicine (ARB) that relaxes blood vessels to lower blood pressure.",
+      "how": [
+        "Usually taken once daily",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Dizziness",
+        "Back pain",
+        "Fatigue"
+      ],
+      "seeDoctor": [
+        "Swelling of face or throat",
+        "Severe dizziness or fainting",
+        "Reduced urination"
+      ],
+      "avoid": [
+        "Stopping suddenly without medical advice",
+        "Salt substitutes high in potassium without checking with your doctor"
+      ]
+    },
+    "hi": {
+      "uses": "ब्लड प्रेशर की दवा (ARB), जो रक्त वाहिकाओं को आराम देकर ब्लड प्रेशर कम करती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "चक्कर आना",
+        "कमर दर्द",
+        "थकान"
+      ],
+      "seeDoctor": [
+        "चेहरे या गले में सूजन",
+        "गंभीर चक्कर आना या बेहोशी",
+        "पेशाब कम आना"
+      ],
+      "avoid": [
+        "डॉक्टर की सलाह के बिना अचानक बंद करना",
+        "बिना डॉक्टर से जांचे पोटैशियम युक्त नमक के विकल्प"
+      ]
+    }
   },
   "RANITIDINE": {
-    "uses": "Reduces stomach acid; used for acidity, heartburn, and ulcers. Note: removed from India's NLEM in 2022 and under CDSCO monitoring for a possible cancer-linked impurity (NDMA), but it remains legally sold over the counter in India (e.g. as Aciloc, Rantac, Zinetac) as of the CDSCO's latest public statements.",
-    "how": [
-      "Usually taken before meals or at bedtime, as directed",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Constipation or diarrhoea",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Persistent stomach pain",
-      "Difficulty swallowing"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Self-medicating for long periods without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Reduces stomach acid; used for acidity, heartburn, and ulcers. Note: removed from India's NLEM in 2022 and under CDSCO monitoring for a possible cancer-linked impurity (NDMA), but it remains legally sold over the counter in India (e.g. as Aciloc, Rantac, Zinetac) as of the CDSCO's latest public statements.",
+      "how": [
+        "Usually taken before meals or at bedtime, as directed",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Constipation or diarrhoea",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Persistent stomach pain",
+        "Difficulty swallowing"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Self-medicating for long periods without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट का एसिड कम करती है; एसिडिटी, सीने में जलन और अल्सर के लिए इस्तेमाल होती है। ध्यान दें: 2022 में भारत की NLEM सूची से हटा दी गई थी और संभावित कैंसर-संबंधी अशुद्धि (NDMA) को लेकर CDSCO की निगरानी में है, लेकिन CDSCO के नवीनतम सार्वजनिक बयानों के अनुसार यह भारत में अभी भी कानूनी रूप से बिना पर्ची के बेची जाती है (जैसे Aciloc, Rantac, Zinetac)।",
+      "how": [
+        "बताए अनुसार भोजन से पहले या सोते समय ली जाती है",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "कब्ज़ या दस्त",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "लगातार पेट दर्द",
+        "निगलने में कठिनाई"
+      ],
+      "avoid": [
+        "शराब",
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक खुद से लेना"
+      ]
+    }
   },
   "PARACETAMOL": {
-    "uses": "A pain reliever and fever reducer used for headache, body ache, and fever.",
-    "how": [
-      "Can be taken with or without food",
-      "Leave a gap of at least 4-6 hours between doses"
-    ],
-    "sideEffects": [
-      "Nausea (uncommon at normal doses)",
-      "Rash (rare)"
-    ],
-    "seeDoctor": [
-      "Fever lasting more than 3 days",
-      "Yellowing of skin or eyes",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Exceeding the recommended daily dose",
-      "Alcohol",
-      "Taking with other paracetamol-containing products at the same time"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain reliever and fever reducer used for headache, body ache, and fever.",
+      "how": [
+        "Can be taken with or without food",
+        "Leave a gap of at least 4-6 hours between doses"
+      ],
+      "sideEffects": [
+        "Nausea (uncommon at normal doses)",
+        "Rash (rare)"
+      ],
+      "seeDoctor": [
+        "Fever lasting more than 3 days",
+        "Yellowing of skin or eyes",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Exceeding the recommended daily dose",
+        "Alcohol",
+        "Taking with other paracetamol-containing products at the same time"
+      ]
+    },
+    "hi": {
+      "uses": "सिरदर्द, बदन दर्द और बुखार के लिए इस्तेमाल होने वाली दर्द व बुखार कम करने वाली दवा।",
+      "how": [
+        "भोजन के साथ या बिना भोजन के ली जा सकती है",
+        "दो खुराकों के बीच कम से कम 4–6 घंटे का अंतराल रखें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना (सामान्य खुराक में दुर्लभ)",
+        "चकत्ते (दुर्लभ)"
+      ],
+      "seeDoctor": [
+        "3 दिन से ज़्यादा बुखार रहना",
+        "त्वचा या आंखों का पीला पड़ना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "बताई गई दैनिक खुराक से ज़्यादा लेना",
+        "शराब",
+        "एक ही समय पर पैरासिटामोल वाली अन्य दवाओं के साथ लेना"
+      ]
+    }
   },
   "ONDANSETRON": {
-    "uses": "Prevents and treats nausea and vomiting, including after surgery or chemotherapy.",
-    "how": [
-      "Usually taken as a single dose when needed, or as directed by your doctor",
-      "Tablet can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Constipation",
-      "Tiredness"
-    ],
-    "seeDoctor": [
-      "Irregular heartbeat",
-      "Severe stomach pain",
-      "Vision changes"
-    ],
-    "avoid": [
-      "Using regularly without medical advice",
-      "Alcohol"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Prevents and treats nausea and vomiting, including after surgery or chemotherapy.",
+      "how": [
+        "Usually taken as a single dose when needed, or as directed by your doctor",
+        "Tablet can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Constipation",
+        "Tiredness"
+      ],
+      "seeDoctor": [
+        "Irregular heartbeat",
+        "Severe stomach pain",
+        "Vision changes"
+      ],
+      "avoid": [
+        "Using regularly without medical advice",
+        "Alcohol"
+      ]
+    },
+    "hi": {
+      "uses": "सर्जरी या कीमोथेरेपी के बाद सहित, जी मिचलाना और उल्टी रोकने व इलाज करने के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर ज़रूरत पड़ने पर एक खुराक के रूप में, या डॉक्टर के बताए अनुसार ली जाती है",
+        "टैबलेट भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "कब्ज़",
+        "थकान"
+      ],
+      "seeDoctor": [
+        "दिल की धड़कन अनियमित होना",
+        "पेट में तेज़ दर्द",
+        "देखने में बदलाव"
+      ],
+      "avoid": [
+        "चिकित्सीय सलाह के बिना नियमित रूप से इस्तेमाल करना",
+        "शराब"
+      ]
+    }
   },
   "METRONIDAZOLE": {
-    "uses": "An antibiotic used for infections caused by certain bacteria and parasites, including stomach and dental infections.",
-    "how": [
-      "Usually taken with food to reduce stomach upset",
-      "Complete the full course even if you feel better"
-    ],
-    "sideEffects": [
-      "Metallic taste",
-      "Nausea",
-      "Dry mouth"
-    ],
-    "seeDoctor": [
-      "Numbness or tingling in hands/feet",
-      "Severe rash",
-      "No improvement after a few days"
-    ],
-    "avoid": [
-      "Alcohol during treatment and for 2 days after",
-      "Stopping the course early"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic used for infections caused by certain bacteria and parasites, including stomach and dental infections.",
+      "how": [
+        "Usually taken with food to reduce stomach upset",
+        "Complete the full course even if you feel better"
+      ],
+      "sideEffects": [
+        "Metallic taste",
+        "Nausea",
+        "Dry mouth"
+      ],
+      "seeDoctor": [
+        "Numbness or tingling in hands/feet",
+        "Severe rash",
+        "No improvement after a few days"
+      ],
+      "avoid": [
+        "Alcohol during treatment and for 2 days after",
+        "Stopping the course early"
+      ]
+    },
+    "hi": {
+      "uses": "कुछ बैक्टीरिया और परजीवियों से होने वाले संक्रमण के लिए इस्तेमाल होती है, जिसमें पेट और दांतों के संक्रमण भी शामिल हैं।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए आमतौर पर भोजन के साथ ली जाती है",
+        "ठीक महसूस होने पर भी पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "मुंह में धातु जैसा स्वाद",
+        "जी मिचलाना",
+        "मुंह सूखना"
+      ],
+      "seeDoctor": [
+        "हाथों/पैरों में सुन्नपन या झुनझुनी",
+        "गंभीर चकत्ते",
+        "कुछ दिनों बाद भी सुधार न होना"
+      ],
+      "avoid": [
+        "इलाज के दौरान और उसके 2 दिन बाद तक शराब",
+        "कोर्स बीच में बंद करना"
+      ]
+    }
   },
   "LOPERAMIDE": {
-    "uses": "Controls sudden diarrhoea by slowing down gut movement.",
-    "how": [
-      "Take after each loose stool, as directed",
-      "Drink plenty of fluids alongside to prevent dehydration"
-    ],
-    "sideEffects": [
-      "Constipation",
-      "Stomach cramps",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Diarrhoea with high fever or blood in stools",
-      "No improvement after 2 days",
-      "Severe bloating"
-    ],
-    "avoid": [
-      "Use in young children without medical advice",
-      "Using for more than 2 days without consulting a doctor"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Controls sudden diarrhoea by slowing down gut movement.",
+      "how": [
+        "Take after each loose stool, as directed",
+        "Drink plenty of fluids alongside to prevent dehydration"
+      ],
+      "sideEffects": [
+        "Constipation",
+        "Stomach cramps",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Diarrhoea with high fever or blood in stools",
+        "No improvement after 2 days",
+        "Severe bloating"
+      ],
+      "avoid": [
+        "Use in young children without medical advice",
+        "Using for more than 2 days without consulting a doctor"
+      ]
+    },
+    "hi": {
+      "uses": "आंत की गति धीमी करके अचानक हुए दस्त को नियंत्रित करती है।",
+      "how": [
+        "हर पतले मल के बाद, बताए अनुसार लें",
+        "पानी की कमी से बचने के लिए साथ में भरपूर तरल पदार्थ पिएं"
+      ],
+      "sideEffects": [
+        "कब्ज़",
+        "पेट में ऐंठन",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "तेज़ बुखार या मल में खून के साथ दस्त",
+        "2 दिन बाद भी सुधार न होना",
+        "गंभीर सूजन (bloating)"
+      ],
+      "avoid": [
+        "छोटे बच्चों में डॉक्टर की सलाह के बिना इस्तेमाल",
+        "डॉक्टर से सलाह लिए बिना 2 दिन से ज़्यादा इस्तेमाल"
+      ]
+    }
   },
   "RABEPRAZOLE": {
-    "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
-    "how": [
-      "Usually taken once daily before breakfast",
-      "Swallow the tablet whole, don't crush or chew"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Nausea",
-      "Stomach pain"
-    ],
-    "seeDoctor": [
-      "Persistent diarrhoea",
-      "Unexplained weight loss",
-      "Difficulty swallowing"
-    ],
-    "avoid": [
-      "Long-term use without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
+      "how": [
+        "Usually taken once daily before breakfast",
+        "Swallow the tablet whole, don't crush or chew"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Nausea",
+        "Stomach pain"
+      ],
+      "seeDoctor": [
+        "Persistent diarrhoea",
+        "Unexplained weight loss",
+        "Difficulty swallowing"
+      ],
+      "avoid": [
+        "Long-term use without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट का एसिड कम करती है; एसिडिटी, रिफ्लक्स (GERD) और अल्सर के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर नाश्ते से पहले दिन में एक बार ली जाती है",
+        "टैबलेट को पूरा निगलें, क्रश या चबाएं नहीं"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "जी मिचलाना",
+        "पेट दर्द"
+      ],
+      "seeDoctor": [
+        "लगातार दस्त",
+        "बिना वजह वज़न घटना",
+        "निगलने में कठिनाई"
+      ],
+      "avoid": [
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "ESOMEPRAZOLE": {
-    "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
-    "how": [
-      "Usually taken once daily, at least an hour before a meal",
-      "Swallow the capsule/tablet whole"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Stomach pain",
-      "Diarrhoea or constipation"
-    ],
-    "seeDoctor": [
-      "Severe or persistent diarrhoea",
-      "Unexplained weight loss",
-      "Vomiting blood"
-    ],
-    "avoid": [
-      "Long-term use without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Reduces stomach acid; used for acidity, reflux (GERD), and ulcers.",
+      "how": [
+        "Usually taken once daily, at least an hour before a meal",
+        "Swallow the capsule/tablet whole"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Stomach pain",
+        "Diarrhoea or constipation"
+      ],
+      "seeDoctor": [
+        "Severe or persistent diarrhoea",
+        "Unexplained weight loss",
+        "Vomiting blood"
+      ],
+      "avoid": [
+        "Long-term use without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट का एसिड कम करती है; एसिडिटी, रिफ्लक्स (GERD) और अल्सर के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, भोजन से कम से कम एक घंटा पहले ली जाती है",
+        "कैप्सूल/टैबलेट को पूरा निगलें"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "पेट दर्द",
+        "दस्त या कब्ज़"
+      ],
+      "seeDoctor": [
+        "गंभीर या लगातार दस्त",
+        "बिना वजह वज़न घटना",
+        "खून की उल्टी"
+      ],
+      "avoid": [
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "DROTAVERINE": {
-    "uses": "Relieves spasm-related pain in the stomach, intestines, and urinary tract (e.g. period cramps, abdominal cramps).",
-    "how": [
-      "Usually taken 1-3 times a day as needed, with or after food",
-      "Follow the dose your doctor recommends"
-    ],
-    "sideEffects": [
-      "Headache",
-      "Dizziness",
-      "Palpitations (uncommon)"
-    ],
-    "seeDoctor": [
-      "Pain that doesn't improve or worsens",
-      "Severe dizziness or fainting"
-    ],
-    "avoid": [
-      "Use without knowing the cause of the pain",
-      "Alcohol"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Relieves spasm-related pain in the stomach, intestines, and urinary tract (e.g. period cramps, abdominal cramps).",
+      "how": [
+        "Usually taken 1-3 times a day as needed, with or after food",
+        "Follow the dose your doctor recommends"
+      ],
+      "sideEffects": [
+        "Headache",
+        "Dizziness",
+        "Palpitations (uncommon)"
+      ],
+      "seeDoctor": [
+        "Pain that doesn't improve or worsens",
+        "Severe dizziness or fainting"
+      ],
+      "avoid": [
+        "Use without knowing the cause of the pain",
+        "Alcohol"
+      ]
+    },
+    "hi": {
+      "uses": "पेट, आंतों और पेशाब की नली से जुड़े ऐंठन के दर्द (जैसे मासिक धर्म का दर्द, पेट में ऐंठन) से राहत देती है।",
+      "how": [
+        "आमतौर पर ज़रूरत पड़ने पर दिन में 1–3 बार, भोजन के साथ या बाद में ली जाती है",
+        "डॉक्टर की बताई खुराक का पालन करें"
+      ],
+      "sideEffects": [
+        "सिरदर्द",
+        "चक्कर आना",
+        "धड़कन महसूस होना (कम होता है)"
+      ],
+      "seeDoctor": [
+        "दर्द में सुधार न होना या बढ़ना",
+        "गंभीर चक्कर आना या बेहोशी"
+      ],
+      "avoid": [
+        "दर्द का कारण जाने बिना इस्तेमाल",
+        "शराब"
+      ]
+    }
   },
   "MEFENAMIC ACID": {
-    "uses": "A pain reliever used for period pain, headache, and mild-to-moderate pain and inflammation.",
-    "how": [
-      "Taken with food to reduce stomach upset",
-      "Not usually recommended for more than 7 days continuously"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Drowsiness",
-      "Diarrhoea"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Skin rash or swelling"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Taking on an empty stomach",
-      "Use during pregnancy without medical advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain reliever used for period pain, headache, and mild-to-moderate pain and inflammation.",
+      "how": [
+        "Taken with food to reduce stomach upset",
+        "Not usually recommended for more than 7 days continuously"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Drowsiness",
+        "Diarrhoea"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Skin rash or swelling"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Taking on an empty stomach",
+        "Use during pregnancy without medical advice"
+      ]
+    },
+    "hi": {
+      "uses": "मासिक धर्म के दर्द, सिरदर्द और हल्के-मध्यम दर्द व सूजन के लिए इस्तेमाल होने वाली दर्द निवारक दवा।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए भोजन के साथ ली जाती है",
+        "आमतौर पर लगातार 7 दिन से ज़्यादा इस्तेमाल की सलाह नहीं दी जाती"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "नींद आना",
+        "दस्त"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "त्वचा पर चकत्ते या सूजन"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "गर्भावस्था में बिना चिकित्सीय सलाह के इस्तेमाल"
+      ]
+    }
   },
   "SERRATIOPEPTIDASE": {
-    "uses": "An enzyme medicine used to reduce swelling and inflammation, often after injury, surgery, or with infections.",
-    "how": [
-      "Usually taken on an empty stomach, as directed",
-      "Often prescribed alongside another medicine for the underlying condition"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Nausea",
-      "Skin rash (rare)"
-    ],
-    "seeDoctor": [
-      "Signs of allergic reaction",
-      "Swelling that doesn't improve"
-    ],
-    "avoid": [
-      "Use without medical guidance for unexplained swelling"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An enzyme medicine used to reduce swelling and inflammation, often after injury, surgery, or with infections.",
+      "how": [
+        "Usually taken on an empty stomach, as directed",
+        "Often prescribed alongside another medicine for the underlying condition"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Nausea",
+        "Skin rash (rare)"
+      ],
+      "seeDoctor": [
+        "Signs of allergic reaction",
+        "Swelling that doesn't improve"
+      ],
+      "avoid": [
+        "Use without medical guidance for unexplained swelling"
+      ]
+    },
+    "hi": {
+      "uses": "एक एंज़ाइम दवा, जो अक्सर चोट, सर्जरी या संक्रमण के बाद सूजन कम करने के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर बताए अनुसार खाली पेट ली जाती है",
+        "अक्सर मूल स्थिति के लिए किसी अन्य दवा के साथ दी जाती है"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "जी मिचलाना",
+        "त्वचा पर चकत्ते (दुर्लभ)"
+      ],
+      "seeDoctor": [
+        "एलर्जी के लक्षण",
+        "सूजन जो सुधर न रही हो"
+      ],
+      "avoid": [
+        "बिना कारण जाने अस्पष्ट सूजन के लिए बिना चिकित्सीय सलाह इस्तेमाल"
+      ]
+    }
   },
   "NIMESULIDE": {
-    "uses": "A pain and anti-inflammatory medicine used for short-term relief of pain such as joint or muscle pain.",
-    "how": [
-      "Usually taken after food",
-      "Only for short-term use, as directed by a doctor"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Drowsiness"
-    ],
-    "seeDoctor": [
-      "Yellowing of skin or eyes",
-      "Dark urine",
-      "Unusual tiredness"
-    ],
-    "avoid": [
-      "Use in children under 12",
-      "Long-term or unsupervised use",
-      "Alcohol"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain and anti-inflammatory medicine used for short-term relief of pain such as joint or muscle pain.",
+      "how": [
+        "Usually taken after food",
+        "Only for short-term use, as directed by a doctor"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Drowsiness"
+      ],
+      "seeDoctor": [
+        "Yellowing of skin or eyes",
+        "Dark urine",
+        "Unusual tiredness"
+      ],
+      "avoid": [
+        "Use in children under 12",
+        "Long-term or unsupervised use",
+        "Alcohol"
+      ]
+    },
+    "hi": {
+      "uses": "जोड़ों या मांसपेशियों के दर्द जैसे थोड़े समय के दर्द से राहत के लिए एक दर्द और सूजन-रोधी दवा।",
+      "how": [
+        "आमतौर पर भोजन के बाद ली जाती है",
+        "डॉक्टर के बताए अनुसार केवल थोड़े समय के लिए"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "नींद आना"
+      ],
+      "seeDoctor": [
+        "त्वचा या आंखों का पीला पड़ना",
+        "गहरे रंग का पेशाब",
+        "असामान्य थकान"
+      ],
+      "avoid": [
+        "12 साल से कम उम्र के बच्चों में इस्तेमाल",
+        "लंबे समय तक या बिना निगरानी इस्तेमाल",
+        "शराब"
+      ]
+    }
   },
   "CEFPODOXIME": {
-    "uses": "An antibiotic used for bacterial infections of the throat, ear, sinus, and urinary tract.",
-    "how": [
-      "Usually taken twice a day with food",
-      "Complete the full course even if symptoms improve"
-    ],
-    "sideEffects": [
-      "Diarrhoea",
-      "Nausea",
-      "Stomach pain",
-      "Ringing in ears (uncommon)"
-    ],
-    "seeDoctor": [
-      "Severe or bloody diarrhoea",
-      "Signs of allergic reaction",
-      "No improvement after a few days",
-      "Unusual bruising or bleeding"
-    ],
-    "avoid": [
-      "Stopping the course early",
-      "Skipping doses"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic used for bacterial infections of the throat, ear, sinus, and urinary tract.",
+      "how": [
+        "Usually taken twice a day with food",
+        "Complete the full course even if symptoms improve"
+      ],
+      "sideEffects": [
+        "Diarrhoea",
+        "Nausea",
+        "Stomach pain",
+        "Ringing in ears (uncommon)"
+      ],
+      "seeDoctor": [
+        "Severe or bloody diarrhoea",
+        "Signs of allergic reaction",
+        "No improvement after a few days",
+        "Unusual bruising or bleeding"
+      ],
+      "avoid": [
+        "Stopping the course early",
+        "Skipping doses"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो गले, कान, साइनस और पेशाब की नली के बैक्टीरियल संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर दिन में दो बार भोजन के साथ ली जाती है",
+        "लक्षण सुधरने पर भी पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "दस्त",
+        "जी मिचलाना",
+        "पेट दर्द",
+        "कानों में आवाज़ गूंजना (कम होता है)"
+      ],
+      "seeDoctor": [
+        "गंभीर या खून वाले दस्त",
+        "एलर्जी के लक्षण",
+        "कुछ दिनों बाद भी सुधार न होना",
+        "बिना वजह चोट लगना या खून बहना"
+      ],
+      "avoid": [
+        "कोर्स बीच में बंद करना",
+        "खुराक छोड़ना"
+      ]
+    }
   },
   "SALBUTAMOL": {
-    "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
-    "how": [
-      "Inhaler: shake well and use as directed, usually when needed",
-      "Tablet/syrup form taken as prescribed"
-    ],
-    "sideEffects": [
-      "Tremor",
-      "Fast heartbeat",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Breathlessness not relieved by the inhaler",
-      "Chest pain",
-      "Needing the inhaler more often than usual"
-    ],
-    "avoid": [
-      "Overusing the inhaler beyond prescribed frequency"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
+      "how": [
+        "Inhaler: shake well and use as directed, usually when needed",
+        "Tablet/syrup form taken as prescribed"
+      ],
+      "sideEffects": [
+        "Tremor",
+        "Fast heartbeat",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Breathlessness not relieved by the inhaler",
+        "Chest pain",
+        "Needing the inhaler more often than usual"
+      ],
+      "avoid": [
+        "Overusing the inhaler beyond prescribed frequency"
+      ]
+    },
+    "hi": {
+      "uses": "एक ब्रोंकोडायलेटर, जो अस्थमा और अन्य सांस संबंधी स्थितियों में घरघराहट व सांस फूलने से राहत देता है।",
+      "how": [
+        "इनहेलर: अच्छी तरह हिलाकर बताए अनुसार इस्तेमाल करें, आमतौर पर ज़रूरत पड़ने पर",
+        "टैबलेट/सिरप रूप को बताए अनुसार लें"
+      ],
+      "sideEffects": [
+        "कंपन (tremor)",
+        "तेज़ दिल की धड़कन",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "इनहेलर से भी सांस फूलना ठीक न होना",
+        "सीने का दर्द",
+        "सामान्य से ज़्यादा बार इनहेलर की ज़रूरत पड़ना"
+      ],
+      "avoid": [
+        "बताई गई मात्रा से ज़्यादा इनहेलर का इस्तेमाल"
+      ]
+    }
   },
   "LEVOSALBUTAMOL": {
-    "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
-    "how": [
-      "Inhaler: shake well and use as directed, usually when needed",
-      "Tablet/syrup form taken as prescribed"
-    ],
-    "sideEffects": [
-      "Tremor",
-      "Fast heartbeat",
-      "Nervousness"
-    ],
-    "seeDoctor": [
-      "Breathlessness not relieved by the inhaler",
-      "Chest pain",
-      "Needing the inhaler more often than usual"
-    ],
-    "avoid": [
-      "Overusing the inhaler beyond prescribed frequency"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A bronchodilator used to relieve wheezing and breathlessness in asthma and other breathing conditions.",
+      "how": [
+        "Inhaler: shake well and use as directed, usually when needed",
+        "Tablet/syrup form taken as prescribed"
+      ],
+      "sideEffects": [
+        "Tremor",
+        "Fast heartbeat",
+        "Nervousness"
+      ],
+      "seeDoctor": [
+        "Breathlessness not relieved by the inhaler",
+        "Chest pain",
+        "Needing the inhaler more often than usual"
+      ],
+      "avoid": [
+        "Overusing the inhaler beyond prescribed frequency"
+      ]
+    },
+    "hi": {
+      "uses": "एक ब्रोंकोडायलेटर, जो अस्थमा और अन्य सांस संबंधी स्थितियों में घरघराहट व सांस फूलने से राहत देता है।",
+      "how": [
+        "इनहेलर: अच्छी तरह हिलाकर बताए अनुसार इस्तेमाल करें, आमतौर पर ज़रूरत पड़ने पर",
+        "टैबलेट/सिरप रूप को बताए अनुसार लें"
+      ],
+      "sideEffects": [
+        "कंपन (tremor)",
+        "तेज़ दिल की धड़कन",
+        "बेचैनी"
+      ],
+      "seeDoctor": [
+        "इनहेलर से भी सांस फूलना ठीक न होना",
+        "सीने का दर्द",
+        "सामान्य से ज़्यादा बार इनहेलर की ज़रूरत पड़ना"
+      ],
+      "avoid": [
+        "बताई गई मात्रा से ज़्यादा इनहेलर का इस्तेमाल"
+      ]
+    }
   },
   "FERROUS SULFATE": {
-    "uses": "An iron supplement used to treat or prevent iron-deficiency anaemia.",
-    "how": [
-      "Best absorbed on an empty stomach, but can be taken with food if it upsets your stomach",
-      "Taking with vitamin C-rich food can help absorption"
-    ],
-    "sideEffects": [
-      "Constipation",
-      "Dark/black stools (normal)",
-      "Stomach upset"
-    ],
-    "seeDoctor": [
-      "Severe stomach pain",
-      "Signs of allergic reaction",
-      "No improvement in fatigue after weeks of use"
-    ],
-    "avoid": [
-      "Taking with tea, coffee, or calcium supplements at the same time (reduces absorption)"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An iron supplement used to treat or prevent iron-deficiency anaemia.",
+      "how": [
+        "Best absorbed on an empty stomach, but can be taken with food if it upsets your stomach",
+        "Taking with vitamin C-rich food can help absorption"
+      ],
+      "sideEffects": [
+        "Constipation",
+        "Dark/black stools (normal)",
+        "Stomach upset"
+      ],
+      "seeDoctor": [
+        "Severe stomach pain",
+        "Signs of allergic reaction",
+        "No improvement in fatigue after weeks of use"
+      ],
+      "avoid": [
+        "Taking with tea, coffee, or calcium supplements at the same time (reduces absorption)"
+      ]
+    },
+    "hi": {
+      "uses": "आयरन सप्लीमेंट, जो आयरन की कमी से होने वाले एनीमिया के इलाज या रोकथाम के लिए इस्तेमाल होता है।",
+      "how": [
+        "खाली पेट सबसे अच्छी तरह अवशोषित होता है, लेकिन पेट खराब होने पर भोजन के साथ लिया जा सकता है",
+        "विटामिन C युक्त भोजन के साथ लेने से अवशोषण में मदद मिलती है"
+      ],
+      "sideEffects": [
+        "कब्ज़",
+        "मल का गहरा/काला होना (सामान्य है)",
+        "पेट खराब होना"
+      ],
+      "seeDoctor": [
+        "पेट में तेज़ दर्द",
+        "एलर्जी के लक्षण",
+        "हफ्तों इस्तेमाल के बाद भी थकान में सुधार न होना"
+      ],
+      "avoid": [
+        "चाय, कॉफी या कैल्शियम सप्लीमेंट के साथ एक ही समय पर लेना (अवशोषण कम करता है)"
+      ]
+    }
   },
   "FOLIC ACID": {
-    "uses": "A B-vitamin supplement used to treat or prevent folate deficiency, often prescribed during pregnancy.",
-    "how": [
-      "Usually taken once daily, with or without food"
-    ],
-    "sideEffects": [
-      "Generally well tolerated",
-      "Nausea (rare)"
-    ],
-    "seeDoctor": [
-      "Signs of allergic reaction",
-      "Unusual symptoms while pregnant"
-    ],
-    "avoid": [
-      "Skipping doses if prescribed during pregnancy"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A B-vitamin supplement used to treat or prevent folate deficiency, often prescribed during pregnancy.",
+      "how": [
+        "Usually taken once daily, with or without food"
+      ],
+      "sideEffects": [
+        "Generally well tolerated",
+        "Nausea (rare)"
+      ],
+      "seeDoctor": [
+        "Signs of allergic reaction",
+        "Unusual symptoms while pregnant"
+      ],
+      "avoid": [
+        "Skipping doses if prescribed during pregnancy"
+      ]
+    },
+    "hi": {
+      "uses": "एक B-विटामिन सप्लीमेंट, जो फोलेट की कमी के इलाज या रोकथाम के लिए इस्तेमाल होता है, अक्सर गर्भावस्था के दौरान दिया जाता है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है"
+      ],
+      "sideEffects": [
+        "आमतौर पर अच्छी तरह सहन होती है",
+        "जी मिचलाना (दुर्लभ)"
+      ],
+      "seeDoctor": [
+        "एलर्जी के लक्षण",
+        "गर्भावस्था के दौरान असामान्य लक्षण"
+      ],
+      "avoid": [
+        "गर्भावस्था के दौरान बताई गई खुराक छोड़ना"
+      ]
+    }
   },
   "ASCORBIC ACID": {
-    "uses": "Vitamin C supplement used to prevent or treat vitamin C deficiency and support wound healing.",
-    "how": [
-      "Usually taken once daily, with or without food"
-    ],
-    "sideEffects": [
-      "Stomach upset at high doses",
-      "Diarrhoea at high doses"
-    ],
-    "seeDoctor": [
-      "Signs of allergic reaction",
-      "Kidney stone symptoms with long-term high-dose use"
-    ],
-    "avoid": [
-      "Very high doses without medical advice, especially with kidney conditions"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Vitamin C supplement used to prevent or treat vitamin C deficiency and support wound healing.",
+      "how": [
+        "Usually taken once daily, with or without food"
+      ],
+      "sideEffects": [
+        "Stomach upset at high doses",
+        "Diarrhoea at high doses"
+      ],
+      "seeDoctor": [
+        "Signs of allergic reaction",
+        "Kidney stone symptoms with long-term high-dose use"
+      ],
+      "avoid": [
+        "Very high doses without medical advice, especially with kidney conditions"
+      ]
+    },
+    "hi": {
+      "uses": "विटामिन C सप्लीमेंट, जो विटामिन C की कमी को रोकने/इलाज करने और घाव भरने में सहायता के लिए इस्तेमाल होता है।",
+      "how": [
+        "आमतौर पर दिन में एक बार, भोजन के साथ या बिना भोजन के ली जाती है"
+      ],
+      "sideEffects": [
+        "अधिक खुराक में पेट खराब होना",
+        "अधिक खुराक में दस्त"
+      ],
+      "seeDoctor": [
+        "एलर्जी के लक्षण",
+        "लंबे समय तक अधिक खुराक लेने पर किडनी स्टोन के लक्षण"
+      ],
+      "avoid": [
+        "बिना चिकित्सीय सलाह बहुत अधिक खुराक, खासकर किडनी की स्थिति होने पर"
+      ]
+    }
   },
   "CALCIUM CARBONATE + VITAMIN D3": {
-    "uses": "A supplement used to treat or prevent calcium and vitamin D deficiency, and to support bone health.",
-    "how": [
-      "Usually taken once or twice daily with food",
-      "Best taken with meals to improve absorption"
-    ],
-    "sideEffects": [
-      "Constipation",
-      "Bloating",
-      "Gas"
-    ],
-    "seeDoctor": [
-      "Signs of high calcium (nausea, confusion, excessive thirst)",
-      "Kidney stone symptoms"
-    ],
-    "avoid": [
-      "Taking with iron supplements at the same time (reduces absorption)",
-      "Excess use beyond prescribed dose"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A supplement used to treat or prevent calcium and vitamin D deficiency, and to support bone health.",
+      "how": [
+        "Usually taken once or twice daily with food",
+        "Best taken with meals to improve absorption"
+      ],
+      "sideEffects": [
+        "Constipation",
+        "Bloating",
+        "Gas"
+      ],
+      "seeDoctor": [
+        "Signs of high calcium (nausea, confusion, excessive thirst)",
+        "Kidney stone symptoms"
+      ],
+      "avoid": [
+        "Taking with iron supplements at the same time (reduces absorption)",
+        "Excess use beyond prescribed dose"
+      ]
+    },
+    "hi": {
+      "uses": "एक सप्लीमेंट, जो कैल्शियम और विटामिन D की कमी के इलाज/रोकथाम और हड्डियों की सेहत के लिए इस्तेमाल होता है।",
+      "how": [
+        "आमतौर पर दिन में एक या दो बार भोजन के साथ ली जाती है",
+        "बेहतर अवशोषण के लिए भोजन के साथ लेना सबसे अच्छा है"
+      ],
+      "sideEffects": [
+        "कब्ज़",
+        "सूजन (bloating)",
+        "गैस"
+      ],
+      "seeDoctor": [
+        "अधिक कैल्शियम के लक्षण (जी मिचलाना, भ्रम, अत्यधिक प्यास)",
+        "किडनी स्टोन के लक्षण"
+      ],
+      "avoid": [
+        "आयरन सप्लीमेंट के साथ एक ही समय पर लेना (अवशोषण कम करता है)",
+        "बताई गई खुराक से ज़्यादा इस्तेमाल"
+      ]
+    }
   },
   "NORFLOXACIN": {
-    "uses": "An antibiotic mainly used for urinary tract infections and some intestinal infections.",
-    "how": [
-      "Usually taken on an empty stomach, 1 hour before or 2 hours after food",
-      "Complete the full course even if you feel better"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Dizziness",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Tendon pain or swelling",
-      "Severe diarrhoea",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Dairy products and antacids near dosing time (reduces absorption)",
-      "Prolonged sun exposure",
-      "Stopping the course early"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic mainly used for urinary tract infections and some intestinal infections.",
+      "how": [
+        "Usually taken on an empty stomach, 1 hour before or 2 hours after food",
+        "Complete the full course even if you feel better"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Dizziness",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Tendon pain or swelling",
+        "Severe diarrhoea",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Dairy products and antacids near dosing time (reduces absorption)",
+        "Prolonged sun exposure",
+        "Stopping the course early"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो मुख्य रूप से पेशाब की नली के संक्रमण और कुछ आंतों के संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर खाली पेट, भोजन से 1 घंटा पहले या 2 घंटे बाद ली जाती है",
+        "ठीक महसूस होने पर भी पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "चक्कर आना",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "टेंडन में दर्द या सूजन",
+        "गंभीर दस्त",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "दवा लेने के समय डेयरी उत्पाद और एंटासिड (अवशोषण कम करता है)",
+        "लंबे समय तक धूप में रहना",
+        "कोर्स बीच में बंद करना"
+      ]
+    }
   },
   "OFLOXACIN": {
-    "uses": "An antibiotic used for urinary tract, respiratory, and some skin infections.",
-    "how": [
-      "Usually taken with or without food, at evenly spaced times",
-      "Complete the full course even if you feel better"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Dizziness",
-      "Insomnia"
-    ],
-    "seeDoctor": [
-      "Tendon pain or swelling",
-      "Severe diarrhoea",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Dairy products and antacids near dosing time",
-      "Prolonged sun exposure",
-      "Stopping the course early"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic used for urinary tract, respiratory, and some skin infections.",
+      "how": [
+        "Usually taken with or without food, at evenly spaced times",
+        "Complete the full course even if you feel better"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Dizziness",
+        "Insomnia"
+      ],
+      "seeDoctor": [
+        "Tendon pain or swelling",
+        "Severe diarrhoea",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Dairy products and antacids near dosing time",
+        "Prolonged sun exposure",
+        "Stopping the course early"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक, जो पेशाब की नली, सांस और कुछ त्वचा के संक्रमण के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर भोजन के साथ या बिना भोजन के, समान अंतराल पर ली जाती है",
+        "ठीक महसूस होने पर भी पूरा कोर्स पूरा करें"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "चक्कर आना",
+        "नींद न आना"
+      ],
+      "seeDoctor": [
+        "टेंडन में दर्द या सूजन",
+        "गंभीर दस्त",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "दवा लेने के समय डेयरी उत्पाद और एंटासिड",
+        "लंबे समय तक धूप में रहना",
+        "कोर्स बीच में बंद करना"
+      ]
+    }
   },
   "TINIDAZOLE": {
-    "uses": "An antibiotic/antiparasitic used for infections such as giardiasis, amoebiasis, and certain bacterial infections.",
-    "how": [
-      "Usually taken with food to reduce stomach upset",
-      "Often given as a short course; follow it exactly as prescribed"
-    ],
-    "sideEffects": [
-      "Metallic taste",
-      "Nausea",
-      "Dizziness"
-    ],
-    "seeDoctor": [
-      "Numbness or tingling",
-      "Severe rash",
-      "No improvement after the course"
-    ],
-    "avoid": [
-      "Alcohol during treatment and for 3 days after",
-      "Stopping the course early"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antibiotic/antiparasitic used for infections such as giardiasis, amoebiasis, and certain bacterial infections.",
+      "how": [
+        "Usually taken with food to reduce stomach upset",
+        "Often given as a short course; follow it exactly as prescribed"
+      ],
+      "sideEffects": [
+        "Metallic taste",
+        "Nausea",
+        "Dizziness"
+      ],
+      "seeDoctor": [
+        "Numbness or tingling",
+        "Severe rash",
+        "No improvement after the course"
+      ],
+      "avoid": [
+        "Alcohol during treatment and for 3 days after",
+        "Stopping the course early"
+      ]
+    },
+    "hi": {
+      "uses": "एंटीबायोटिक/एंटीपैरासिटिक, जो giardiasis, amoebiasis और कुछ बैक्टीरियल संक्रमणों जैसे संक्रमणों के लिए इस्तेमाल होती है।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए आमतौर पर भोजन के साथ ली जाती है",
+        "अक्सर छोटे कोर्स के रूप में दी जाती है; ठीक बताए अनुसार लें"
+      ],
+      "sideEffects": [
+        "मुंह में धातु जैसा स्वाद",
+        "जी मिचलाना",
+        "चक्कर आना"
+      ],
+      "seeDoctor": [
+        "सुन्नपन या झुनझुनी",
+        "गंभीर चकत्ते",
+        "कोर्स के बाद भी सुधार न होना"
+      ],
+      "avoid": [
+        "इलाज के दौरान और उसके 3 दिन बाद तक शराब",
+        "कोर्स बीच में बंद करना"
+      ]
+    }
   },
   "NAPROXEN": {
-    "uses": "A pain and anti-inflammatory medicine used for joint pain, period pain, and muscle pain.",
-    "how": [
-      "Taken with food or milk to reduce stomach upset",
-      "Swallow the tablet whole with water"
-    ],
-    "sideEffects": [
-      "Stomach upset",
-      "Heartburn",
-      "Headache"
-    ],
-    "seeDoctor": [
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Swelling of face or throat"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Taking on an empty stomach",
-      "Long-term use without a doctor's advice"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A pain and anti-inflammatory medicine used for joint pain, period pain, and muscle pain.",
+      "how": [
+        "Taken with food or milk to reduce stomach upset",
+        "Swallow the tablet whole with water"
+      ],
+      "sideEffects": [
+        "Stomach upset",
+        "Heartburn",
+        "Headache"
+      ],
+      "seeDoctor": [
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Swelling of face or throat"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Taking on an empty stomach",
+        "Long-term use without a doctor's advice"
+      ]
+    },
+    "hi": {
+      "uses": "जोड़ों के दर्द, मासिक धर्म के दर्द और मांसपेशियों के दर्द के लिए इस्तेमाल होने वाली दर्द और सूजन-रोधी दवा।",
+      "how": [
+        "पेट खराब होने से बचाने के लिए भोजन या दूध के साथ ली जाती है",
+        "टैबलेट को पानी के साथ पूरा निगलें"
+      ],
+      "sideEffects": [
+        "पेट खराब होना",
+        "सीने में जलन",
+        "सिरदर्द"
+      ],
+      "seeDoctor": [
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "चेहरे या गले में सूजन"
+      ],
+      "avoid": [
+        "शराब",
+        "खाली पेट लेना",
+        "डॉक्टर की सलाह के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "TRAMADOL": {
-    "uses": "A prescription pain reliever used for moderate to severe pain, typically after other pain relievers haven't helped.",
-    "how": [
-      "Take exactly as prescribed by your doctor, no more and no less",
-      "Can be taken with or without food"
-    ],
-    "sideEffects": [
-      "Nausea",
-      "Dizziness",
-      "Drowsiness",
-      "Constipation"
-    ],
-    "seeDoctor": [
-      "Difficulty breathing",
-      "Seizures",
-      "Severe confusion or drowsiness"
-    ],
-    "avoid": [
-      "Alcohol",
-      "Driving or operating machinery until you know how it affects you",
-      "Using more than prescribed or for longer than advised"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "A prescription pain reliever used for moderate to severe pain, typically after other pain relievers haven't helped.",
+      "how": [
+        "Take exactly as prescribed by your doctor, no more and no less",
+        "Can be taken with or without food"
+      ],
+      "sideEffects": [
+        "Nausea",
+        "Dizziness",
+        "Drowsiness",
+        "Constipation"
+      ],
+      "seeDoctor": [
+        "Difficulty breathing",
+        "Seizures",
+        "Severe confusion or drowsiness"
+      ],
+      "avoid": [
+        "Alcohol",
+        "Driving or operating machinery until you know how it affects you",
+        "Using more than prescribed or for longer than advised"
+      ]
+    },
+    "hi": {
+      "uses": "एक पर्ची वाली दर्द निवारक दवा, जो मध्यम से गंभीर दर्द के लिए इस्तेमाल होती है, आमतौर पर जब अन्य दर्द निवारक असर न करें।",
+      "how": [
+        "ठीक डॉक्टर के बताए अनुसार लें, न कम न ज़्यादा",
+        "भोजन के साथ या बिना भोजन के ली जा सकती है"
+      ],
+      "sideEffects": [
+        "जी मिचलाना",
+        "चक्कर आना",
+        "नींद आना",
+        "कब्ज़"
+      ],
+      "seeDoctor": [
+        "सांस लेने में तकलीफ",
+        "दौरे",
+        "गंभीर भ्रम या नींद आना"
+      ],
+      "avoid": [
+        "शराब",
+        "जब तक पता न हो कि यह दवा आप पर कैसा असर करती है, तब तक गाड़ी या मशीन न चलाएं",
+        "बताई गई मात्रा या अवधि से ज़्यादा इस्तेमाल"
+      ]
+    }
   },
   "ITOPRIDE": {
-    "uses": "Helps the stomach empty faster; used for bloating, fullness, nausea, and indigestion.",
-    "how": [
-      "Usually taken before meals, as directed",
-      "Follow the dosing schedule your doctor recommends"
-    ],
-    "sideEffects": [
-      "Diarrhoea",
-      "Headache",
-      "Stomach pain"
-    ],
-    "seeDoctor": [
-      "Symptoms not improving after a few days",
-      "Signs of allergic reaction"
-    ],
-    "avoid": [
-      "Long-term use without medical review"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Helps the stomach empty faster; used for bloating, fullness, nausea, and indigestion.",
+      "how": [
+        "Usually taken before meals, as directed",
+        "Follow the dosing schedule your doctor recommends"
+      ],
+      "sideEffects": [
+        "Diarrhoea",
+        "Headache",
+        "Stomach pain"
+      ],
+      "seeDoctor": [
+        "Symptoms not improving after a few days",
+        "Signs of allergic reaction"
+      ],
+      "avoid": [
+        "Long-term use without medical review"
+      ]
+    },
+    "hi": {
+      "uses": "पेट को जल्दी खाली करने में मदद करती है; सूजन (bloating), भरा हुआ महसूस होना, जी मिचलाना और अपच के लिए इस्तेमाल होती है।",
+      "how": [
+        "आमतौर पर भोजन से पहले, बताए अनुसार ली जाती है",
+        "डॉक्टर की बताई खुराक अनुसूची का पालन करें"
+      ],
+      "sideEffects": [
+        "दस्त",
+        "सिरदर्द",
+        "पेट दर्द"
+      ],
+      "seeDoctor": [
+        "कुछ दिनों बाद भी लक्षणों में सुधार न होना",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "चिकित्सीय समीक्षा के बिना लंबे समय तक इस्तेमाल"
+      ]
+    }
   },
   "ORAL REHYDRATION SALTS": {
-    "uses": "Replaces water, salts, and minerals lost due to diarrhoea, vomiting, or excessive sweating, to prevent or treat dehydration.",
-    "how": [
-      "Dissolve the full sachet in the exact amount of clean water stated on the pack",
-      "Sip slowly and frequently, especially after each loose stool"
-    ],
-    "sideEffects": [
-      "Nausea (uncommon)",
-      "Bloating (if made too concentrated)"
-    ],
-    "seeDoctor": [
-      "Signs of severe dehydration (very little urine, extreme thirst, sunken eyes, lethargy)",
-      "Diarrhoea lasting more than 2 days",
-      "Blood in stools"
-    ],
-    "avoid": [
-      "Making the solution stronger or weaker than the instructions state",
-      "Adding sugar or salt beyond what's specified"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "Replaces water, salts, and minerals lost due to diarrhoea, vomiting, or excessive sweating, to prevent or treat dehydration.",
+      "how": [
+        "Dissolve the full sachet in the exact amount of clean water stated on the pack",
+        "Sip slowly and frequently, especially after each loose stool"
+      ],
+      "sideEffects": [
+        "Nausea (uncommon)",
+        "Bloating (if made too concentrated)"
+      ],
+      "seeDoctor": [
+        "Signs of severe dehydration (very little urine, extreme thirst, sunken eyes, lethargy)",
+        "Diarrhoea lasting more than 2 days",
+        "Blood in stools"
+      ],
+      "avoid": [
+        "Making the solution stronger or weaker than the instructions state",
+        "Adding sugar or salt beyond what's specified"
+      ]
+    },
+    "hi": {
+      "uses": "दस्त, उल्टी या अत्यधिक पसीने से खोए हुए पानी, नमक और खनिजों की भरपाई करता है, ताकि शरीर में पानी की कमी को रोका/इलाज किया जा सके।",
+      "how": [
+        "पैकेट पर बताई गई सटीक मात्रा में साफ पानी में पूरा साशे घोलें",
+        "धीरे-धीरे और बार-बार घूंट लें, खासकर हर पतले मल के बाद"
+      ],
+      "sideEffects": [
+        "जी मिचलाना (कम होता है)",
+        "सूजन, अगर घोल ज़्यादा गाढ़ा बनाया गया हो"
+      ],
+      "seeDoctor": [
+        "गंभीर पानी की कमी के लक्षण (बहुत कम पेशाब, अत्यधिक प्यास, धंसी हुई आंखें, सुस्ती)",
+        "2 दिन से ज़्यादा दस्त रहना",
+        "मल में खून आना"
+      ],
+      "avoid": [
+        "घोल को बताई गई मात्रा से ज़्यादा या कम गाढ़ा बनाना",
+        "बताई गई मात्रा से ज़्यादा चीनी या नमक मिलाना"
+      ]
+    }
   },
   "DIGENE": {
-    "uses": "An antacid used for fast relief from acidity, heartburn, gas, bloating, and indigestion. The tablet/gel combines aluminium hydroxide, magnesium hydroxide, and magnesium aluminium silicate (which neutralise excess stomach acid) with simethicone (which helps break up trapped gas bubbles). One of the most widely used household antacid brands in India, made by Abbott. If you're looking this up by salt name instead of brand, search Aluminium Hydroxide + Magnesium Hydroxide + Simethicone — Gelusil is a well-known equivalent-class brand with a similar combination.",
-    "how": [
-      "Tablet: chew 2-4 tablets as needed, after meals and at bedtime",
-      "Gel/liquid: take 1-2 teaspoons (5-10 ml) as needed, after meals and at bedtime",
-      "Do not exceed 4 tablets (or equivalent) in 24 hours unless a doctor says otherwise"
-    ],
-    "sideEffects": [
-      "Constipation (from the aluminium component)",
-      "Loose stools (from the magnesium component) — the two are combined partly to balance each other out",
-      "Mild stomach upset"
-    ],
-    "seeDoctor": [
-      "Symptoms lasting more than 2 weeks despite regular use",
-      "Black or bloody stools",
-      "Severe stomach pain",
-      "Signs of an allergic reaction"
-    ],
-    "avoid": [
-      "Taking within 2 hours of other medicines — antacids can reduce absorption of many drugs (e.g. antibiotics like tetracyclines/fluoroquinolones, iron supplements, thyroid medicine)",
-      "Using daily long-term without medical advice, since it can mask a more serious underlying condition",
-      "Exceeding the labelled dose"
-    ],
-    "forms": [
-      "Chewable tablet (multiple flavours)",
-      "Gel/liquid (bottle)",
-      "Digene UltraFizz — effervescent powder sachet"
-    ]
+    "brands": [],
+    "en": {
+      "uses": "An antacid used for fast relief from acidity, heartburn, gas, bloating, and indigestion. The tablet/gel combines aluminium hydroxide, magnesium hydroxide, and magnesium aluminium silicate (which neutralise excess stomach acid) with simethicone (which helps break up trapped gas bubbles). One of the most widely used household antacid brands in India, made by Abbott. If you're looking this up by salt name instead of brand, search Aluminium Hydroxide + Magnesium Hydroxide + Simethicone — Gelusil is a well-known equivalent-class brand with a similar combination.",
+      "how": [
+        "Tablet: chew 2-4 tablets as needed, after meals and at bedtime",
+        "Gel/liquid: take 1-2 teaspoons (5-10 ml) as needed, after meals and at bedtime",
+        "Do not exceed 4 tablets (or equivalent) in 24 hours unless a doctor says otherwise"
+      ],
+      "sideEffects": [
+        "Constipation (from the aluminium component)",
+        "Loose stools (from the magnesium component) — the two are combined partly to balance each other out",
+        "Mild stomach upset"
+      ],
+      "seeDoctor": [
+        "Symptoms lasting more than 2 weeks despite regular use",
+        "Black or bloody stools",
+        "Severe stomach pain",
+        "Signs of an allergic reaction"
+      ],
+      "avoid": [
+        "Taking within 2 hours of other medicines — antacids can reduce absorption of many drugs (e.g. antibiotics like tetracyclines/fluoroquinolones, iron supplements, thyroid medicine)",
+        "Using daily long-term without medical advice, since it can mask a more serious underlying condition",
+        "Exceeding the labelled dose"
+      ],
+      "forms": [
+        "Chewable tablet (multiple flavours)",
+        "Gel/liquid (bottle)",
+        "Digene UltraFizz — effervescent powder sachet"
+      ]
+    },
+    "hi": {
+      "uses": "एसिडिटी, सीने में जलन, गैस, सूजन (bloating) और अपच से तुरंत राहत के लिए इस्तेमाल होने वाला एंटासिड। यह टैबलेट/जेल एल्युमिनियम हाइड्रॉक्साइड, मैग्नीशियम हाइड्रॉक्साइड और मैग्नीशियम एल्युमिनियम सिलिकेट (जो अतिरिक्त पेट के एसिड को बेअसर करते हैं) को सिमेथिकोन (जो फंसी हुई गैस के बुलबुलों को तोड़ने में मदद करता है) के साथ मिलाता है। भारत में सबसे व्यापक रूप से इस्तेमाल होने वाले घरेलू एंटासिड ब्रांडों में से एक, जिसे Abbott बनाती है। अगर आप ब्रांड नाम की बजाय साल्ट नाम से खोज रहे हैं, तो Aluminium Hydroxide + Magnesium Hydroxide + Simethicone खोजें — Gelusil एक जाना-पहचाना समान श्रेणी का ब्रांड है जिसमें मिलता-जुलता मिश्रण है।",
+      "how": [
+        "टैबलेट: ज़रूरत पड़ने पर 2–4 टैबलेट चबाएं, भोजन के बाद और सोते समय",
+        "जेल/लिक्विड: ज़रूरत पड़ने पर 1–2 चम्मच (5–10 ml), भोजन के बाद और सोते समय",
+        "जब तक डॉक्टर न कहें, 24 घंटे में 4 टैबलेट (या उसके बराबर) से ज़्यादा न लें"
+      ],
+      "sideEffects": [
+        "कब्ज़ (एल्युमिनियम घटक के कारण)",
+        "पतले दस्त (मैग्नीशियम घटक के कारण) — दोनों को इसी वजह से मिलाया गया है ताकि एक-दूसरे का संतुलन बना रहे",
+        "हल्का पेट खराब होना"
+      ],
+      "seeDoctor": [
+        "नियमित इस्तेमाल के बावजूद 2 हफ्ते से ज़्यादा लक्षण बने रहना",
+        "मल का काला होना या उसमें खून आना",
+        "पेट में तेज़ दर्द",
+        "एलर्जी के लक्षण"
+      ],
+      "avoid": [
+        "अन्य दवाओं के 2 घंटे के अंदर लेना — एंटासिड कई दवाओं का अवशोषण कम कर सकते हैं (जैसे टेट्रासाइक्लिन/फ्लोरोक्विनोलोन जैसी एंटीबायोटिक्स, आयरन सप्लीमेंट, थायरॉइड की दवा)",
+        "चिकित्सीय सलाह के बिना रोज़ लंबे समय तक इस्तेमाल, क्योंकि यह किसी गंभीर अंतर्निहित स्थिति को छुपा सकता है",
+        "बताई गई खुराक से ज़्यादा लेना"
+      ],
+      "forms": [
+        "चबाने वाली टैबलेट (कई फ्लेवर में)",
+        "जेल/लिक्विड (बोतल में)",
+        "Digene UltraFizz — एफ़र्वेसेंट पाउडर साशे"
+      ]
+    }
   }
 }
