@@ -189,12 +189,12 @@
      it, no dimmed backdrop. Matches a clean "coach avatar" feel rather
      than a big staged entrance. */
   .mascot-overlay{
-    position:fixed; z-index:150; bottom:96px; left:-150px;
+    position:fixed; z-index:150; bottom:130px; right:-150px;
     display:none; pointer-events:none;
-    transition: left 0.5s cubic-bezier(.22,1,.36,1), opacity 0.25s ease;
+    transition: right 0.5s cubic-bezier(.22,1,.36,1), opacity 0.25s ease;
   }
   .mascot-overlay.visible{ display:block; }
-  .mascot-overlay.slide-in{ left:10px; }
+  .mascot-overlay.slide-in{ right:14px; }
   .mascot-overlay.fading{ opacity:0; }
 
   .mascot-img{
@@ -226,6 +226,23 @@
   .mascot-welcome-img.impact-punch{ animation: mascotImpactPunch 0.3s ease-out; }
   .mascot-welcome-img.headshot-scale{ width:145px; }
 
+  /* Welcome speech bubble — fixed near the top of the screen, independent
+     of wherever the mascot itself lands, so it's guaranteed to stay fully
+     visible and is never covered by the character artwork. */
+  .mascot-bubble{
+    position:fixed; left:16px; right:16px; top:9%;
+    background:var(--card); color:var(--text);
+    border:1.5px solid var(--primary);
+    border-radius:16px; padding:14px 18px;
+    font-size:15px; line-height:1.45; font-weight:600; text-align:center;
+    box-shadow: var(--shadow-lg);
+    z-index:150; /* above .mascot-welcome-overlay's z-index:140 */
+    opacity:0; transform:translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    pointer-events:none;
+  }
+  .mascot-bubble.visible{ opacity:1; transform:translateY(0); }
+
   @media (prefers-reduced-motion: reduce){ * { transition:none !important; animation:none !important; } }
 </style>
 
@@ -235,6 +252,7 @@
 
 <div class="mascot-welcome-overlay" id="mascotWelcomeOverlay">
   <img class="mascot-welcome-img" id="mascotWelcomeImg" src="" alt="" />
+  <div class="mascot-bubble" id="mascotWelcomeBubble"></div>
 </div>
 
 <div class="mascot-overlay" id="mascotOverlay">
@@ -364,10 +382,11 @@ const MASCOT_WALK_FRAMES = [
 ];
 
 // --- I18N: language switcher + translations for static UI chrome.
-// Note: this translates the app's own interface text only. The medicine
-// facts themselves (from drugs.json) stay in English for now — translating
-// medical content accurately needs pharmacist/native-speaker review before
-// it ships, so it's kept out of scope here.
+// Note: I18N below covers the app's own interface text. The medicine facts
+// themselves come from drugs.json, which nests them per language (currently
+// en/hi under each drug's "en"/"hi" keys) — see setupDetail(), which reads
+// info[getLang()] with an English fallback for any app language drugs.json
+// doesn't have a translation for yet.
 const I18N = {
   en: {
     hero_h1: "Understand any medicine, in simple words.",
@@ -636,6 +655,11 @@ function setLang(lang) {
   if (hash.startsWith('#search') && document.getElementById('searchInput')) {
     document.getElementById('searchInput').dispatchEvent(new Event('input'));
   }
+  // Re-render the medicine detail view too, so its facts and the read-aloud
+  // script switch language immediately instead of only on next visit.
+  if (hash.startsWith('#detail/')) {
+    setupDetail(decodeURIComponent(hash.substring(8)));
+  }
 }
 function t(key) {
   const lang = getLang();
@@ -807,7 +831,8 @@ function speakWelcomeLine(img, onDone) {
     return;
   }
 
-  const utter = new SpeechSynthesisUtterance(t('mascot_welcome_speech'));
+  const speechText = t('mascot_welcome_speech');
+  const utter = new SpeechSynthesisUtterance(speechText);
   utter.lang = TTS_LANG_MAP[getLang()] || 'en-IN';
   utter.rate = 0.95;
 
@@ -824,12 +849,22 @@ function speakWelcomeLine(img, onDone) {
     finished = true;
     clearInterval(mouthTimer);
     clearTimeout(safetyTimer);
+    // If the safety timer is what triggered this (onend never fired),
+    // the utterance may still actually be playing — cancel it so the
+    // mascot doesn't keep talking after it's already waved and started
+    // running off screen. A no-op if speech already finished normally.
+    window.speechSynthesis.cancel();
     img.src = MASCOT_MOUTH_FRAMES[0]; // back to neutral
     onDone();
   };
   // Safety net: if the browser accepts the call but never actually fires
   // onend/onerror (happens occasionally), don't leave the sequence hanging.
-  const safetyTimer = setTimeout(finish, 6000);
+  // Scaled to the line's length rather than a flat guess — translated
+  // lines vary a lot in length, and some voices slow down noticeably on
+  // the Latin-script "AushadhBharat" embedded mid-sentence, so a fixed
+  // window risked firing before slower/longer lines actually finished.
+  const safetyMs = Math.min(Math.max(speechText.length * 90, 5000), 12000);
+  const safetyTimer = setTimeout(finish, safetyMs);
   utter.onend = finish;
   utter.onerror = finish;
   window.speechSynthesis.speak(utter);
@@ -842,51 +877,99 @@ function playMascotWelcome() {
 
   const overlay = document.getElementById('mascotWelcomeOverlay');
   const img = document.getElementById('mascotWelcomeImg');
+  const bubble = document.getElementById('mascotWelcomeBubble');
   if (!overlay || !img) return;
 
-  overlay.classList.add('visible');
   img.classList.remove('impact-punch', 'headshot-scale');
   img.style.left = '38%'; // starting position — set explicitly (not via CSS class) so the later run-off change is guaranteed to register as a real transition
-
-  // 1) Land (reuse the same 5-frame landing sequence), paced slowly enough to actually see
-  const lastIdx = MASCOT_LAND_FRAMES.length - 1;
-  let i = 0;
+  img.style.visibility = 'hidden'; // stay hidden until positioned, so nothing flashes at the wrong (CSS-default) spot first
+  overlay.classList.add('visible');
   img.src = MASCOT_LAND_FRAMES[0];
-  const landTimer = setInterval(() => {
-    i++;
-    img.src = MASCOT_LAND_FRAMES[Math.min(i, lastIdx)];
-    if (i >= lastIdx) {
-      clearInterval(landTimer);
-      img.classList.add('impact-punch'); // touchdown impact
 
-      const speakDelayTimer = setTimeout(() => {
-        img.classList.remove('impact-punch');
-        img.classList.add('headshot-scale'); // switch to headshot framing for the speaking part
-        speakWelcomeLine(img, () => {
-          // 3) Brief wave hold after speaking, then run off
-          img.src = MASCOT_GESTURE_FRAMES[0]; // open-hand "Ka" pose reads as a wave
-          const runDelayTimer = setTimeout(() => {
-            img.classList.remove('headshot-scale'); // back to full-body framing to run
-            let w = 0;
-            const walkTimer = setInterval(() => {
-              img.src = MASCOT_WALK_FRAMES[w % MASCOT_WALK_FRAMES.length];
-              w++;
-            }, 140);
-            img.style.left = '120%';
-            const cleanupTimer = setTimeout(() => {
-              clearInterval(walkTimer);
-              overlay.classList.remove('visible');
-            }, 1500);
-            mascotWelcomeTimers.push(walkTimer, cleanupTimer);
-          }, 700);
-          mascotWelcomeTimers.push(runDelayTimer);
-        });
-      }, 350);
-      mascotWelcomeTimers.push(speakDelayTimer);
-      return;
+  const positionAndStart = () => {
+    // Land just above the first action card, regardless of how tall the
+    // (possibly translated) hero text above it is. Measured on a real
+    // phone viewport, the gap between the hero text and the card is often
+    // only ~30px — nowhere near the mascot's own rendered height — so
+    // there's no way to avoid the hero text too without shrinking the
+    // character or moving it elsewhere. Overlapping the hero text briefly
+    // is fine (the whole sequence only lasts a few seconds); overlapping
+    // the card itself is not, since it's a real button underneath.
+    // Height must be measured (rather than assumed) since frame art can
+    // vary slightly, and is only reliable once decode() below confirms
+    // the browser has actually read the image's real dimensions —
+    // measuring right after setting src can race that and read back 0.
+    const firstCard = document.querySelector('.action-card');
+    if (firstCard) {
+      const cardTop = firstCard.getBoundingClientRect().top;
+      const imgHeight = img.getBoundingClientRect().height || 250; // fallback if height is somehow still unavailable
+      const gap = 12;
+      overlay.style.top = (cardTop - imgHeight - gap) + 'px';
     }
-  }, 200);
-  mascotWelcomeTimers.push(landTimer);
+    img.style.visibility = 'visible';
+
+    // 1) Land (reuse the same 5-frame landing sequence), paced slowly enough to actually see
+    const lastIdx = MASCOT_LAND_FRAMES.length - 1;
+    let i = 0;
+    const landTimer = setInterval(() => {
+      i++;
+      img.src = MASCOT_LAND_FRAMES[Math.min(i, lastIdx)];
+      if (i >= lastIdx) {
+        clearInterval(landTimer);
+        img.classList.add('impact-punch'); // touchdown impact
+
+        const bubbleDelayTimer = setTimeout(() => {
+          img.classList.remove('impact-punch');
+          img.src = MASCOT_GESTURE_FRAMES[0]; // open-hand "Ka" pose reads as a wave
+
+          // 2) Show the welcome line as a speech bubble instead of speaking
+          // it out loud — audio and the lip-sync mouth animation are
+          // turned off here for now (see speakWelcomeLine(), still defined
+          // above, in case this comes back later).
+          if (bubble) {
+            bubble.textContent = t('mascot_welcome_speech');
+            bubble.classList.add('visible');
+          }
+
+          const readHoldTimer = setTimeout(() => {
+            if (bubble) bubble.classList.remove('visible');
+
+            // 3) Run off shortly after the bubble fades
+            const runDelayTimer = setTimeout(() => {
+              let w = 0;
+              const walkTimer = setInterval(() => {
+                img.src = MASCOT_WALK_FRAMES[w % MASCOT_WALK_FRAMES.length];
+                w++;
+              }, 140);
+              img.style.left = '120%';
+              const cleanupTimer = setTimeout(() => {
+                clearInterval(walkTimer);
+                overlay.classList.remove('visible');
+              }, 1500);
+              mascotWelcomeTimers.push(walkTimer, cleanupTimer);
+            }, 300);
+            mascotWelcomeTimers.push(runDelayTimer);
+          }, 3200); // time to read the welcome line
+          mascotWelcomeTimers.push(readHoldTimer);
+        }, 350);
+        mascotWelcomeTimers.push(bubbleDelayTimer);
+        return;
+      }
+    }, 200);
+    mascotWelcomeTimers.push(landTimer);
+  };
+
+  // Wait for the browser to actually finish reading this image's real
+  // dimensions before measuring/positioning it — on a cold page load,
+  // checking immediately after setting src can race the decode and see a
+  // height of 0, which threw the landing position off (this is what
+  // caused the mascot to land on top of the card in an earlier version of
+  // this fix). img.decode() resolves once the image is genuinely ready.
+  if (img.decode) {
+    img.decode().then(positionAndStart).catch(positionAndStart);
+  } else {
+    requestAnimationFrame(() => requestAnimationFrame(positionAndStart));
+  }
 }
 
 
@@ -921,13 +1004,23 @@ function setupTTS(textToRead) {
       return;
     }
     setSpeakingUI(true);
+
+    // Speak immediately, synchronously inside the click handler. Mobile
+    // browsers only allow speechSynthesis.speak() when it's called directly
+    // in response to a user gesture; calling it later inside a setTimeout
+    // (as the mascot's landing animation did) gets silently blocked until
+    // some other tap on the screen re-unlocks audio -- which is why it
+    // used to only work after touching the screen once first.
+    const utter = new SpeechSynthesisUtterance(textToRead);
+    utter.lang = TTS_LANG_MAP[getLang()] || 'en-IN';
+    utter.rate = 0.95;
+    utter.onend = () => { setSpeakingUI(false); stopMascot(); };
+    utter.onerror = () => { setSpeakingUI(false); stopMascot(); };
+    window.speechSynthesis.speak(utter);
+
+    // Mascot landing animation plays alongside the speech -- purely visual,
+    // no longer gates when speech actually starts.
     playMascotLanding(() => {
-      const utter = new SpeechSynthesisUtterance(textToRead);
-      utter.lang = TTS_LANG_MAP[getLang()] || 'en-IN';
-      utter.rate = 0.95;
-      utter.onend = () => { setSpeakingUI(false); stopMascot(); };
-      utter.onerror = () => { setSpeakingUI(false); stopMascot(); };
-      window.speechSynthesis.speak(utter);
       startMascotTalking();
     });
   };
@@ -1623,6 +1716,12 @@ function setupDetail(medKey) {
       return;
     }
 
+    // drugs.json nests medicine facts per language (currently en/hi).
+    // Fall back to English for app languages drugs.json doesn't have a
+    // translation for yet, and fall back further to the entry itself in
+    // case any older, flat-schema entries are still present.
+    const facts = info[getLang()] || info.en || info;
+
     const list = (items) => `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>`;
 
     // brands is missing on some entries (schema is inconsistent across
@@ -1640,27 +1739,27 @@ function setupDetail(medKey) {
 
       <div class="info-card">
         <div class="info-head"><h3>${t('info_uses')}</h3></div>
-        <div class="info-body">${info.uses}</div>
+        <div class="info-body">${facts.uses}</div>
       </div>
 
       <div class="info-card">
         <div class="info-head"><h3>${t('info_how')}</h3></div>
-        <div class="info-body">${list(info.how)}</div>
+        <div class="info-body">${list(facts.how)}</div>
       </div>
 
       <div class="info-card">
         <div class="info-head"><h3>${t('info_side_effects')}</h3></div>
-        <div class="info-body">${list(info.sideEffects)}</div>
+        <div class="info-body">${list(facts.sideEffects)}</div>
       </div>
 
       <div class="info-card warning">
         <div class="info-head"><h3>${t('info_see_doctor')}</h3></div>
-        <div class="info-body">${list(info.seeDoctor)}</div>
+        <div class="info-body">${list(facts.seeDoctor)}</div>
       </div>
 
       <div class="info-card warning">
         <div class="info-head"><h3>${t('info_avoid')}</h3></div>
-        <div class="info-body">${list(info.avoid)}</div>
+        <div class="info-body">${list(facts.avoid)}</div>
       </div>
 
       <p class="global-disclaimer">${t('global_disclaimer')}</p>
@@ -1670,11 +1769,11 @@ function setupDetail(medKey) {
     const speakParts = [
       key + '.',
       ...(info.brands && info.brands.length ? [t('info_brands') + '. ' + info.brands.join(', ')] : []),
-      t('info_uses') + '. ' + info.uses,
-      t('info_how') + '. ' + info.how.join('. '),
-      t('info_side_effects') + '. ' + info.sideEffects.join('. '),
-      t('info_see_doctor') + '. ' + info.seeDoctor.join('. '),
-      t('info_avoid') + '. ' + info.avoid.join('. ')
+      t('info_uses') + '. ' + facts.uses,
+      t('info_how') + '. ' + facts.how.join('. '),
+      t('info_side_effects') + '. ' + facts.sideEffects.join('. '),
+      t('info_see_doctor') + '. ' + facts.seeDoctor.join('. '),
+      t('info_avoid') + '. ' + facts.avoid.join('. ')
     ];
     setupTTS(speakParts.join(' '));
   }).catch(() => {
